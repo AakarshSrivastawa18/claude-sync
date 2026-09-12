@@ -15,11 +15,13 @@ It whitelist-tracks sessions (`projects/`), `history.jsonl`, `skills/`, `command
 
 ## Steps
 
-1. `cd ~/.claude && BEFORE=$(git rev-parse HEAD)`
-2. Run `./sync.sh "<short message if the user gave one>"`. It does, in order:
-   `git pull --rebase origin main` → snapshot `~/CLAUDE.md` into `global-CLAUDE.md`
-   (only if local is newer) → `git add -A` → commit if anything changed → `git push`.
-3. Report the outcome from `git log --oneline "$BEFORE"..HEAD`:
+1. `cd ~/.claude && git rev-parse HEAD` — note the printed hash. Shell state does NOT
+   persist between Bash calls, so you must substitute the literal hash in step 3.
+2. Run `~/.claude/sync.sh` (append a quoted message only if the user gave one; no
+   argument otherwise). It does, in order: `git pull --rebase --autostash origin main`
+   → snapshot `~/CLAUDE.md` into `global-CLAUDE.md` (only if local is newer) →
+   `git add -A` → commit if anything changed → `git push`.
+3. Report the outcome from `git log --oneline <hash-from-step-1>..HEAD`:
    which commits came in from the other machine and what was pushed.
    If the range is empty and sync.sh printed "nothing to sync", say "already in sync".
 4. If the pull changed `global-CLAUDE.md` and it now differs from `~/CLAUDE.md`,
@@ -40,6 +42,8 @@ It whitelist-tracks sessions (`projects/`), `history.jsonl`, `skills/`, `command
 | Sync now | `~/.claude/sync.sh` |
 | See pending local changes | `cd ~/.claude && git status --short` |
 | Push rejected (non-fast-forward) | just run `sync.sh` again — it pulls first |
+| `cannot pull with rebase: You have unstaged changes` | shouldn't happen (autostash); if it does: `git add -A && git commit -m wip`, rerun `sync.sh` |
+| Tree dirty right after a sync | normal — the live session transcript grows on every tool call |
 | New machine setup | follow `~/.claude/README.md` |
 
 ## Common mistakes
