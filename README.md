@@ -36,9 +36,11 @@ one entry point: it pulls changes from the other machine and pushes local ones v
 2. **Login** — run `claude` and sign in (credentials live in the macOS Keychain, never in files).
 3. **`mcp-servers/` venvs** — the source (`server.py`) and pinned `requirements.txt`
    ARE synced (creds come from `.mcp.json` env, verified not hardcoded); only the venvs
-   aren't. Rebuild each:
+   aren't. The pins were frozen on **Homebrew Python 3.13.5** and include `mcp==1.27.x`
+   (requires ≥3.10) — macOS system `python3` (3.9.6) will NOT work. Rebuild each:
    ```bash
-   cd ~/.claude/mcp-servers/<name> && python3 -m venv venv && ./venv/bin/pip install -r requirements.txt
+   brew install python@3.13   # once, if python3.13 is missing
+   cd ~/.claude/mcp-servers/<name> && python3.13 -m venv venv && ./venv/bin/pip install -r requirements.txt
    ```
 4. **`~/.claude.json`** — machine-specific; regenerates itself. You'll re-accept the trust
    dialog once per project directory.
