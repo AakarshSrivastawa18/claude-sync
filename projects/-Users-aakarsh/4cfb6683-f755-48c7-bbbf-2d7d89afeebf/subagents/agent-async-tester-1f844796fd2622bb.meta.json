@@ -1,0 +1,1 @@
+{"agentType":"sync-tester","description":"Test /sync skill application","name":"sync-tester","spawnDepth":0,"model":"claude-opus-5","taskKind":"in_process_teammate","teamName":"session-4cfb6683","color":"green","planModeRequired":false,"permissionMode":"acceptEdits"}

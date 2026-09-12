@@ -3,6 +3,22 @@
 Private sync of `~/.claude` (Claude Code sessions, skills, history, logs) between my machines.
 Tracking is **whitelist-based** — see `.gitignore` for exactly what is and isn't synced.
 
+## For Claude Code sessions reading this
+
+This directory is a git repo synced to the private GitHub repo
+`AakarshSrivastawa18/claude-sync`. The **`/sync` skill** (`skills/sync/SKILL.md`) is the
+one entry point: it pulls changes from the other machine and pushes local ones via
+`sync.sh`. Rules that matter to you:
+
+- Never commit or force-add `settings.json`, `settings.local.json`, `.mcp.json` — they
+  hold credentials and are ignored on purpose.
+- Never hand-merge a conflicted `projects/*.jsonl` transcript — abort the rebase and
+  ask the user (see the skill).
+- Edit `~/CLAUDE.md`, not `global-CLAUDE.md` — the latter is a generated snapshot.
+- Session transcripts here are portable as plain files: a session is exactly
+  `projects/<resolved-cwd-path-slug>/<session-uuid>.jsonl`; resume discovers them by
+  enumerating the slug directory of the cwd (no index file involved).
+
 ## What's in here
 
 - `projects/` — all session transcripts (`<path-slug>/<session-uuid>.jsonl`), per-session

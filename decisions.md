@@ -23,6 +23,15 @@ Trivial mechanical edits (typo fixes, formatting, renames with no ambiguity) are
 
 <!-- Entries below this line, newest first -->
 
+## 2026-09-12 — /sync skill + sync.sh CLAUDE.md-clobber fix (claude-sync)
+- **Project/File(s):** `~/.claude/skills/sync/SKILL.md` (new), `sync.sh` (snapshot guard), `README.md` (+"For Claude Code sessions" section), memory `reference_claude_sync_repo.md`
+- **Decision:** `/sync` is a thin skill that delegates to `sync.sh` and adds the judgment layer: outcome reporting via `git log BEFORE..HEAD`, and a hard rule to never hand-merge conflicted `projects/*.jsonl` (abort rebase, ask user, offer `<uuid>.fork.jsonl`). Discoverability for future sessions via README section + auto-memory entry, since sessions don't read `~/.claude/README.md` automatically but do load memory.
+- **Alternatives considered:** (a) inline all git commands in SKILL.md — rejected: two sources of truth vs. sync.sh, drift risk; (b) auto-resolve jsonl conflicts (ours/theirs) — rejected: silently discards one machine's session turns; (c) memory-only, no README section — rejected: README also serves humans and non-memory sessions on machine B.
+- **Bug fixed while writing:** `sync.sh` pulled then unconditionally copied `~/CLAUDE.md` → `global-CLAUDE.md`, which would clobber a newer snapshot just pulled from the other machine in the same run. Guard added: copy only if `~/CLAUDE.md` is newer (`-nt`) — works because git checkout sets the pulled file's mtime to now.
+- **Trade-off accepted:** `-nt` mtime heuristic can skip a wanted snapshot if `~/CLAUDE.md` is edited within the same second as a pull; acceptable — next sync picks it up.
+- **Testing:** GREEN application test — fresh subagent executed a real sync purely from SKILL.md. Baseline (RED) subagent run skipped deliberately: the no-skill failure mode is a pure knowledge gap (agent can't know the repo exists), not a compliance/shape failure.
+- **Revisit if:** transcript-fork conflicts become frequent (then build a proper jsonl merge/fork tool), or the skill should also run on a schedule (cron) instead of on demand.
+
 ## 2026-09-12 — claude-sync: private GitHub repo to sync ~/.claude between machines
 - **Project/File(s):** `~/.claude` — new `.gitignore` (whitelist), `README.md`, `sync.sh`, `global-CLAUDE.md` snapshot; `settings.json` (+`cleanupPeriodDays: 3650`); new private repo `AakarshSrivastawa18/claude-sync`
 - **Decision:** sync Claude Code sessions between machines via a private git repo rooted at `~/.claude`, whitelist-tracking `projects/`, `history.jsonl`, `skills/`, `commands/`, `decisions.md`, `flow.md`. `settings.json` / `settings.local.json` / `.mcp.json` are EXCLUDED — they contain credentials (settings.local.json:299 embeds a Portainer login curl; settings.json:369–374 holds ELK/PORTAINER password entries) and are copied manually once per machine.

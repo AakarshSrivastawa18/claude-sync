@@ -5,8 +5,9 @@ cd "$(dirname "$0")"
 
 git pull --rebase origin main
 
-# snapshot the global CLAUDE.md into the repo
-if [ -f "$HOME/CLAUDE.md" ]; then
+# snapshot the global CLAUDE.md into the repo — only if the local copy is newer,
+# so a fresher global-CLAUDE.md just pulled from the other machine isn't clobbered
+if [ -f "$HOME/CLAUDE.md" ] && [ "$HOME/CLAUDE.md" -nt global-CLAUDE.md ]; then
   cp -f "$HOME/CLAUDE.md" global-CLAUDE.md
 fi
 

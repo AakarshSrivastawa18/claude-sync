@@ -1,5 +1,7 @@
 # Memory Index
 
+- [claude-sync Repo](reference_claude_sync_repo.md) — ~/.claude is a git repo → private GitHub AakarshSrivastawa18/claude-sync; /sync skill pulls+pushes; settings files (credentials) deliberately untracked
+
 - [DC Doctor-Details Wallet 400](project_dc_doctor_details_wallet_400.md) — walletApplicable always false: @JsonIgnore userId strips it from outbound wallet check-member-eligibility body → 400 swallowed; booking-summary uses cart→eligible-wallets instead
 
 - [PE/FDE Role Transition](user_pe_fde_transition.md) — Aakarsh moving from Backend Dev to Product Engineer/FDE role at Onsurity (Jul 2026); frame advice with product ownership in mind
