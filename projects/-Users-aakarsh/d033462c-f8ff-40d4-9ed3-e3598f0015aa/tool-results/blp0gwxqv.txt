@@ -1,0 +1,839 @@
+TOTAL RETURNED: 420
+2026-09-05T17:10:04.326Z INFO | HTTP Request - GET /api/offers/v5/home
+---
+2026-09-05T17:10:04.326Z INFO | Exclude Auth this request - /api/offers/v5/home
+---
+2026-09-05T17:10:04.326Z INFO | Fetch the Home page Offers
+---
+2026-09-05T17:10:04.326Z INFO | got request for home page offers. Version------5
+---
+2026-09-05T17:10:04.327Z INFO | Found home page in cache for version: 5
+---
+2026-09-05T17:10:04.327Z INFO | Returning home page offers from cache for version: 5
+---
+2026-09-05T17:10:04.327Z INFO | HTTP Response - GET /api/offers/v5/home 200 - 1ms
+---
+2026-09-05T17:10:13.435Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-05T17:10:13.435Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-05T17:10:13.435Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-05T17:10:13.435Z INFO | got request for offer details. OfferId------47
+---
+2026-09-05T17:10:13.436Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-05T17:10:13.436Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-05T17:10:13.437Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-05T17:11:18.787Z INFO | HTTP Request - GET /api/offers/v1/offer/master/workout-activity
+---
+2026-09-05T17:11:18.788Z INFO | Exclude Auth this request - /api/offers/v1/offer/master/workout-activity
+---
+2026-09-05T17:11:18.788Z INFO | Requested for master WorkoutActivity
+---
+2026-09-05T17:11:18.788Z INFO | Fetching all workout activities from DB
+---
+2026-09-05T17:11:18.792Z INFO | HTTP Response - GET /api/offers/v1/offer/master/workout-activity 200 - 4ms
+---
+2026-09-05T17:11:18.823Z INFO | HTTP Request - POST /api/offers/v1/offer/fitpass-centres
+---
+2026-09-05T17:11:18.823Z INFO | Exclude Auth this request - /api/offers/v1/offer/fitpass-centres
+---
+2026-09-05T17:11:18.823Z INFO | Requested for centre details for fitpass offer id null
+---
+2026-09-05T17:11:18.823Z INFO | Making http post call, url: https://api.fitpass.live/thirdparty/onsurity/available-network?page=1, body: FitPassCentreListRequest(latitude=28.4256331, longitude=77.1072396, activity_id=[], distance=10, offerId=null), headers: {x-auth-key=[KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN]} to get response with typeReference: class java.lang.String 
+---
+2026-09-05T17:11:18.824Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1 Method        : POST Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", x-auth-key:\"KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN\", Content-Type:\"application/json\", traceparent:\"00-b399ef251fd32504aa54e98e65b4eeb4-1427d9b8e0065468-01\", elastic-apm-traceparent:\"00-b399ef251fd32504aa54e98e65b4eeb4-1427d9b8e0065468-01\", tracestate:\"es=s:1\", Content-Length:\"81\"] R
+---
+2026-09-05T17:11:19.432Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1 Method            : POST Status code       : 200 OK Status text       : OK Headers           : [:status:\"200\", access-control-allow-credentials:\"true\", access-control-allow-headers:\"Authorization,X-HEADER-PAYLOAD,X-FITPASS-PAYLOAD, Cache-control, X-DEVICE-ID, X-STUDIO-ID, X-STUDIO-WITH-GROUP-ID,X-APP-VERSION, X-APPKEY,X-USER-ID, X-AUTHKEY, X-DEVICE-TYPE, X-DEVICE-TOKEN,Origin, X-Requested-With, Content-Ty
+---
+2026-09-05T17:11:19.432Z INFO | http call time taken  : 609 for url : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1
+---
+2026-09-05T17:11:19.432Z INFO | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {\"code\":200,\"message\":\"\",\"available_network\":[{\"center_name\":\"Gravitaz Gym Sector 55\",\"special_arrangement\":true,\"distance\":\"0.17 km\",\"studio_profile_photo\":\"https:\\/\\/cdn.fitimg.in\\/studios\\/studio1759551240-3lentmiyymxabsry68wb.jpg\",\"studio_logo\":\"https:\\/\\/cdn.fitimg.in\\/studios\\/studio1759829925-ittpsdzinkkgo3iz9s8a.png\",\"average_rating\":\"4.78\",\"about_studio\":\"<p>Push your fitness goals further at Gravitaz Gym with FITPASS. Equipped with advanced machines and expert trainers, t
+---
+2026-09-05T17:11:19.433Z INFO | HTTP Response - POST /api/offers/v1/offer/fitpass-centres 200 - 610ms
+---
+2026-09-05T17:11:55.268Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-05T17:11:55.269Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-05T17:11:55.269Z INFO | Requested for tenure specific pricing for OfferId---47, cityId--1
+---
+2026-09-05T17:11:55.269Z INFO | got request to send tenure specific pricing for offerId--47 and cityId--1
+---
+2026-09-05T17:11:55.270Z INFO | Found tenure specific pricing in cache for offerId: 47, cityId: 1
+---
+2026-09-05T17:11:55.270Z INFO | Returning tenure specific pricing from cache for offerId: 47, cityId: 1
+---
+2026-09-05T17:11:55.271Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/tenure 200 - 1ms
+---
+2026-09-05T17:11:55.302Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-05T17:11:55.302Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-05T17:11:55.302Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-05T17:11:55.302Z INFO | got request for offer details. OfferId------47
+---
+2026-09-05T17:11:55.303Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-05T17:11:55.303Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-05T17:11:55.303Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-05T17:12:49.124Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-05T17:12:49.124Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-05T17:12:49.124Z INFO | Requested for tenure specific pricing for OfferId---47, cityId--1
+---
+2026-09-05T17:12:49.124Z INFO | got request to send tenure specific pricing for offerId--47 and cityId--1
+---
+2026-09-05T17:12:49.125Z INFO | Found tenure specific pricing in cache for offerId: 47, cityId: 1
+---
+2026-09-05T17:12:49.125Z INFO | Returning tenure specific pricing from cache for offerId: 47, cityId: 1
+---
+2026-09-05T17:12:49.125Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/tenure 200 - 1ms
+---
+2026-09-05T17:12:49.172Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-05T17:12:49.172Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-05T17:12:49.172Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-05T17:12:49.172Z INFO | got request for offer details. OfferId------47
+---
+2026-09-05T17:12:49.173Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-05T17:12:49.173Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-05T17:12:49.174Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-05T17:14:24.587Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-05T17:14:24.587Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/price
+---
+2026-09-05T17:14:24.587Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/price
+---
+2026-09-05T17:14:24.587Z INFO | Requested for centre pricing for offer id 47 and city id 1
+---
+2026-09-05T17:14:24.587Z INFO | got request for pricing. CityId------1, offerId------47, tenureId------ONS02FPR06M
+---
+2026-09-05T17:14:24.588Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-05T17:14:24.588Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-05T17:14:24.588Z INFO | got request for offer details. OfferId------47
+---
+2026-09-05T17:14:24.588Z INFO | Found centre pricing in cache for offerId: 47, cityId: 1, tenureId: ONS02FPR06M
+---
+2026-09-05T17:14:24.588Z INFO | Returning centre pricing from cache for offerId: 47, cityId: 1, tenureId: ONS02FPR06M
+---
+2026-09-05T17:14:24.588Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/price 200 - 1ms
+---
+2026-09-05T17:14:24.589Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-05T17:14:24.589Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-05T17:14:24.589Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-05T17:15:24.597Z INFO | HTTP Request - GET /api/offers/v1/offer/master/workout-activity
+---
+2026-09-05T17:15:24.597Z INFO | HTTP Request - POST /api/offers/v1/offer/fitpass-centres
+---
+2026-09-05T17:15:24.597Z INFO | Exclude Auth this request - /api/offers/v1/offer/master/workout-activity
+---
+2026-09-05T17:15:24.597Z INFO | Exclude Auth this request - /api/offers/v1/offer/fitpass-centres
+---
+2026-09-05T17:15:24.597Z INFO | Requested for master WorkoutActivity
+---
+2026-09-05T17:15:24.597Z INFO | Fetching all workout activities from DB
+---
+2026-09-05T17:15:24.597Z INFO | Requested for centre details for fitpass offer id null
+---
+2026-09-05T17:15:24.597Z INFO | Making http post call, url: https://api.fitpass.live/thirdparty/onsurity/available-network?page=1, body: FitPassCentreListRequest(latitude=28.4256276, longitude=77.1072393, activity_id=[], distance=10, offerId=null), headers: {x-auth-key=[KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN]} to get response with typeReference: class java.lang.String 
+---
+2026-09-05T17:15:24.597Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1 Method        : POST Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", x-auth-key:\"KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN\", Content-Type:\"application/json\", traceparent:\"00-caa54e41d03392169e1f662f543e6afc-da28c824a6fe29ea-01\", elastic-apm-traceparent:\"00-caa54e41d03392169e1f662f543e6afc-da28c824a6fe29ea-01\", tracestate:\"es=s:1\", Content-Length:\"81\"] R
+---
+2026-09-05T17:15:24.601Z INFO | HTTP Response - GET /api/offers/v1/offer/master/workout-activity 200 - 4ms
+---
+2026-09-05T17:15:25.205Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1 Method            : POST Status code       : 200 OK Status text       : OK Headers           : [:status:\"200\", access-control-allow-credentials:\"true\", access-control-allow-headers:\"Authorization,X-HEADER-PAYLOAD,X-FITPASS-PAYLOAD, Cache-control, X-DEVICE-ID, X-STUDIO-ID, X-STUDIO-WITH-GROUP-ID,X-APP-VERSION, X-APPKEY,X-USER-ID, X-AUTHKEY, X-DEVICE-TYPE, X-DEVICE-TOKEN,Origin, X-Requested-With, Content-Ty
+---
+2026-09-05T17:15:25.205Z INFO | http call time taken  : 608 for url : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1
+---
+2026-09-05T17:15:25.205Z INFO | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {\"code\":200,\"message\":\"\",\"available_network\":[{\"center_name\":\"Gravitaz Gym Sector 55\",\"special_arrangement\":true,\"distance\":\"0.17 km\",\"studio_profile_photo\":\"https:\\/\\/cdn.fitimg.in\\/studios\\/studio1759551240-3lentmiyymxabsry68wb.jpg\",\"studio_logo\":\"https:\\/\\/cdn.fitimg.in\\/studios\\/studio1759829925-ittpsdzinkkgo3iz9s8a.png\",\"average_rating\":\"4.78\",\"about_studio\":\"<p>Push your fitness goals further at Gravitaz Gym with FITPASS. Equipped with advanced machines and expert trainers, t
+---
+2026-09-05T17:15:25.207Z INFO | HTTP Response - POST /api/offers/v1/offer/fitpass-centres 200 - 609ms
+---
+2026-09-05T17:16:22.937Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-05T17:16:22.937Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-05T17:16:22.938Z INFO | Requested for tenure specific pricing for OfferId---47, cityId--1
+---
+2026-09-05T17:16:22.938Z INFO | got request to send tenure specific pricing for offerId--47 and cityId--1
+---
+2026-09-05T17:16:22.938Z INFO | Found tenure specific pricing in cache for offerId: 47, cityId: 1
+---
+2026-09-05T17:16:22.938Z INFO | Returning tenure specific pricing from cache for offerId: 47, cityId: 1
+---
+2026-09-05T17:16:22.939Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/tenure 200 - 1ms
+---
+2026-09-05T17:16:23.405Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-05T17:16:23.405Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-05T17:16:23.405Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-05T17:16:23.405Z INFO | got request for offer details. OfferId------47
+---
+2026-09-05T17:16:23.406Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-05T17:16:23.406Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-05T17:16:23.407Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-05T17:22:53.281Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-05T17:22:53.281Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-05T17:22:53.281Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-05T17:22:53.281Z INFO | got request for offer details. OfferId------47
+---
+2026-09-05T17:22:53.282Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-05T17:22:53.282Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-05T17:22:53.283Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-05T17:22:53.504Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/price
+---
+2026-09-05T17:22:53.505Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/price
+---
+2026-09-05T17:22:53.505Z INFO | Requested for centre pricing for offer id 47 and city id 1
+---
+2026-09-05T17:22:53.505Z INFO | got request for pricing. CityId------1, offerId------47, tenureId------ONS01FPR03M
+---
+2026-09-05T17:22:53.506Z INFO | Found centre pricing in cache for offerId: 47, cityId: 1, tenureId: ONS01FPR03M
+---
+2026-09-05T17:22:53.506Z INFO | Returning centre pricing from cache for offerId: 47, cityId: 1, tenureId: ONS01FPR03M
+---
+2026-09-05T17:22:53.506Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/price 200 - 1ms
+---
+2026-09-05T17:23:04.622Z INFO | HTTP Request - POST /api/offers/v1/offer/47/user/685937193b04e613bd8a3e63/isContactLinked
+---
+2026-09-05T17:23:04.622Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/user/685937193b04e613bd8a3e63/isContactLinked
+---
+2026-09-05T17:23:04.623Z INFO | isContactLinked isContactLinkedRequest for offerId---47 and userId---685937193b04e613bd8a3e63
+---
+2026-09-05T17:23:04.623Z INFO | isContactLinked request for offerId---47, userId---685937193b04e613bd8a3e63
+---
+2026-09-05T17:23:04.627Z INFO | isContactLinked: checking phone number enrollment for offerId---47
+---
+2026-09-05T17:23:04.627Z INFO | inside fitpass service to check if phone number----9205294555 is already enrolled
+---
+2026-09-05T17:23:04.627Z INFO | Making http post call with 2s timeout, url: https://api.fitpass.live/thirdparty/onsurity/fitpass-active-user-check, body: FitpassActiveUserCheckRequest(mobileNumber=9205294555), headers: {x-auth-key=[KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN]} to get response with typeReference: class com.onsurity.offers.fitpass.fitPassResponse.FitpassActiveUserCheckResponse
+---
+2026-09-05T17:23:04.630Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : https://api.fitpass.live/thirdparty/onsurity/fitpass-active-user-check Method        : POST Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", x-auth-key:\"KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN\", Content-Type:\"application/json\", traceparent:\"00-aca8f87d63c5a1af9575513537cf5b4c-41f7645971e8d584-01\", elastic-apm-traceparent:\"00-aca8f87d63c5a1af9575513537cf5b4c-41f7645971e8d584-01\", tracestate:\"es=s:1\", Content-Length:\"30\"] 
+---
+2026-09-05T17:23:04.657Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : https://api.fitpass.live/thirdparty/onsurity/fitpass-active-user-check Method            : POST Status code       : 200 OK Status text       : OK Headers           : [:status:\"200\", access-control-allow-credentials:\"true\", access-control-allow-headers:\"Authorization,X-HEADER-PAYLOAD,X-FITPASS-PAYLOAD, Cache-control, X-DEVICE-ID, X-STUDIO-ID, X-STUDIO-WITH-GROUP-ID,X-APP-VERSION, X-APPKEY,X-USER-ID, X-AUTHKEY, X-DEVICE-TYPE, X-DEVICE-TOKEN,Origin, X-Requested-With, Content-T
+---
+2026-09-05T17:23:04.657Z INFO | http call with timeout 2s completed in 27 ms for url: https://api.fitpass.live/thirdparty/onsurity/fitpass-active-user-check
+---
+2026-09-05T17:23:04.657Z INFO | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {\"code\":200,\"message\":\"\",\"cycle_ends\":\"\",\"active_status\":false}, responseHttpHeaders: {:status=[200], access-control-allow-credentials=[true], access-control-allow-headers=[Authorization,X-HEADER-PAYLOAD,X-FITPASS-PAYLOAD, Cache-control, X-DEVICE-ID, X-STUDIO-ID, X-STUDIO-WITH-GROUP-ID,X-APP-VERSION, X-APPKEY,X-USER-ID, X-AUTHKEY, X-DEVICE-TYPE, X-DEVICE-TOKEN,Origin, X-Requested-With, Content-Type, Accept,X-DEVICE-OS,X-DEVICE-NAME, X-GROUP-EMAIL-ADDRESS,X-GROUP-MOBILE-NUMBER,X-STUDIO-GROUP-NAME,X-LOGIN-STUDIO
+---
+2026-09-05T17:23:04.657Z INFO | responseBody: FitpassActiveUserCheckResponse(code=200, message=, activeStatus=false, cycleEnds=)
+---
+2026-09-05T17:23:04.657Z INFO | Returning response: <200 OK OK,FitpassActiveUserCheckResponse(code=200, message=, activeStatus=false, cycleEnds=),[]>
+---
+2026-09-05T17:23:04.657Z INFO | called fitpass api url---https://api.fitpass.live/thirdparty/onsurity/fitpass-active-user-check with headers----[x-auth-key:\"KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN\"] to check if phone---9205294555 is allowed with request body----FitpassActiveUserCheckRequest(mobileNumber=9205294555) and got response-----<200 OK OK,FitpassActiveUserCheckResponse(code=200, message=, activeStatus=false, cycleEnds=),[]>
+---
+2026-09-05T17:23:04.657Z INFO | phone number---9205294555 is not enrolled with fitpass
+---
+2026-09-05T17:23:04.657Z INFO | isContactLinked: returning userAllowed true for offerId---47, userId---685937193b04e613bd8a3e63
+---
+2026-09-05T17:23:04.657Z INFO | HTTP Response - POST /api/offers/v1/offer/47/user/685937193b04e613bd8a3e63/isContactLinked 200 - 35ms
+---
+2026-09-05T17:23:04.857Z INFO | HTTP Request - POST /api/offers/v1/user/685937193b04e613bd8a3e63/tnc-condition
+---
+2026-09-05T17:23:04.857Z INFO | Authenticate this request - /api/offers/v1/user/685937193b04e613bd8a3e63/tnc-condition
+---
+2026-09-05T17:23:04.857Z INFO | Request validation Started 
+---
+2026-09-05T17:23:04.858Z INFO | Saving UserId--685937193b04e613bd8a3e63 tnc--UserSelectedTncRequest(version=12, skuId=47)
+---
+2026-09-05T17:23:04.864Z INFO | stored value in TNC userId --- 685937193b04e613bd8a3e63 session ---CityTncCacheRequest(skuId=47, cityTncDetail=null, cityTncPdfUrl=https://static-assets.onsurity.com/offers/Onsurity+T%26C+for+Fitpass.pdf, offerId=47, userId=685937193b04e613bd8a3e63, version=null, versionId=12, ipAddress=null)
+---
+2026-09-05T17:23:05.143Z INFO | HTTP Request - POST /api/offers/v1/user/685937193b04e613bd8a3e63/offer/47/transaction
+---
+2026-09-05T17:23:05.143Z INFO | Authenticate this request - /api/offers/v1/user/685937193b04e613bd8a3e63/offer/47/transaction
+---
+2026-09-05T17:23:05.143Z INFO | Request validation Started 
+---
+2026-09-05T17:23:05.144Z INFO | Requested for transaction creation for userId 685937193b04e613bd8a3e63 and offerID 47 with request body com.onsurity.offers.dto.request.TransactionRequestBody@50f252cc
+---
+2026-09-05T17:23:05.149Z INFO | Making http get call, url: http://globalbackend.onsurity.internal/api/v1/users/details?user_id=30f8ffb7-d308-4ff7-ab2e-301cbb211cb0, headers: {access_key=[token dpHau891H5uKt5ACrGKHENIuQLGL2JkD], app_version=[3.0], platform=[backend], Authorization=[Bearer eyJhbGciOiJIUzI1NiJ9.eyJhY2NvdW50SWQiOiJiMmY2ODVhMy00N2JlLTQ0M2QtYTJiMS0yODQ3Y2IxNTNiNzYiLCJpc1VzZXIiOnRydWUsImlkIjoiNjg1OTM3MTkzYjA0ZTYxM2JkOGEzZTYzIiwic2Vzc2lvbklkIjoiMTBlMzFhOTEtYzcyNi00MTYxLTgxMWQtYzk2MDk2MTExNDA0IiwiaXNzIjoib25zdXJpdHkiLCJpYXQiOjE3ODg2MjgyMDMsImV4cCI6MTc5MTIyMDIwM30.b6J22vYQKY8mnPBGu1_q6MOcrNN-lBFhn2NhDlp5Iio]} to get r
+---
+2026-09-05T17:23:05.150Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=30f8ffb7-d308-4ff7-ab2e-301cbb211cb0 Method        : GET Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", access_key:\"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD\", app_version:\"3.0\", platform:\"backend\", Authorization:\"Bearer eyJhbGciOiJIUzI1NiJ9.eyJhY2NvdW50SWQiOiJiMmY2ODVhMy00N2JlLTQ0M2QtYTJiMS0yODQ3Y2IxNTNiNzYiLCJpc1VzZXIiOnRydWUsImlkIjoiNjg1OTM3MTkzYjA0ZTYxM2JkOG
+---
+2026-09-05T17:23:05.188Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=30f8ffb7-d308-4ff7-ab2e-301cbb211cb0 Method            : GET Status code       : 200 OK Status text       : OK Headers           : [access-control-allow-credentials:\"true\", connection:\"keep-alive\", content-length:\"206\", content-security-policy:\"default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';
+---
+2026-09-05T17:23:05.188Z INFO | http call time taken  : 39 for url : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=30f8ffb7-d308-4ff7-ab2e-301cbb211cb0
+---
+2026-09-05T17:23:05.188Z INFO | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"success\":1,\"msg\":\"User found\",\"user\":{\"_id\":\"685937193b04e613bd8a3e63\",\"mobile_no\":\"9205294555\",\"country_id\":\"106\",\"first_name\":\"Shaveta Yadav\",\"docs\":[],\"allowed\":{\"notification\":false,\"whatsapp\":true}}},  responseEntity: {access-control-allow-credentials=[true], connection=[keep-alive], content-length=[206], content-security-policy=[default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src
+---
+2026-09-05T17:23:05.188Z INFO | responseBody: UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null))
+---
+2026-09-05T17:23:05.188Z INFO | Returning response: <200 OK OK,UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null)),[]>
+---
+2026-09-05T17:23:05.188Z INFO | got request for pricing. CityId------1, offerId------47, tenureId------ONS01FPR03M
+---
+2026-09-05T17:23:05.189Z INFO | Found centre pricing in cache for offerId: 47, cityId: 1, tenureId: ONS01FPR03M
+---
+2026-09-05T17:23:05.189Z INFO | Returning centre pricing from cache for offerId: 47, cityId: 1, tenureId: ONS01FPR03M
+---
+2026-09-05T17:23:05.195Z INFO | HTTP Response - POST /api/offers/v1/user/685937193b04e613bd8a3e63/offer/47/transaction 200 - 51ms
+---
+2026-09-05T17:23:05.319Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/price
+---
+2026-09-05T17:23:05.319Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/price
+---
+2026-09-05T17:23:05.319Z INFO | Requested for centre pricing for offer id 47 and city id 1
+---
+2026-09-05T17:23:05.319Z INFO | got request for pricing. CityId------1, offerId------47, tenureId------ONS01FPR03M
+---
+2026-09-05T17:23:05.320Z INFO | Found centre pricing in cache for offerId: 47, cityId: 1, tenureId: ONS01FPR03M
+---
+2026-09-05T17:23:05.320Z INFO | Returning centre pricing from cache for offerId: 47, cityId: 1, tenureId: ONS01FPR03M
+---
+2026-09-05T17:23:05.321Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/price 200 - 1ms
+---
+2026-09-05T17:24:07.470Z INFO | HTTP Request - POST /api/offers/v1/user/685937193b04e613bd8a3e63/validate
+---
+2026-09-05T17:24:07.471Z INFO | Exclude Auth this request - /api/offers/v1/user/685937193b04e613bd8a3e63/validate
+---
+2026-09-05T17:24:07.471Z INFO | Making http post call, url: http://identity.onsurity.internal/api/v1/users/685937193b04e613bd8a3e63/get-with-official-email-and-mobile, body: null, headers: {access_key=[token dpHau891H5uKt5ACrGKHENIuQLGL2JkD], app_version=[3.0], platform=[backend], Authorization=[Bearer null]} to get response with typeReference: class com.onsurity.offers.dto.response.userResponse.IdentityApiResponse 
+---
+2026-09-05T17:24:07.471Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : http://identity.onsurity.internal/api/v1/users/685937193b04e613bd8a3e63/get-with-official-email-and-mobile Method        : POST Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", access_key:\"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD\", app_version:\"3.0\", platform:\"backend\", Authorization:\"Bearer null\", Content-Length:\"0\", traceparent:\"00-598c313d5c22b1015fef408a3d5f28f3-6814b69e812921b1-01\", elastic-apm-traceparent:\"00-598c313d
+---
+2026-09-05T17:24:07.494Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://identity.onsurity.internal/api/v1/users/685937193b04e613bd8a3e63/get-with-official-email-and-mobile Method            : POST Status code       : 200 OK Status text       : OK Headers           : [connection:\"keep-alive\", content-length:\"529\", content-type:\"application/json\", date:\"Sat, 05 Sep 2026 17:24:07 GMT\", server:\"nginx/1.22.1\", x-trace-id:\"ded6d3dc-69ad-47bd-a448-acb05469e540\"] Request body  :  Response body     : {\"meta\":{\"statusCode\":\"OSPR_2000
+---
+2026-09-05T17:24:07.495Z INFO | http call time taken  : 23 for url : http://identity.onsurity.internal/api/v1/users/685937193b04e613bd8a3e63/get-with-official-email-and-mobile
+---
+2026-09-05T17:24:07.495Z INFO | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {\"meta\":{\"statusCode\":\"OSPR_2000\",\"responseMessage\":\"success\",\"isSuccess\":true},\"data\":{\"id\":\"685937193b04e613bd8a3e63\",\"firstName\":\"Shaveta Yadav\",\"userTypes\":[\"BENEFICIARY\"],\"active\":true,\"createdAt\":\"2025-06-23T13:21:03.000+00:00\",\"updatedAt\":\"1970-01-21T06:17:57.000+00:00\",\"userMobile\":{\"id\":\"26fe8863-1dd5-4f44-8edc-dabe9e112baa\",\"mobile\":\"9205294555\",\"countryCode\":\"IN\",\"dialCode\":\"+91\",\"isOfficial\":1,\"status\":true,\"userId\":\"685937193b04e613bd8a3e63\"},\"use
+---
+2026-09-05T17:24:07.872Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://employeesure.onsurity.internal/api/v1/policy/employer-policies?phone_number=9205294555 Method            : GET Status code       : 200 OK Status text       : OK Headers           : [access-control-allow-credentials:\"true\", connection:\"keep-alive\", content-length:\"1091\", content-security-policy:\"default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';scri
+---
+2026-09-05T17:24:07.872Z INFO | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"success\":1,\"data\":{\"employer_plans\":[{\"plan_details\":{\"_id\":\"2026_vidal_health_2025kar125_gd_ilmig_opal_1a_v1\",\"name\":\"Opal\",\"policy_type\":\"1A\",\"category\":\"health\",\"active\":1,\"employer_id\":\"OSHE-1663153445613\",\"parent_subscription_id\":\"OSHS-A23860055\",\"business_name\":\"KAR PARIVARTAN LLP\",\"purchase_date\":1787304909,\"claim_form_url\":[{\"title\":\"English\",\"url\":\"\"},{\"title\":\"Hindi\",\"url\":\"\"}],\"wellness_offerings\":[]},\"beneficiary_list\":[{\"_id\":\"OSHB-A6581348\"
+---
+2026-09-05T17:24:07.872Z INFO | EmployerId---OSHE-1663153445613  and UserId--685937193b04e613bd8a3e63 
+---
+2026-09-05T17:24:07.879Z INFO | Check purchase limit for user --685937193b04e613bd8a3e63 SkUId--47 status--SUCCESS 
+---
+2026-09-05T17:24:07.882Z INFO | checking inside fitpass service. Calling fitpass service to check if user---685937193b04e613bd8a3e63 is allowed to purchase
+---
+2026-09-05T17:24:07.924Z INFO | Employer found for userId---685937193b04e613bd8a3e63 and  isDiscountApplicable---false
+---
+2026-09-05T17:24:07.925Z INFO | HTTP Response - POST /api/offers/v1/user/685937193b04e613bd8a3e63/validate 200 - 453ms
+---
+2026-09-05T17:24:07.982Z INFO | HTTP Request - POST /api/offers/v1/orders/user/685937193b04e613bd8a3e63/cart
+---
+2026-09-05T17:24:07.982Z INFO | Exclude Auth this request - /api/offers/v1/orders/user/685937193b04e613bd8a3e63/cart
+---
+2026-09-05T17:24:07.983Z INFO | Create order from for user Id 685937193b04e613bd8a3e63
+---
+2026-09-05T17:24:07.984Z INFO | Making http get call, url: http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63, headers: {access_key=[token dpHau891H5uKt5ACrGKHENIuQLGL2JkD], app_version=[3.0], platform=[backend], Authorization=[Bearer null]} to get response with typeReference: com.onsurity.offers.services.UserService$1@38ae63e4
+---
+2026-09-05T17:24:07.984Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method        : GET Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", access_key:\"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD\", app_version:\"3.0\", platform:\"backend\", Authorization:\"Bearer null\", Content-Length:\"0\", traceparent:\"00-598c313d5c22b1015fef408a3d5f28f3-4be770faff2a44d9-01\", elastic-apm-traceparent:\"00-598c313d5c22b1015fef408
+---
+2026-09-05T17:24:08.023Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method            : GET Status code       : 200 OK Status text       : OK Headers           : [access-control-allow-credentials:\"true\", connection:\"keep-alive\", content-length:\"206\", content-security-policy:\"default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-a
+---
+2026-09-05T17:24:08.023Z INFO | http call time taken  : 39 for url : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63
+---
+2026-09-05T17:24:08.023Z INFO | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"success\":1,\"msg\":\"User found\",\"user\":{\"_id\":\"685937193b04e613bd8a3e63\",\"mobile_no\":\"9205294555\",\"country_id\":\"106\",\"first_name\":\"Shaveta Yadav\",\"docs\":[],\"allowed\":{\"notification\":false,\"whatsapp\":true}}},  responseEntity: {access-control-allow-credentials=[true], connection=[keep-alive], content-length=[206], content-security-policy=[default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src
+---
+2026-09-05T17:24:08.023Z INFO | responseBody: UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null))
+---
+2026-09-05T17:24:08.023Z INFO | Returning response: <200 OK OK,UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null)),[]>
+---
+2026-09-05T17:24:08.023Z INFO | List of order creation for UserId ---685937193b04e613bd8a3e63
+---
+2026-09-05T17:24:08.039Z INFO | HTTP Response - POST /api/offers/v1/orders/user/685937193b04e613bd8a3e63/cart 200 - 56ms
+---
+2026-09-05T17:24:27.989Z INFO | Message Received from Cart SQS - PaymentStatusResponseList(sqsCartPaymentConfirmationMessageList=[SQSCartPaymentConfirmationMessage(orderId=COSHOW-2022450, clientId=OFFER_PROD, paymentsTxnId=OS-PAY-050926ItdnWZSYxrLjhO, transactionAmount=5145.00, transactionDate=null, paymentStatus=SUCCESS, userId=685937193b04e613bd8a3e63, transactionTimeStamp=Sat Sep 05 17:24:27 UTC 2026, paymentMode=UPI, retryCount=null)])
+---
+2026-09-05T17:24:27.989Z INFO | SQS ---------SQSCartPaymentConfirmationMessage(orderId=COSHOW-2022450, clientId=OFFER_PROD, paymentsTxnId=OS-PAY-050926ItdnWZSYxrLjhO, transactionAmount=5145.00, transactionDate=null, paymentStatus=SUCCESS, userId=685937193b04e613bd8a3e63, transactionTimeStamp=Sat Sep 05 17:24:27 UTC 2026, paymentMode=UPI, retryCount=null)
+---
+2026-09-05T17:24:27.990Z INFO | Making http get call, url: http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63, headers: {access_key=[token dpHau891H5uKt5ACrGKHENIuQLGL2JkD], app_version=[3.0], platform=[backend], Authorization=[Bearer null]} to get response with typeReference: com.onsurity.offers.services.UserService$1@772ecfcd
+---
+2026-09-05T17:24:27.990Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method        : GET Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", access_key:\"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD\", app_version:\"3.0\", platform:\"backend\", Authorization:\"Bearer null\", Content-Length:\"0\", traceparent:\"00-bebd9601031baa4d8228a494943ddce6-406b403d9fb49475-01\", elastic-apm-traceparent:\"00-bebd9601031baa4d8228a49
+---
+2026-09-05T17:24:28.022Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method            : GET Status code       : 200 OK Status text       : OK Headers           : [access-control-allow-credentials:\"true\", connection:\"keep-alive\", content-length:\"206\", content-security-policy:\"default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-a
+---
+2026-09-05T17:24:28.022Z INFO | http call time taken  : 32 for url : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63
+---
+2026-09-05T17:24:28.022Z INFO | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"success\":1,\"msg\":\"User found\",\"user\":{\"_id\":\"685937193b04e613bd8a3e63\",\"mobile_no\":\"9205294555\",\"country_id\":\"106\",\"first_name\":\"Shaveta Yadav\",\"docs\":[],\"allowed\":{\"notification\":false,\"whatsapp\":true}}},  responseEntity: {access-control-allow-credentials=[true], connection=[keep-alive], content-length=[206], content-security-policy=[default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src
+---
+2026-09-05T17:24:28.022Z INFO | responseBody: UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null))
+---
+2026-09-05T17:24:28.023Z INFO | Returning response: <200 OK OK,UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null)),[]>
+---
+2026-09-05T17:24:28.033Z INFO | Check purchase limit for user --685937193b04e613bd8a3e63 SkUId--47 status--SUCCESS 
+---
+2026-09-05T17:24:28.034Z INFO | checking inside fitpass service. Calling fitpass service to check if user---685937193b04e613bd8a3e63 is allowed to purchase
+---
+2026-09-05T17:24:28.078Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://identity.onsurity.internal/api/v1/dependents/30f8ffb7-d308-4ff7-ab2e-301cbb211cb0 Method            : GET Status code       : 200 OK Status text       : OK Headers           : [connection:\"keep-alive\", content-length:\"446\", content-type:\"application/json\", date:\"Sat, 05 Sep 2026 17:24:28 GMT\", server:\"nginx/1.22.1\", x-trace-id:\"0102a6d1-390f-43b0-845d-5b20b208c5c3\"] Request body  :  Response body     : {\"meta\":{\"statusCode\":\"OSPR_2000\",\"responseMessag
+---
+2026-09-05T17:24:28.078Z INFO | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"statusCode\":\"OSPR_2000\",\"responseMessage\":\"success\",\"isSuccess\":true},\"data\":{\"primaryUserId\":\"685937193b04e613bd8a3e63\",\"dependents\":[{\"id\":\"30f8ffb7-d308-4ff7-ab2e-301cbb211cb0\",\"beneficiaryId\":\"OSHB-A6581348\",\"name\":\"Shaveta Yadav\",\"gender\":\"Female\",\"mobileNumber\":null,\"email\":null,\"dob\":\"02/05/1980\",\"relationship\":\"Self\",\"status\":\"ACTIVE\",\"createdAt\":\"2025-06-23T11:14:33.000+00:00\",\"updatedAt\":\"2025-06-24T14:36:42.444+00:00\"}]}},  responseEntity: {
+---
+2026-09-05T17:24:28.079Z INFO | responseBody: DependentDetails(meta=IdentityMeta(statusCode=OSPR_2000, responseMessage=success, isSuccess=true), data=IdentityDependentData(primaryUserId=685937193b04e613bd8a3e63, dependents=[IdentityDependentInfo(id=30f8ffb7-d308-4ff7-ab2e-301cbb211cb0, beneficiaryId=OSHB-A6581348, name=Shaveta Yadav, gender=Female, mobileNumber=null, email=null, dob=02/05/1980, relationship=Self, status=ACTIVE, createdAt=2025-06-23T11:14:33.000+00:00, updatedAt=2025-06-24T14:36:42.444+00:00)]))
+---
+2026-09-05T17:24:28.079Z INFO | Returning response: <200 OK OK,DependentDetails(meta=IdentityMeta(statusCode=OSPR_2000, responseMessage=success, isSuccess=true), data=IdentityDependentData(primaryUserId=685937193b04e613bd8a3e63, dependents=[IdentityDependentInfo(id=30f8ffb7-d308-4ff7-ab2e-301cbb211cb0, beneficiaryId=OSHB-A6581348, name=Shaveta Yadav, gender=Female, mobileNumber=null, email=null, dob=02/05/1980, relationship=Self, status=ACTIVE, createdAt=2025-06-23T11:14:33.000+00:00, updatedAt=2025-06-24T14:36:42.444+00:00)])),[]>
+---
+2026-09-05T17:24:29.247Z INFO | called fitpass enrollment API with url---https://api.fitpass.live/thirdparty/onsurity/activate-membership to enroll phone---9205294555 with request body---FitpassEnrollmentRequest(userName=Shaveta Yadav, emailAddress=null, mobileNumber=9205294555, userCity=null, productSku=ONS01FPR03M, onsurityUniqueIdentifier=30f8ffb7-d308-4ff7-ab2e-301cbb211cb0, onsurityOrderNumber=COSHOW-2022450, paymentTransactionDate=2026-09-05) for primary user id---685937193b04e613bd8a3e63 and got Http Status OK and code---200
+---
+2026-09-05T17:24:44.706Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-05T17:24:44.706Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-05T17:24:44.707Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-05T17:24:44.707Z INFO | got request for offer details. OfferId------47
+---
+2026-09-05T17:24:44.708Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-05T17:24:44.708Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-05T17:24:44.708Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-05T17:29:07.151Z INFO | HTTP Request - GET /api/vouchers/v1/vouchers
+---
+2026-09-05T17:29:07.151Z INFO | Authenticate this request - /api/vouchers/v1/vouchers
+---
+2026-09-05T17:29:07.151Z INFO | Request validation Started 
+---
+2026-09-05T17:29:07.151Z INFO | Fetching vouchers for page: 1, size: 10, type: PREMIUM, userId: 685937193b04e613bd8a3e63
+---
+2026-09-05T17:29:07.154Z INFO | Fetched Premium vouchers for userId: 685937193b04e613bd8a3e63
+---
+2026-09-05T17:29:07.156Z INFO | HTTP Response - GET /api/vouchers/v1/vouchers 200 - 5ms
+---
+2026-09-05T17:29:07.183Z INFO | HTTP Request - GET /api/vouchers/v1/vouchers
+---
+2026-09-05T17:29:07.183Z INFO | Authenticate this request - /api/vouchers/v1/vouchers
+---
+2026-09-05T17:29:07.183Z INFO | Request validation Started 
+---
+2026-09-05T17:29:07.183Z INFO | Fetching vouchers for page: 1, size: 10, type: GENERIC, userId: 685937193b04e613bd8a3e63
+---
+2026-09-05T17:29:07.183Z INFO | Fetching generic vouchers for page: 1, size: 10
+---
+2026-09-05T17:29:07.187Z INFO | Found 6 valid vouchers
+---
+2026-09-05T17:29:07.190Z INFO | Fetched Generic vouchers for userId: 685937193b04e613bd8a3e63
+---
+2026-09-05T17:29:07.191Z INFO | HTTP Response - GET /api/vouchers/v1/vouchers 200 - 7ms
+---
+2026-09-05T17:29:22.782Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-05T17:29:22.783Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-05T17:29:22.783Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-05T17:29:22.783Z INFO | got request for offer details. OfferId------47
+---
+2026-09-05T17:29:22.784Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-05T17:29:22.784Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-05T17:29:22.784Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-05T17:29:39.342Z INFO | HTTP Request - GET /api/offers/v1/offer/master/workout-activity
+---
+2026-09-05T17:29:39.342Z INFO | Exclude Auth this request - /api/offers/v1/offer/master/workout-activity
+---
+2026-09-05T17:29:39.342Z INFO | Requested for master WorkoutActivity
+---
+2026-09-05T17:29:39.342Z INFO | Fetching all workout activities from DB
+---
+2026-09-05T17:29:39.347Z INFO | HTTP Response - GET /api/offers/v1/offer/master/workout-activity 200 - 4ms
+---
+2026-09-05T17:29:39.383Z INFO | HTTP Request - POST /api/offers/v1/offer/fitpass-centres
+---
+2026-09-05T17:29:39.383Z INFO | Exclude Auth this request - /api/offers/v1/offer/fitpass-centres
+---
+2026-09-05T17:29:39.384Z INFO | Requested for centre details for fitpass offer id null
+---
+2026-09-05T17:29:39.384Z INFO | Making http post call, url: https://api.fitpass.live/thirdparty/onsurity/available-network?page=1, body: FitPassCentreListRequest(latitude=28.4254828, longitude=77.107262, activity_id=[], distance=10, offerId=null), headers: {x-auth-key=[KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN]} to get response with typeReference: class java.lang.String 
+---
+2026-09-05T17:29:39.384Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1 Method        : POST Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", x-auth-key:\"KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN\", Content-Type:\"application/json\", traceparent:\"00-27d232298a21511ed449635ef89a39b3-dec127d9257416c0-01\", elastic-apm-traceparent:\"00-27d232298a21511ed449635ef89a39b3-dec127d9257416c0-01\", tracestate:\"es=s:1\", Content-Length:\"80\"] R
+---
+2026-09-05T17:29:39.994Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1 Method            : POST Status code       : 200 OK Status text       : OK Headers           : [:status:\"200\", access-control-allow-credentials:\"true\", access-control-allow-headers:\"Authorization,X-HEADER-PAYLOAD,X-FITPASS-PAYLOAD, Cache-control, X-DEVICE-ID, X-STUDIO-ID, X-STUDIO-WITH-GROUP-ID,X-APP-VERSION, X-APPKEY,X-USER-ID, X-AUTHKEY, X-DEVICE-TYPE, X-DEVICE-TOKEN,Origin, X-Requested-With, Content-Ty
+---
+2026-09-05T17:29:39.994Z INFO | http call time taken  : 610 for url : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1
+---
+2026-09-05T17:29:39.995Z INFO | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {\"code\":200,\"message\":\"\",\"available_network\":[{\"center_name\":\"Gravitaz Gym Sector 55\",\"special_arrangement\":true,\"distance\":\"0.17 km\",\"studio_profile_photo\":\"https:\\/\\/cdn.fitimg.in\\/studios\\/studio1759551240-3lentmiyymxabsry68wb.jpg\",\"studio_logo\":\"https:\\/\\/cdn.fitimg.in\\/studios\\/studio1759829925-ittpsdzinkkgo3iz9s8a.png\",\"average_rating\":\"4.78\",\"about_studio\":\"<p>Push your fitness goals further at Gravitaz Gym with FITPASS. Equipped with advanced machines and expert trainers, t
+---
+2026-09-05T17:29:39.996Z INFO | HTTP Response - POST /api/offers/v1/offer/fitpass-centres 200 - 612ms
+---
+2026-09-05T17:29:43.906Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-05T17:29:43.906Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-05T17:29:43.906Z INFO | Requested for tenure specific pricing for OfferId---47, cityId--1
+---
+2026-09-05T17:29:43.906Z INFO | got request to send tenure specific pricing for offerId--47 and cityId--1
+---
+2026-09-05T17:29:43.907Z INFO | Found tenure specific pricing in cache for offerId: 47, cityId: 1
+---
+2026-09-05T17:29:43.907Z INFO | Returning tenure specific pricing from cache for offerId: 47, cityId: 1
+---
+2026-09-05T17:29:43.907Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/tenure 200 - 1ms
+---
+2026-09-05T17:29:56.799Z INFO | HTTP Request - GET /api/offers/v5/home
+---
+2026-09-05T17:29:56.799Z INFO | Exclude Auth this request - /api/offers/v5/home
+---
+2026-09-05T17:29:56.799Z INFO | Fetch the Home page Offers
+---
+2026-09-05T17:29:56.799Z INFO | got request for home page offers. Version------5
+---
+2026-09-05T17:29:56.800Z INFO | Found home page in cache for version: 5
+---
+2026-09-05T17:29:56.800Z INFO | Returning home page offers from cache for version: 5
+---
+2026-09-05T17:29:56.800Z INFO | HTTP Response - GET /api/offers/v5/home 200 - 1ms
+---
+2026-09-05T17:31:52.734Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-05T17:31:52.734Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-05T17:31:52.735Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-05T17:31:52.735Z INFO | got request for offer details. OfferId------47
+---
+2026-09-05T17:31:52.736Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-05T17:31:52.736Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-05T17:31:52.736Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-05T17:32:21.360Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-05T17:32:21.360Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-05T17:32:21.360Z INFO | Requested for tenure specific pricing for OfferId---47, cityId--1
+---
+2026-09-05T17:32:21.360Z INFO | got request to send tenure specific pricing for offerId--47 and cityId--1
+---
+2026-09-05T17:32:21.360Z INFO | Found tenure specific pricing in cache for offerId: 47, cityId: 1
+---
+2026-09-05T17:32:21.360Z INFO | Returning tenure specific pricing from cache for offerId: 47, cityId: 1
+---
+2026-09-05T17:32:21.361Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/tenure 200 - 1ms
+---
+2026-09-06T03:30:15.811Z INFO | Making http get call, url: http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63, headers: {access_key=[token dpHau891H5uKt5ACrGKHENIuQLGL2JkD], app_version=[3.0], platform=[backend], Authorization=[Bearer null]} to get response with typeReference: com.onsurity.offers.services.UserService$1@530cd4a0
+---
+2026-09-06T03:30:15.812Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method        : GET Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", access_key:\"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD\", app_version:\"3.0\", platform:\"backend\", Authorization:\"Bearer null\", Content-Length:\"0\", traceparent:\"00-72d012a1cd351eec7dd2c39fce700552-6f60c15ec405d5dc-01\", elastic-apm-traceparent:\"00-72d012a1cd351eec7dd2c39
+---
+2026-09-06T03:30:15.844Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method            : GET Status code       : 200 OK Status text       : OK Headers           : [access-control-allow-credentials:\"true\", connection:\"keep-alive\", content-length:\"206\", content-security-policy:\"default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-a
+---
+2026-09-06T03:30:15.844Z INFO | http call time taken  : 33 for url : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63
+---
+2026-09-06T03:30:15.845Z INFO | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"success\":1,\"msg\":\"User found\",\"user\":{\"_id\":\"685937193b04e613bd8a3e63\",\"mobile_no\":\"9205294555\",\"country_id\":\"106\",\"first_name\":\"Shaveta Yadav\",\"docs\":[],\"allowed\":{\"notification\":false,\"whatsapp\":true}}},  responseEntity: {access-control-allow-credentials=[true], connection=[keep-alive], content-length=[206], content-security-policy=[default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src
+---
+2026-09-06T03:30:15.845Z INFO | responseBody: UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null))
+---
+2026-09-06T03:30:15.845Z INFO | Returning response: <200 OK OK,UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null)),[]>
+---
+2026-09-06T03:30:15.845Z INFO | Making http get call, url: http://identity.onsurity.internal/api/v1/addresses/fetch-single/152a2b6c-2dd4-4115-a43c-3a131cfe9f47, headers: {access_key=[token dpHau891H5uKt5ACrGKHENIuQLGL2JkD], app_version=[3.0], platform=[backend], Authorization=[Bearer null], x-user-id=[685937193b04e613bd8a3e63]} to get response with typeReference: com.onsurity.offers.services.UserService$2@6425b0fe
+---
+2026-09-06T03:30:15.845Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : http://identity.onsurity.internal/api/v1/addresses/fetch-single/152a2b6c-2dd4-4115-a43c-3a131cfe9f47 Method        : GET Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", access_key:\"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD\", app_version:\"3.0\", platform:\"backend\", Authorization:\"Bearer null\", x-user-id:\"685937193b04e613bd8a3e63\", Content-Length:\"0\", traceparent:\"00-72d012a1cd351eec7dd2c39fce700552-322f032d4bf04da2-01\", elas
+---
+2026-09-06T03:59:24.503Z INFO | HTTP Request - GET /api/offers/v5/home
+---
+2026-09-06T03:59:24.503Z INFO | Exclude Auth this request - /api/offers/v5/home
+---
+2026-09-06T03:59:24.503Z INFO | Fetch the Home page Offers
+---
+2026-09-06T03:59:24.503Z INFO | got request for home page offers. Version------5
+---
+2026-09-06T03:59:24.504Z INFO | Found home page in cache for version: 5
+---
+2026-09-06T03:59:24.504Z INFO | Returning home page offers from cache for version: 5
+---
+2026-09-06T03:59:24.505Z INFO | HTTP Response - GET /api/offers/v5/home 200 - 1ms
+---
+2026-09-06T04:00:07.558Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-06T04:00:07.558Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-06T04:00:07.559Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-06T04:00:07.559Z INFO | got request for offer details. OfferId------47
+---
+2026-09-06T04:00:07.560Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-06T04:00:07.560Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-06T04:00:07.560Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-06T04:00:48.256Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-06T04:00:48.256Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-06T04:00:48.256Z INFO | Requested for tenure specific pricing for OfferId---47, cityId--1
+---
+2026-09-06T04:00:48.256Z INFO | got request to send tenure specific pricing for offerId--47 and cityId--1
+---
+2026-09-06T04:00:48.257Z INFO | Found tenure specific pricing in cache for offerId: 47, cityId: 1
+---
+2026-09-06T04:00:48.257Z INFO | Returning tenure specific pricing from cache for offerId: 47, cityId: 1
+---
+2026-09-06T04:00:48.257Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/tenure 200 - 1ms
+---
+2026-09-06T04:00:48.326Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-06T04:00:48.326Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-06T04:00:48.326Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-06T04:00:48.326Z INFO | got request for offer details. OfferId------47
+---
+2026-09-06T04:00:48.327Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-06T04:00:48.327Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-06T04:00:48.328Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-07T06:33:56.412Z INFO | HTTP Request - GET /api/offers/v5/home
+---
+2026-09-07T06:33:56.412Z INFO | Exclude Auth this request - /api/offers/v5/home
+---
+2026-09-07T06:33:56.412Z INFO | Fetch the Home page Offers
+---
+2026-09-07T06:33:56.412Z INFO | got request for home page offers. Version------5
+---
+2026-09-07T06:33:56.413Z INFO | Found home page in cache for version: 5
+---
+2026-09-07T06:33:56.413Z INFO | Returning home page offers from cache for version: 5
+---
+2026-09-07T06:33:56.414Z INFO | HTTP Response - GET /api/offers/v5/home 200 - 1ms
+---
+2026-09-07T07:27:01.497Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-07T07:27:01.497Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-07T07:27:01.498Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-07T07:27:01.498Z INFO | got request for offer details. OfferId------47
+---
+2026-09-07T07:27:01.498Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-07T07:27:01.498Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-07T07:27:01.499Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-07T07:27:11.035Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-07T07:27:11.035Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-07T07:27:11.035Z INFO | Requested for tenure specific pricing for OfferId---47, cityId--1
+---
+2026-09-07T07:27:11.035Z INFO | got request to send tenure specific pricing for offerId--47 and cityId--1
+---
+2026-09-07T07:27:11.036Z INFO | Found tenure specific pricing in cache for offerId: 47, cityId: 1
+---
+2026-09-07T07:27:11.036Z INFO | Returning tenure specific pricing from cache for offerId: 47, cityId: 1
+---
+2026-09-07T07:27:11.037Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/tenure 200 - 1ms
+---
+2026-09-07T07:27:36.545Z INFO | HTTP Request - GET /api/offers/v1/offer/master/workout-activity
+---
+2026-09-07T07:27:36.545Z INFO | Exclude Auth this request - /api/offers/v1/offer/master/workout-activity
+---
+2026-09-07T07:27:36.545Z INFO | Requested for master WorkoutActivity
+---
+2026-09-07T07:27:36.545Z INFO | Fetching all workout activities from DB
+---
+2026-09-07T07:27:36.549Z INFO | HTTP Response - GET /api/offers/v1/offer/master/workout-activity 200 - 4ms
+---
+2026-09-07T07:27:36.603Z INFO | HTTP Request - POST /api/offers/v1/offer/fitpass-centres
+---
+2026-09-07T07:27:36.603Z INFO | Exclude Auth this request - /api/offers/v1/offer/fitpass-centres
+---
+2026-09-07T07:27:36.603Z INFO | Requested for centre details for fitpass offer id null
+---
+2026-09-07T07:27:36.603Z INFO | Making http post call, url: https://api.fitpass.live/thirdparty/onsurity/available-network?page=1, body: FitPassCentreListRequest(latitude=28.5114483, longitude=77.0898916, activity_id=[], distance=10, offerId=null), headers: {x-auth-key=[KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN]} to get response with typeReference: class java.lang.String 
+---
+2026-09-07T07:27:36.603Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1 Method        : POST Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", x-auth-key:\"KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN\", Content-Type:\"application/json\", traceparent:\"00-127e71a70364e70b17d41086411dfad8-44f7a8952249f6f1-01\", elastic-apm-traceparent:\"00-127e71a70364e70b17d41086411dfad8-44f7a8952249f6f1-01\", tracestate:\"es=s:1\", Content-Length:\"81\"] R
+---
+2026-09-07T07:27:37.232Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1 Method            : POST Status code       : 200 OK Status text       : OK Headers           : [:status:\"200\", access-control-allow-credentials:\"true\", access-control-allow-headers:\"Authorization,X-HEADER-PAYLOAD,X-FITPASS-PAYLOAD, Cache-control, X-DEVICE-ID, X-STUDIO-ID, X-STUDIO-WITH-GROUP-ID,X-APP-VERSION, X-APPKEY,X-USER-ID, X-AUTHKEY, X-DEVICE-TYPE, X-DEVICE-TOKEN,Origin, X-Requested-With, Content-Ty
+---
+2026-09-07T07:27:37.232Z INFO | http call time taken  : 629 for url : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1
+---
+2026-09-07T07:27:37.233Z INFO | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {\"code\":200,\"message\":\"\",\"available_network\":[{\"center_name\":\"Brown Fitness Gym Kapashera\",\"special_arrangement\":false,\"distance\":\"1.20 km\",\"studio_profile_photo\":\"https:\\/\\/cdn.fitimg.in\\/studios\\/studio1787137721-y3z0wknws72mrtuxd0ws.png\",\"studio_logo\":\"https:\\/\\/cdn.fitimg.in\\/studios\\/studio1787134696-ieuaazsyiilv6nlskvdx.png\",\"average_rating\":\"5\",\"about_studio\":\"<p>Brown Fitness Gym, now on FITPASS, welcomes you to a premium fitness experience. Access our modern facilities and
+---
+2026-09-07T07:27:37.234Z INFO | HTTP Response - POST /api/offers/v1/offer/fitpass-centres 200 - 631ms
+---
+2026-09-07T08:25:30.906Z INFO | HTTP Request - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T08:25:30.906Z INFO | Exclude Auth this request - /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T08:25:30.927Z INFO | Making http get call, url: http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63, headers: {access_key=[token dpHau891H5uKt5ACrGKHENIuQLGL2JkD], app_version=[3.0], platform=[backend], Authorization=[Bearer null]} to get response with typeReference: com.onsurity.offers.services.UserService$1@45576933
+---
+2026-09-07T08:25:30.927Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method        : GET Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", access_key:\"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD\", app_version:\"3.0\", platform:\"backend\", Authorization:\"Bearer null\", Content-Length:\"0\", traceparent:\"00-badaa92dfccd118a8b7d01a716e4ced5-ae8622b3b0ec9428-01\", elastic-apm-traceparent:\"00-badaa92dfccd118a8b7d01a
+---
+2026-09-07T08:25:30.963Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method            : GET Status code       : 200 OK Status text       : OK Headers           : [access-control-allow-credentials:\"true\", connection:\"keep-alive\", content-length:\"206\", content-security-policy:\"default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-a
+---
+2026-09-07T08:25:30.963Z INFO | http call time taken  : 36 for url : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63
+---
+2026-09-07T08:25:30.963Z INFO | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"success\":1,\"msg\":\"User found\",\"user\":{\"_id\":\"685937193b04e613bd8a3e63\",\"mobile_no\":\"9205294555\",\"country_id\":\"106\",\"first_name\":\"Shaveta Yadav\",\"docs\":[],\"allowed\":{\"notification\":false,\"whatsapp\":true}}},  responseEntity: {access-control-allow-credentials=[true], connection=[keep-alive], content-length=[206], content-security-policy=[default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src
+---
+2026-09-07T08:25:30.963Z INFO | responseBody: UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null))
+---
+2026-09-07T08:25:30.963Z INFO | Returning response: <200 OK OK,UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null)),[]>
+---
+2026-09-07T08:25:30.964Z INFO | HTTP Response - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450 200 - 57ms
+---
+2026-09-07T09:54:00.573Z INFO | HTTP Request - GET /api/offers/v5/home
+---
+2026-09-07T09:54:00.573Z INFO | Exclude Auth this request - /api/offers/v5/home
+---
+2026-09-07T09:54:00.573Z INFO | Fetch the Home page Offers
+---
+2026-09-07T09:54:00.573Z INFO | got request for home page offers. Version------5
+---
+2026-09-07T09:54:00.574Z INFO | Found home page in cache for version: 5
+---
+2026-09-07T09:54:00.574Z INFO | Returning home page offers from cache for version: 5
+---
+2026-09-07T09:54:00.575Z INFO | HTTP Response - GET /api/offers/v5/home 200 - 1ms
+---
+2026-09-07T09:54:04.338Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-07T09:54:04.339Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-07T09:54:04.339Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-07T09:54:04.339Z INFO | got request for offer details. OfferId------47
+---
+2026-09-07T09:54:04.340Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-07T09:54:04.340Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-07T09:54:04.340Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-07T09:54:10.177Z INFO | HTTP Request - GET /api/offers/v1/offer/master/workout-activity
+---
+2026-09-07T09:54:10.177Z INFO | Exclude Auth this request - /api/offers/v1/offer/master/workout-activity
+---
+2026-09-07T09:54:10.177Z INFO | Requested for master WorkoutActivity
+---
+2026-09-07T09:54:10.177Z INFO | Fetching all workout activities from DB
+---
+2026-09-07T09:54:10.181Z INFO | HTTP Response - GET /api/offers/v1/offer/master/workout-activity 200 - 3ms
+---
+2026-09-07T09:54:10.217Z INFO | HTTP Request - POST /api/offers/v1/offer/fitpass-centres
+---
+2026-09-07T09:54:10.217Z INFO | Exclude Auth this request - /api/offers/v1/offer/fitpass-centres
+---
+2026-09-07T09:54:10.218Z INFO | Requested for centre details for fitpass offer id null
+---
+2026-09-07T09:54:10.218Z INFO | Making http post call, url: https://api.fitpass.live/thirdparty/onsurity/available-network?page=1, body: FitPassCentreListRequest(latitude=28.5114621, longitude=77.0899105, activity_id=[], distance=10, offerId=null), headers: {x-auth-key=[KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN]} to get response with typeReference: class java.lang.String 
+---
+2026-09-07T09:54:10.218Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1 Method        : POST Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", x-auth-key:\"KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN\", Content-Type:\"application/json\", traceparent:\"00-f49d7b4fd83a380118fa3141cc149c2e-de53d704f20a9dbe-01\", elastic-apm-traceparent:\"00-f49d7b4fd83a380118fa3141cc149c2e-de53d704f20a9dbe-01\", tracestate:\"es=s:1\", Content-Length:\"81\"] R
+---
+2026-09-07T09:54:10.867Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1 Method            : POST Status code       : 200 OK Status text       : OK Headers           : [:status:\"200\", access-control-allow-credentials:\"true\", access-control-allow-headers:\"Authorization,X-HEADER-PAYLOAD,X-FITPASS-PAYLOAD, Cache-control, X-DEVICE-ID, X-STUDIO-ID, X-STUDIO-WITH-GROUP-ID,X-APP-VERSION, X-APPKEY,X-USER-ID, X-AUTHKEY, X-DEVICE-TYPE, X-DEVICE-TOKEN,Origin, X-Requested-With, Content-Ty
+---
+2026-09-07T09:54:10.867Z INFO | http call time taken  : 649 for url : https://api.fitpass.live/thirdparty/onsurity/available-network?page=1
+---
+2026-09-07T09:54:10.867Z INFO | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {\"code\":200,\"message\":\"\",\"available_network\":[{\"center_name\":\"Brown Fitness Gym Kapashera\",\"special_arrangement\":false,\"distance\":\"1.20 km\",\"studio_profile_photo\":\"https:\\/\\/cdn.fitimg.in\\/studios\\/studio1787137721-y3z0wknws72mrtuxd0ws.png\",\"studio_logo\":\"https:\\/\\/cdn.fitimg.in\\/studios\\/studio1787134696-ieuaazsyiilv6nlskvdx.png\",\"average_rating\":\"5\",\"about_studio\":\"<p>Brown Fitness Gym, now on FITPASS, welcomes you to a premium fitness experience. Access our modern facilities and
+---
+2026-09-07T09:54:10.869Z INFO | HTTP Response - POST /api/offers/v1/offer/fitpass-centres 200 - 650ms
+---
+2026-09-07T09:54:20.977Z INFO | HTTP Request - GET /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-07T09:54:20.978Z INFO | Exclude Auth this request - /api/offers/v1/offer/47/city/1/tenure
+---
+2026-09-07T09:54:20.978Z INFO | Requested for tenure specific pricing for OfferId---47, cityId--1
+---
+2026-09-07T09:54:20.978Z INFO | got request to send tenure specific pricing for offerId--47 and cityId--1
+---
+2026-09-07T09:54:20.978Z INFO | Found tenure specific pricing in cache for offerId: 47, cityId: 1
+---
+2026-09-07T09:54:20.978Z INFO | Returning tenure specific pricing from cache for offerId: 47, cityId: 1
+---
+2026-09-07T09:54:20.979Z INFO | HTTP Response - GET /api/offers/v1/offer/47/city/1/tenure 200 - 1ms
+---
+2026-09-07T10:11:22.997Z INFO | HTTP Request - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:22.997Z INFO | Exclude Auth this request - /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:23.019Z INFO | Making http get call, url: http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63, headers: {access_key=[token dpHau891H5uKt5ACrGKHENIuQLGL2JkD], app_version=[3.0], platform=[backend], Authorization=[Bearer null]} to get response with typeReference: com.onsurity.offers.services.UserService$1@17dcd9a0
+---
+2026-09-07T10:11:23.019Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method        : GET Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", access_key:\"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD\", app_version:\"3.0\", platform:\"backend\", Authorization:\"Bearer null\", Content-Length:\"0\", traceparent:\"00-eb2a50a31f82991bd79f3811a929e700-ca879d10b16af6e3-01\", elastic-apm-traceparent:\"00-eb2a50a31f82991bd79f381
+---
+2026-09-07T10:11:23.059Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method            : GET Status code       : 200 OK Status text       : OK Headers           : [access-control-allow-credentials:\"true\", connection:\"keep-alive\", content-length:\"206\", content-security-policy:\"default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-a
+---
+2026-09-07T10:11:23.059Z INFO | http call time taken  : 40 for url : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63
+---
+2026-09-07T10:11:23.059Z INFO | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"success\":1,\"msg\":\"User found\",\"user\":{\"_id\":\"685937193b04e613bd8a3e63\",\"mobile_no\":\"9205294555\",\"country_id\":\"106\",\"first_name\":\"Shaveta Yadav\",\"docs\":[],\"allowed\":{\"notification\":false,\"whatsapp\":true}}},  responseEntity: {access-control-allow-credentials=[true], connection=[keep-alive], content-length=[206], content-security-policy=[default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src
+---
+2026-09-07T10:11:23.059Z INFO | responseBody: UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null))
+---
+2026-09-07T10:11:23.059Z INFO | Returning response: <200 OK OK,UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null)),[]>
+---
+2026-09-07T10:11:23.060Z INFO | HTTP Response - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450 200 - 62ms
+---
+2026-09-07T10:11:53.234Z INFO | HTTP Request - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:53.235Z INFO | Exclude Auth this request - /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:53.254Z INFO | Making http get call, url: http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63, headers: {access_key=[token dpHau891H5uKt5ACrGKHENIuQLGL2JkD], app_version=[3.0], platform=[backend], Authorization=[Bearer null]} to get response with typeReference: com.onsurity.offers.services.UserService$1@42af7033
+---
+2026-09-07T10:11:53.255Z INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method        : GET Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", access_key:\"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD\", app_version:\"3.0\", platform:\"backend\", Authorization:\"Bearer null\", Content-Length:\"0\", traceparent:\"00-71f686d7da9d29990725c9bc5a79b936-7af5e6ad1e4d4472-01\", elastic-apm-traceparent:\"00-71f686d7da9d29990725c9b
+---
+2026-09-07T10:11:53.293Z INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63 Method            : GET Status code       : 200 OK Status text       : OK Headers           : [access-control-allow-credentials:\"true\", connection:\"keep-alive\", content-length:\"206\", content-security-policy:\"default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-a
+---
+2026-09-07T10:11:53.293Z INFO | http call time taken  : 39 for url : http://globalbackend.onsurity.internal/api/v1/users/details?user_id=685937193b04e613bd8a3e63
+---
+2026-09-07T10:11:53.293Z INFO | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"success\":1,\"msg\":\"User found\",\"user\":{\"_id\":\"685937193b04e613bd8a3e63\",\"mobile_no\":\"9205294555\",\"country_id\":\"106\",\"first_name\":\"Shaveta Yadav\",\"docs\":[],\"allowed\":{\"notification\":false,\"whatsapp\":true}}},  responseEntity: {access-control-allow-credentials=[true], connection=[keep-alive], content-length=[206], content-security-policy=[default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src
+---
+2026-09-07T10:11:53.293Z INFO | responseBody: UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null))
+---
+2026-09-07T10:11:53.293Z INFO | Returning response: <200 OK OK,UserResponse(success=1, message=User found, user=User(id=685937193b04e613bd8a3e63, firstName=Shaveta Yadav, lastName=null, countryId=106, mobileNo=9205294555, emailId=null)),[]>
+---
+2026-09-07T10:11:53.294Z INFO | HTTP Response - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450 200 - 58ms
+---
+2026-09-07T14:24:34.631Z INFO | HTTP Request - GET /api/offers/v2/offer/47
+---
+2026-09-07T14:24:34.631Z INFO | Exclude Auth this request - /api/offers/v2/offer/47
+---
+2026-09-07T14:24:34.632Z INFO | Fetch the Offer detail for OfferId -47
+---
+2026-09-07T14:24:34.632Z INFO | got request for offer details. OfferId------47
+---
+2026-09-07T14:24:34.633Z INFO | Found offer details in cache for offerId: 47
+---
+2026-09-07T14:24:34.633Z INFO | Returning offer details from cache for offerId: 47
+---
+2026-09-07T14:24:34.633Z INFO | HTTP Response - GET /api/offers/v2/offer/47 200 - 1ms
+---
+2026-09-07T15:24:21.935Z INFO | HTTP Request - GET /api/offers/v5/home
+---
+2026-09-07T15:24:21.935Z INFO | Exclude Auth this request - /api/offers/v5/home
+---
+2026-09-07T15:24:21.935Z INFO | Fetch the Home page Offers
+---
+2026-09-07T15:24:21.935Z INFO | got request for home page offers. Version------5
+---
+2026-09-07T15:24:21.936Z INFO | Found home page in cache for version: 5
+---
+2026-09-07T15:24:21.936Z INFO | Returning home page offers from cache for version: 5
+---
+2026-09-07T15:24:21.937Z INFO | HTTP Response - GET /api/offers/v5/home 200 - 1ms
+---

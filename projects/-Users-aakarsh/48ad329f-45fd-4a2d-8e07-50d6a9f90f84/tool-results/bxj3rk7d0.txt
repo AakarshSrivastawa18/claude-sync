@@ -1,0 +1,256 @@
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:1:package com.onsurity.omsV2.service.kafka;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:2:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:3:import com.fasterxml.jackson.core.JsonProcessingException;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:4:import com.fasterxml.jackson.databind.ObjectMapper;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:5:import com.onsurity.omsV2.dto.request.PaymentConfirmationMessage;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:6:import com.onsurity.omsV2.service.consumer.PaymentConfirmationMessageListener;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:7:import com.onsurity.commons.logging.AppLogger;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:8:import com.onsurity.commons.logging.OsCommonsLogger;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:9:import org.springframework.beans.factory.annotation.Autowired;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:10:import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:11:import org.springframework.kafka.annotation.KafkaListener;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:12:import org.springframework.stereotype.Service;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:13:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:14:@Service
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:15:@OsCommonsLogger
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:16:@ConditionalOnProperty(name = "messaging.kafka.consumer.enabled", havingValue = "true")
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:17:public class KafkaPaymentConsumer {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:18:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:19:    private static final AppLogger log = AppLogger.getLogger(KafkaPaymentConsumer.class);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:20:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:21:    @Autowired
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:22:    private ObjectMapper objectMapper;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:23:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:24:    @Autowired
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:25:    private PaymentConfirmationMessageListener paymentConfirmationMessageListener;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:26:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:27:    // Disabled: payment_to_oms_status carries PaymentStatusNotificationDto, not the flat
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:28:    // PaymentConfirmationMessage this consumer parses. Steady-state SUCCESS/FAILED/PENDING (incl. the
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:29:    // downstream confirm trigger) is handled by PaymentStatusNotificationListener, which consumes that
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:30:    // topic in the correct format. Kept for the HTTP /payment/confirm path + manual replay.
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:31://    @KafkaListener(
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:32://            topics = "${messaging.kafka.payment.topic:payment_to_oms_status}",
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:33://            groupId = "${spring.kafka.consumer.group-id:oms-payment-group}",
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:34://            containerFactory = "kafkaListenerContainerFactory"
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:35://    )
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:36:    public void consume(String message) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:37:        try {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:38:            log.info("Initiating the consumer for Payment Confirmation via Kafka");
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:39:            PaymentConfirmationMessage paymentConfirmationMessage = objectMapper.readValue(message, PaymentConfirmationMessage.class);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:40:            log.info("Message Received from Kafka - orderId={}, status={}",
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:41:                    paymentConfirmationMessage.getOrderId(), paymentConfirmationMessage.getPaymentStatus());
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:42:            try {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:43:                paymentConfirmationMessageListener.handlePaymentConfirmation(paymentConfirmationMessage);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:44:            } catch (Exception e) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:45:                log.error("Failed in Consuming Kafka Message - {}", e.getMessage(), e);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:46:            }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:47:        } catch (JsonProcessingException e) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:48:            log.error("Exception in Kafka Payment Consumer {}", e.getMessage(), e);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:49:        }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:50:    }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentConsumer.java:51:}
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:1:package com.onsurity.omsV2.service.kafka;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:2:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:3:import com.fasterxml.jackson.core.JsonProcessingException;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:4:import com.fasterxml.jackson.databind.ObjectMapper;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:5:import com.onsurity.omsV2.dto.request.WalletStatusEvent;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:6:import com.onsurity.omsV2.service.consumer.WalletStatusMessageListener;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:7:import com.onsurity.commons.logging.AppLogger;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:8:import com.onsurity.commons.logging.OsCommonsLogger;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:9:import org.springframework.beans.factory.annotation.Autowired;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:10:import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:11:import org.springframework.kafka.annotation.KafkaListener;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:12:import org.springframework.stereotype.Service;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:13:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:14:@Service
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:15:@OsCommonsLogger
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:16:@ConditionalOnProperty(name = "messaging.kafka.consumer.enabled", havingValue = "true")
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:17:public class KafkaWalletStatusConsumer {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:18:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:19:    private static final AppLogger log = AppLogger.getLogger(KafkaWalletStatusConsumer.class);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:20:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:21:    @Autowired
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:22:    private ObjectMapper objectMapper;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:23:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:24:    @Autowired
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:25:    private WalletStatusMessageListener walletStatusMessageListener;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:26:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:27:    @KafkaListener(
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:28:            topics = "${messaging.kafka.wallet.status.topic:wallet_to_oms_status}",
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:29:            groupId = "${spring.kafka.consumer.group-id:oms-wallet-status-group}",
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:30:            containerFactory = "kafkaListenerContainerFactory"
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:31:    )
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:32:    public void consume(String message) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:33:        try {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:34:            log.info("Received wallet status event from Kafka");
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:35:            WalletStatusEvent event = objectMapper.readValue(message, WalletStatusEvent.class);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:36:            log.info("Wallet status event - eventType={}, orderId={}, status={}",
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:37:                    event.getEventType(),
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:38:                    event.getData() != null ? event.getData().getOrderId() : null,
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:39:                    event.getData() != null ? event.getData().getStatus() : null);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:40:            try {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:41:                walletStatusMessageListener.handleWalletStatusEvent(event);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:42:            } catch (Exception e) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:43:                log.error("Failed processing wallet status event - orderId={}, error={}",
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:44:                        event.getData() != null ? event.getData().getOrderId() : null, e.getMessage(), e);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:45:            }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:46:        } catch (JsonProcessingException e) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:47:            log.error("Failed to deserialize wallet status event: {}", e.getMessage(), e);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:48:        }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:49:    }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaWalletStatusConsumer.java:50:}
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:1:package com.onsurity.omsV2.service.consumer;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:2:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:3:import com.onsurity.omsV2.dto.request.WalletStatusEvent;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:4:import com.onsurity.omsV2.entity.ChildOrdersV2Entity;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:5:import com.onsurity.omsV2.entity.OrderPaymentDetailsEntity;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:6:import com.onsurity.omsV2.enums.OrderPaymentDetailStatus;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:7:import com.onsurity.omsV2.enums.PaymentTypeEnum;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:8:import com.onsurity.omsV2.enums.WalletStatus;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:9:import com.onsurity.omsV2.repository.ChildOrdersEntityV2Repository;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:10:import com.onsurity.omsV2.repository.OrderPaymentDetailsRepository;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:11:import com.onsurity.commons.logging.AppLogger;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:12:import com.onsurity.commons.logging.OsCommonsLogger;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:13:import org.springframework.beans.factory.annotation.Autowired;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:14:import org.springframework.stereotype.Component;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:15:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:16:import java.util.List;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:17:import java.util.Map;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:18:import java.util.stream.Collectors;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:19:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:20:@Component
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:21:@OsCommonsLogger
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:22:public class WalletStatusMessageListener {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:23:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:24:    private static final AppLogger log = AppLogger.getLogger(WalletStatusMessageListener.class);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:25:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:26:    @Autowired
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:27:    private ChildOrdersEntityV2Repository childOrdersEntityV2Repository;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:28:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:29:    @Autowired
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:30:    private OrderPaymentDetailsRepository orderPaymentDetailsRepository;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:31:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:32:    public void handleWalletStatusEvent(WalletStatusEvent event) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:33:        if (event == null || event.getData() == null) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:34:            log.warn("Received null or empty wallet status event");
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:35:            return;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:36:        }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:37:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:38:        WalletStatusEvent.WalletStatusData data = event.getData();
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:39:        String orderId = data.getOrderId();
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:40:        String status = data.getStatus();
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:41:        String eventType = event.getEventType();
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:42:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:43:        log.info("Processing wallet status event: eventType={}, orderId={}, status={}", eventType, orderId, status);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:44:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:45:        if (data.getItems() == null || data.getItems().isEmpty()) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:46:            log.warn("No items in wallet status event for orderId={}", orderId);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:47:            return;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:48:        }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:49:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:50:        OrderPaymentDetailStatus orderPaymentDetailStatus = OrderPaymentDetailStatus.findByStatus(data.getStatus());
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:51:        if (orderPaymentDetailStatus == null) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:52:            log.error("Unknown wallet status: {} for orderId={}", status, orderId);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:53:            return;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:54:        }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:55:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:56:        // Update order_payment_details for WALLET rows
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:57:        List<OrderPaymentDetailsEntity> walletPayments = orderPaymentDetailsRepository
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:58:                .findByOrderIdAndPaymentType(orderId, PaymentTypeEnum.WALLET);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:59:        if (walletPayments != null && !walletPayments.isEmpty()) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:60:            Map<String, WalletStatusEvent.WalletStatusItem> itemMap = data.getItems().stream()
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:61:                    .collect(Collectors.toMap(WalletStatusEvent.WalletStatusItem::getChildOrderId, item -> item, (a, b) -> a));
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:62:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:63:            for (OrderPaymentDetailsEntity payment : walletPayments) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:64:                if (itemMap.containsKey(payment.getChildOrderId())) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:65:                    payment.setPaymentStatus(orderPaymentDetailStatus);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:66:                    payment.setPaymentRefId(itemMap.get(payment.getChildOrderId()).getChildTxnId());
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:67:                }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:68:            }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:69:            orderPaymentDetailsRepository.saveAll(walletPayments);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:70:            log.info("Updated order_payment_details walletStatus={} for orderId={}, count={}", orderPaymentDetailStatus, orderId, walletPayments.size());
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:71:        }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:72:    }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:73:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:74:    private OrderPaymentDetailStatus mapToPaymentDetailStatus(WalletStatus walletStatus) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:75:        switch (walletStatus) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:76:            case HOLD_INITIATED:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:77:                return OrderPaymentDetailStatus.HOLD_INITITATED;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:78:            case HOLD_FAILED:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:79:                return OrderPaymentDetailStatus.HOLD_FAILED;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:80:            case HOLD_SUCCESS:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:81:                return OrderPaymentDetailStatus.HOLD_SUCCESS;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:82:            case RELEASE_INITIATED:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:83:                return OrderPaymentDetailStatus.RELEASE_INITIATED;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:84:            case RELEASE_FAILED:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:85:                return OrderPaymentDetailStatus.RELEASE_FAILED;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:86:            case RELEASE_SUCCESS:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:87:                return OrderPaymentDetailStatus.RELEASE_SUCCESS;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:88:            case REFUND_INITIATED:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:89:                return OrderPaymentDetailStatus.REFUND_INITIATED;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:90:            case REFUND_FAILED:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:91:                return OrderPaymentDetailStatus.REFUND_FAILED;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:92:            case REFUND_SUCCESS:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:93:                return OrderPaymentDetailStatus.REFUND_SUCCESS;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:94:            default:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:95:                return OrderPaymentDetailStatus.INITIATED;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:96:        }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:97:    }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/consumer/WalletStatusMessageListener.java:98:}
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:1:package com.onsurity.omsV2.service.kafka;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:2:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:3:import com.fasterxml.jackson.core.JsonProcessingException;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:4:import com.fasterxml.jackson.databind.ObjectMapper;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:5:import com.onsurity.commons.logging.AppLogger;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:6:import com.onsurity.commons.logging.OsCommonsLogger;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:7:import com.onsurity.omsV2.dto.request.PaymentStatusNotificationDto;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:8:import com.onsurity.omsV2.service.consumer.PaymentStatusNotificationListener;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:9:import org.springframework.beans.factory.annotation.Autowired;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:10:import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:11:import org.springframework.kafka.annotation.KafkaListener;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:12:import org.springframework.stereotype.Service;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:13:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:14:/**
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:15: * Consumes payment-status notifications (incl. {@code AUTO_CANCELLED} and {@code AUTO_REFUND_*})
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:16: * from the Onsurity Payments service over Kafka, and delegates application to
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:17: * {@link PaymentStatusNotificationListener} (see AUTO_CANCELLATION_INTEGRATION_GUIDE.md §4).
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:18: *
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:19: * <p>The message is a {@code PaymentStatusResponseDTO} JSON. Active only when
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:20: * {@code messaging.kafka.consumer.enabled=true}, mirroring the other OMS consumers.
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:21: */
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:22:@Service
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:23:@OsCommonsLogger
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:24:@ConditionalOnProperty(name = "messaging.kafka.consumer.enabled", havingValue = "true")
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:25:public class KafkaPaymentStatusConsumer {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:26:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:27:    private static final AppLogger log = AppLogger.getLogger(KafkaPaymentStatusConsumer.class);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:28:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:29:    @Autowired
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:30:    private ObjectMapper objectMapper;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:31:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:32:    @Autowired
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:33:    private PaymentStatusNotificationListener paymentStatusNotificationListener;
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:34:
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:35:    @KafkaListener(
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:36:            topics = "${messaging.kafka.payment.status.topic:payment_to_oms_status}",
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:37:            groupId = "${messaging.kafka.payment.status.group-id:oms-payment-status-group}",
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:38:            containerFactory = "kafkaListenerContainerFactory"
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:39:    )
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:40:    public void consume(String message) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:41:        try {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:42:            log.info("Received payment-status notification from Kafka");
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:43:            PaymentStatusNotificationDto notification =
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:44:                    objectMapper.readValue(message, PaymentStatusNotificationDto.class);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:45:            int count = notification.getPaymentStatusResponseList() == null
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:46:                    ? 0 : notification.getPaymentStatusResponseList().size();
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:47:            log.info("Payment-status notification parsed: entries={}", count);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:48:            try {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:49:                paymentStatusNotificationListener.handle(notification);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:50:            } catch (Exception e) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:51:                log.error("Failed processing payment-status notification: {}", e.getMessage(), e);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:52:            }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:53:        } catch (JsonProcessingException e) {
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:54:            log.error("Failed to deserialize payment-status notification: {}", e.getMessage(), e);
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:55:        }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:56:    }
+/Users/aakarsh/Desktop/backend-wellness-oms/src/main/java/com/onsurity/omsV2/service/kafka/KafkaPaymentStatusConsumer.java:57:}

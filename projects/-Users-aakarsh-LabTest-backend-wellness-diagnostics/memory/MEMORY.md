@@ -1,0 +1,2 @@
+- [Build needs JDK 17](build-needs-jdk17.md) — gradle compile crashes on JDK 25 (Lombok); use Corretto 17 via -Dorg.gradle.java.home
+- [Preprod OpenSearch cluster](preprod-opensearch-cluster.md) — 10.40.1.99:9200 no-auth, really OpenSearch 1.3.20 (reports 7.10.2 compat), lab_test_v1/v2 rebuilt with nested mappings

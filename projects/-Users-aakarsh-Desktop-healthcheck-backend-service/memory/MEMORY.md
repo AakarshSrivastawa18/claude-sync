@@ -1,0 +1,4 @@
+- [User role and stack](user_role.md) — Onsurity backend engineer on healthcheck/consultation booking flow (Java/Spring Boot)
+- [Partner factory pattern](project_partner_factory.md) — confirmBooking goes through PartnerServiceFactory → RedCliff/Zoho/BetaCura/Healthians
+- [OMS service](reference_oms.md) — orders.qa.onsurity.org; correct update path is /order/api/v2/update/status
+- [RedCliff QA flow](reference_redcliff.md) — 3-step booking sequence + per-phone-per-date dedup gotcha

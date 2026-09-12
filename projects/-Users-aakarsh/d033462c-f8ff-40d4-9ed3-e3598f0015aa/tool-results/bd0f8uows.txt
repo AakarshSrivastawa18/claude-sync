@@ -1,0 +1,209 @@
+TOTAL: 90
+2026-09-05T17:24:07.973Z backend-wellness-oms PLAIN | hello inside fn[CreateOrderDownStreamRequest(orderId=COSHOW-2022450, amount=4900.0, skuId=47, billingAddressId=152a2b6c-2dd4-4115-a43c-3a131cfe9f47, quantity=1, transactionId=28625, clientId=OFFER_PROD, discount=0)]
+---
+2026-09-05T17:24:07.973Z oms-service PLAIN | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request URL   : http://offers.onsurity.internal/api/offers/v1/orders/user/685937193b04e613bd8a3e63/cart
+Method        : POST
+Headers       : [Accept:"text/plain, application/json, application/*+json, */*", access_key:"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD", app_version:"3.0", platform:"backend", Authorization:"Bearer eyJhbGciOiJIUzI1NiJ9.eyJhY2NvdW50SWQiOiJiMmY2ODVhMy00N2JlLTQ0M2QtYTJiMS0yODQ3Y2IxNTNiNzYiL
+---
+2026-09-05T17:24:07.982Z backend-wellness-offers INFO | HTTP Request - POST /api/offers/v1/orders/user/685937193b04e613bd8a3e63/cart
+---
+2026-09-05T17:24:08.023Z backend-wellness-offers INFO | List of orders OrderId--COSHOW-2022450 and skuId--47
+---
+2026-09-05T17:24:08.027Z backend-wellness-offers INFO | Creating Order Id -COSHOW-2022450, for Offer Id - 47
+---
+2026-09-05T17:24:08.029Z backend-wellness-offers INFO | Creating the internal order and payment entity--COSHOW-2022450
+---
+2026-09-05T17:24:08.039Z backend-wellness-offers INFO | HTTP Response - POST /api/offers/v1/orders/user/685937193b04e613bd8a3e63/cart 200 - 56ms
+---
+2026-09-05T17:24:08.040Z oms-service PLAIN | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response for URI  : http://offers.onsurity.internal/api/offers/v1/orders/user/685937193b04e613bd8a3e63/cart
+Method            : POST
+Status code       : 200 OK
+Status text       : OK
+Headers           : [content-length:"254", content-type:"application/json", date:"Sat, 05 Sep 2026 17:24:08 GMT", server:"istio-envoy", x-envoy-upstream-service-time:"58", x-trace-id:"50b3c75d-4633-497a-8661-3ced73b8d567"]
+Req
+---
+2026-09-05T17:24:08.041Z oms-service PLAIN | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {"success":0,"meta":{"isSuccess":true,"statusCode":"OSPR_2000","responseMessage":"SUCCESS","displayMessage":"success","success":1},"data":{"id":"COSHOW-2022450","message":"Order Created Successfully","sub_client_id":"OFFER_PROD","clientId":"OFFER_PROD"}}, responseHttpHeaders: [content-length:"254", content-type:"application/json", date:"Sat, 05 Sep 2026 17:24:08 GMT", server:"istio-envoy", x-envoy-upstream-service-time:"58"
+---
+2026-09-05T17:24:08.041Z oms-service PLAIN | responseBody: APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OSPR_2000, responseMessage=SUCCESS, displayMessage=success, errors=null), data={id=COSHOW-2022450, message=Order Created Successfully, sub_client_id=OFFER_PROD, clientId=OFFER_PROD})
+---
+2026-09-05T17:24:08.041Z oms-service PLAIN | Returning response: <200 OK OK,APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OSPR_2000, responseMessage=SUCCESS, displayMessage=success, errors=null), data={id=COSHOW-2022450, message=Order Created Successfully, sub_client_id=OFFER_PROD, clientId=OFFER_PROD}),[]>
+---
+2026-09-05T17:24:08.041Z oms-service PLAIN | returning from generateOfferOrder: APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OSPR_2000, responseMessage=SUCCESS, displayMessage=success, errors=null), data={id=COSHOW-2022450, message=Order Created Successfully, sub_client_id=OFFER_PROD, clientId=OFFER_PROD})
+---
+2026-09-05T17:24:08.048Z oms-service PLAIN | Returning create order response from create order: PlaceOrderResponseDto(masterOrderId=MOSHOW-2022449, childOrdersListResponseDto=[ChildOrdersListResponseDto(childOrderId=COSHOW-2022450, itemId=321316, clientId=OFFER_PROD, amount=5145.0, subClientId=OFFER_PROD)], userId=685937193b04e613bd8a3e63, totalAmount=5145.0)
+---
+2026-09-05T17:24:08.048Z oms-service PLAIN | data --- PlaceOrderResponseDto(masterOrderId=MOSHOW-2022449, childOrdersListResponseDto=[ChildOrdersListResponseDto(childOrderId=COSHOW-2022450, itemId=321316, clientId=OFFER_PROD, amount=5145.0, subClientId=OFFER_PROD)], userId=685937193b04e613bd8a3e63, totalAmount=5145.0)
+---
+2026-09-05T17:24:08.049Z cart-service PLAIN | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<HTTP RESPONSE LOGGER<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response for URI  : http://backend-wellness-oms.backend-wellness-oms.svc.cluster.local/order/api/v1/user/685937193b04e613bd8a3e63/order
+Method            : POST
+Status code       : 200 OK
+Status text       : 
+Response Headers           : [X-Trace-Id:"589aa787-bd4f-4350-bb5a-e2be841da931", Content-Type:"application/json", Content-Length:"347", Date:"Sat, 05 Sep 2026 17:24:08 GMT", Keep-Alive:"timeout=60", Conn
+---
+2026-09-05T17:24:08.049Z cart-service PLAIN | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {"meta":{"isSuccess":true,"statusCode":"OMS_2000","responseMessage":"success","displayMessage":null,"errors":null},"data":{"masterOrderId":"MOSHOW-2022449","userId":"685937193b04e613bd8a3e63","totalAmount":5145.0,"childOrders":[{"childOrderId":"COSHOW-2022450","itemId":321316,"clientId":"OFFER_PROD","amount":5145.0,"subClientId":"OFFER_PROD"}]}}, responseHttpHeaders: [X-Trace-Id:"589aa787-bd4f-4350-bb5a-e2be841da931", Conte
+---
+2026-09-05T17:24:08.049Z cart-service PLAIN | responseBody: APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage=null, traceId=null, spanId=null, errors=null), data=CreateOrderResponse(masterOrderId=MOSHOW-2022449, totalAmount=5145.0, userId=685937193b04e613bd8a3e63, childOrders=[CreateOrderResponse.ChildOrdersResponseDto(childOrderId=COSHOW-2022450, itemId=321316, clientId=OFFER_PROD, amount=5145.0, subClientId=OFFER_PROD)]))
+---
+2026-09-05T17:24:08.049Z cart-service PLAIN | Returning response: <200 OK OK,APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage=null, traceId=null, spanId=null, errors=null), data=CreateOrderResponse(masterOrderId=MOSHOW-2022449, totalAmount=5145.0, userId=685937193b04e613bd8a3e63, childOrders=[CreateOrderResponse.ChildOrdersResponseDto(childOrderId=COSHOW-2022450, itemId=321316, clientId=OFFER_PROD, amount=5145.0, subClientId=OFFER_PROD)])),[]>
+---
+2026-09-05T17:24:08.049Z cart-service PLAIN | Response entity received for create order - <200 OK OK,APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage=null, traceId=null, spanId=null, errors=null), data=CreateOrderResponse(masterOrderId=MOSHOW-2022449, totalAmount=5145.0, userId=685937193b04e613bd8a3e63, childOrders=[CreateOrderResponse.ChildOrdersResponseDto(childOrderId=COSHOW-2022450, itemId=321316, clientId=OFFER_PROD, amount=5145.0, subClientId=OFFER_PROD)])),[]>
+---
+2026-09-05T17:24:08.049Z cart-service PLAIN | Started creating initiate payment request :CreateOrderResponse(masterOrderId=MOSHOW-2022449, totalAmount=5145.0, userId=685937193b04e613bd8a3e63, childOrders=[CreateOrderResponse.ChildOrdersResponseDto(childOrderId=COSHOW-2022450, itemId=321316, clientId=OFFER_PROD, amount=5145.0, subClientId=OFFER_PROD)])CheckoutDetailsResponse(cartId=OC-7502053707782889472, userId=685937193b04e613bd8a3e63, totalItems=1, itemInfo=[ItemInfoResponse(itemId=321316, productId=P9, skuId=47, serviceRefId=28625, clien
+---
+2026-09-05T17:24:08.049Z cart-service PLAIN | created initiate payment request :InitiatePaymentRequest(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-2022449, transactionAmount=5145.0, userId=685937193b04e613bd8a3e63, totalItems=1, cartId=OC-7502053707782889472, platform=android, midSelectionCode=null, childPaymentDetailDTOS=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-2022450, clientId=OFFER_PROD, subClientId=OFFER_PROD, transactionAmount=5145.0)])
+---
+2026-09-05T17:24:08.049Z cart-service PLAIN | initiate payment started with :InitiatePaymentRequest(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-2022449, transactionAmount=5145.0, userId=685937193b04e613bd8a3e63, totalItems=1, cartId=OC-7502053707782889472, platform=android, midSelectionCode=null, childPaymentDetailDTOS=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-2022450, clientId=OFFER_PROD, subClientId=OFFER_PROD, transactionAmount=5145.0)])
+---
+2026-09-05T17:24:08.049Z cart-service PLAIN | MidSelectionCode updated for : InitiatePaymentRequest(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-2022449, transactionAmount=5145.0, userId=685937193b04e613bd8a3e63, totalItems=1, cartId=OC-7502053707782889472, platform=android, midSelectionCode=OTPL, childPaymentDetailDTOS=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-2022450, clientId=OFFER_PROD, subClientId=OFFER_PROD, transactionAmount=5145.0)])
+---
+2026-09-05T17:24:08.050Z cart-service PLAIN | Making http post call, url: http://payments.onsurity.internal/payments/internal/api/v1/initiate-payment, body: InitiatePaymentRequest(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-2022449, transactionAmount=5145.0, userId=685937193b04e613bd8a3e63, totalItems=1, cartId=OC-7502053707782889472, platform=android, midSelectionCode=OTPL, childPaymentDetailDTOS=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-2022450, clientId=OFFER_PROD, subClientId=OFFER_PROD, transac
+---
+2026-09-05T17:24:08.050Z cart-service PLAIN | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>HTTP REQUEST LOGGER>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request URL   : http://payments.onsurity.internal/payments/internal/api/v1/initiate-payment
+Method        : POST
+Request Headers       : [Accept:"text/plain, application/json, application/*+json, */*", clientId:"CHECKOUT_PROD", checksum:"06cfe852751d0252cf5dd9223ecc340df4151a57b2364d5e7876b8cd95941aa4e7b49df26fdea689ee7a699a9369fef720a5292565e688a7e8ddfef4a5ecaedd", subClientId:"CHECKOUT_PROD", platform:"androi
+---
+2026-09-05T17:24:08.106Z cart-service PLAIN | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<HTTP RESPONSE LOGGER<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response for URI  : http://payments.onsurity.internal/payments/internal/api/v1/initiate-payment
+Method            : POST
+Status code       : 200 OK
+Status text       : 
+Response Headers           : [Date:"Sat, 05 Sep 2026 17:24:08 GMT", Content-Type:"application/json", Transfer-Encoding:"chunked", Connection:"keep-alive", Server:"nginx/1.22.1", X-Trace-Id:"49b909c9-31cf-4948-bd78-0de6509109ac"]
+Request body  
+---
+2026-09-05T17:24:08.106Z cart-service PLAIN | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {"meta":{"isSuccess":true,"statusCode":"OSPR_2000","responseMessage":"success","displayMessage":null,"traceId":"598c313d5c22b1015fef408a3d5f28f3","spanId":"36589c315965253a","errors":null},"data":{"paymentsTxnId":"OS-PAY-050926ItdnWZSYxrLjhO"}}, responseHttpHeaders: [Date:"Sat, 05 Sep 2026 17:24:08 GMT", Content-Type:"application/json", Transfer-Encoding:"chunked", Connection:"keep-alive", Server:"nginx/1.22.1", X-Trace-Id:
+---
+2026-09-05T17:24:27.989Z backend-wellness-offers INFO | Message Received from Cart SQS - PaymentStatusResponseList(sqsCartPaymentConfirmationMessageList=[SQSCartPaymentConfirmationMessage(orderId=COSHOW-2022450, clientId=OFFER_PROD, paymentsTxnId=OS-PAY-050926ItdnWZSYxrLjhO, transactionAmount=5145.00, transactionDate=null, paymentStatus=SUCCESS, userId=685937193b04e613bd8a3e63, transactionTimeStamp=Sat Sep 05 17:24:27 UTC 2026, paymentMode=UPI, retryCount=null)])
+---
+2026-09-05T17:24:27.989Z backend-wellness-offers INFO | SQS ---------SQSCartPaymentConfirmationMessage(orderId=COSHOW-2022450, clientId=OFFER_PROD, paymentsTxnId=OS-PAY-050926ItdnWZSYxrLjhO, transactionAmount=5145.00, transactionDate=null, paymentStatus=SUCCESS, userId=685937193b04e613bd8a3e63, transactionTimeStamp=Sat Sep 05 17:24:27 UTC 2026, paymentMode=UPI, retryCount=null)
+---
+2026-09-05T17:24:28.032Z backend-wellness-offers INFO | payment status for OrderId COSHOW-2022450  is SUCCESS
+---
+2026-09-05T17:24:28.079Z backend-wellness-offers INFO | Making http post call, url: https://api.fitpass.live/thirdparty/onsurity/activate-membership, body: FitpassEnrollmentRequest(userName=Shaveta Yadav, emailAddress=null, mobileNumber=9205294555, userCity=null, productSku=ONS01FPR03M, onsurityUniqueIdentifier=30f8ffb7-d308-4ff7-ab2e-301cbb211cb0, onsurityOrderNumber=COSHOW-2022450, paymentTransactionDate=2026-09-05), headers: {x-auth-key=[KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN]} to get response with typeReference: class com.onsurity.offers.fitpas
+---
+2026-09-05T17:24:28.079Z backend-wellness-offers INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : https://api.fitpass.live/thirdparty/onsurity/activate-membership Method        : POST Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", x-auth-key:\"KN86U0HO9O9YH9T5W07Q3MCEZYJ2EJBJ09MSA7WN\", Content-Type:\"application/json\", traceparent:\"00-bebd9601031baa4d8228a494943ddce6-5a4e339be67a5ca9-01\", elastic-apm-traceparent:\"00-bebd96010
+---
+2026-09-05T17:24:29.247Z backend-wellness-offers INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : https://api.fitpass.live/thirdparty/onsurity/activate-membership Method            : POST Status code       : 200 OK Status text       : OK Headers           : [:status:\"200\", access-control-allow-credentials:\"true\", access-control-allow-headers:\"Authorization,X-HEADER-PAYLOAD,X-FITPASS-PAYLOAD, Cache-control, X-DEVICE-ID, X-STUDIO-ID, X-STUDIO-WITH-GROUP-ID,X-APP-VERSION, X-
+---
+2026-09-05T17:24:29.247Z backend-wellness-offers INFO | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {\"code\":200,\"message\":\"Membership activated successfully\",\"transactionApiResponse\":\"{\\\"code\\\":200,\\\"message\\\":\\\"membership activated successfully\\\",\\\"meta\\\":{},\\\"result\\\":{},\\\"status\\\":\\\"OK\\\"}\"}, responseHttpHeaders: {:status=[200], access-control-allow-credentials=[true], access-control-allow-headers=[Authorization,X-HEADER-PAYLOAD,X-FITPASS-PAYLOAD, Cache-control, X-DEVICE-ID, X-STUDI
+---
+2026-09-05T17:24:29.247Z backend-wellness-offers INFO | called fitpass api url---https://api.fitpass.live/thirdparty/onsurity/activate-membership to enroll phone---9205294555 with request body---FitpassEnrollmentRequest(userName=Shaveta Yadav, emailAddress=null, mobileNumber=9205294555, userCity=null, productSku=ONS01FPR03M, onsurityUniqueIdentifier=30f8ffb7-d308-4ff7-ab2e-301cbb211cb0, onsurityOrderNumber=COSHOW-2022450, paymentTransactionDate=2026-09-05) for primary user id---685937193b04e613bd8a3e63and got response-----<200 OK OK,FitpassEnrollment
+---
+2026-09-05T17:24:29.247Z backend-wellness-offers INFO | called fitpass enrollment API with url---https://api.fitpass.live/thirdparty/onsurity/activate-membership to enroll phone---9205294555 with request body---FitpassEnrollmentRequest(userName=Shaveta Yadav, emailAddress=null, mobileNumber=9205294555, userCity=null, productSku=ONS01FPR03M, onsurityUniqueIdentifier=30f8ffb7-d308-4ff7-ab2e-301cbb211cb0, onsurityOrderNumber=COSHOW-2022450, paymentTransactionDate=2026-09-05) for primary user id---685937193b04e613bd8a3e63 and got Http Status OK and code-
+---
+2026-09-05T17:24:29.249Z backend-wellness-offers INFO | Making http post call, url: http://employeesure.onsurity.internal/api/v1/billing/generate-wellness-invoice, body: InitiateInvoiceRequest(sessionId=null, product=campaign, phoneNumber=9205294555, name=Shaveta Yadav null, emailId=null, amount=5145.00, transactionType=ot_order, orderId=COSHOW-2022450, successUrl=http://backend-wellness-offers.backend-wellness-offers.svc.cluster.local/api/offers/v1/callback/payment?status=success&order_id=COSHOW-2022450, failureUrl=http://backend-wellness-offers.bac
+---
+2026-09-05T17:24:29.249Z backend-wellness-offers INFO |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : http://employeesure.onsurity.internal/api/v1/billing/generate-wellness-invoice Method        : POST Headers       : [Accept:\"text/plain, application/json, application/cbor, application/*+json, */*\", access_key:\"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD\", app_version:\"3.0\", platform:\"backend\", Authorization:\"Bearer null\", Content-Type:\"application/json\", traceparent:\"00-bebd9601
+---
+2026-09-05T17:24:29.338Z backend-wellness-offers INFO |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://employeesure.onsurity.internal/api/v1/billing/generate-wellness-invoice Method            : POST Status code       : 200 OK Status text       : OK Headers           : [access-control-allow-credentials:\"true\", connection:\"keep-alive\", content-length:\"75\", content-security-policy:\"default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;f
+---
+2026-09-05T17:24:29.338Z backend-wellness-offers INFO | Received response with responseHttpStatus: 200 OK, responseBodyAsString: {\"success\":1,\"msg\":\"invoice created\",\"data\":{\"invoice_id\":\"WEL1790009481\"}}, responseHttpHeaders: {access-control-allow-credentials=[true], connection=[keep-alive], content-length=[75], content-security-policy=[default-src 'self';base-uri 'self';block-all-mixed-content;font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr '
+---
+2026-09-05T17:24:40.747Z oms-service PLAIN | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2022450, clientId=OFFER_PROD, status=CREATED)], userId=685937193b04e613bd8a3e63, orderAmount=5145.00, gstAmount=245.00, cartId=OC-7502053707782889472, discountAmount=0.00, baseAmount=4900.00, paymentMode=null, paymentStatus=Initiated, paymentDate=null, cntAmount=0.00)
+---
+2026-09-05T17:24:40.749Z backend-oms-aggregator PLAIN | Response body     : {"meta":{"isSuccess":true,"statusCode":"OMS_2000","responseMessage":"success","displayMessage":null,"errors":null},"data":{"userId":"685937193b04e613bd8a3e63","orderAmount":5145.00,"gstAmount":245.00,"cartId":"OC-7502053707782889472","discountAmount":0.00,"baseAmount":4900.00,"paymentMode":null,"paymentStatus":"Initiated","paymentDate":null,"cntAmount":0.00,"orders":[{"orderId":"COSHOW-2022450","clientId":"OFFER_PROD","status":"CREATED"}]}}
+---
+2026-09-07T08:25:30.897Z backend-oms-aggregator PLAIN | Response body     : {"meta":{"isSuccess":true,"statusCode":"OMS_2000","responseMessage":"success","displayMessage":null,"errors":null},"data":{"totalPages":1,"size":1,"totalElementCount":1,"orders":[{"orderId":"COSHOW-2022450","clientId":"OFFER_PROD","status":null}]}}
+---
+2026-09-07T08:25:30.906Z backend-wellness-offers INFO | HTTP Request - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T08:25:30.906Z backend-wellness-offers INFO | Exclude Auth this request - /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T08:25:30.921Z backend-wellness-offers INFO | Fetch voucher by order id started for order id -COSHOW-2022450
+---
+2026-09-07T08:25:30.927Z backend-wellness-offers INFO | Fetch voucher by order id completed for order id -COSHOW-2022450
+---
+2026-09-07T08:25:30.964Z backend-wellness-offers INFO | HTTP Response - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450 200 - 57ms
+---
+2026-09-07T08:25:30.966Z backend-oms-aggregator PLAIN | Request URL   : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T08:25:30.966Z backend-oms-aggregator PLAIN | Request done  : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T08:25:30.966Z backend-oms-aggregator PLAIN | Response for URI  : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T08:25:30.966Z backend-oms-aggregator PLAIN | Response body     : {"success":0,"meta":{"isSuccess":true,"statusCode":"OSPR_2000","responseMessage":"SUCCESS","displayMessage":"success","success":1},"data":{"offer":[{"skuId":"47","orderStatus":"SUCCESS","clientId":"OFFER_PROD","paymentMode":"UPI","transactionTimeStamp":"2026-09-05T17:24:27Z","invoice":{"url":null,"title":"FITPASS","titleDescription":"3 MONTHS"},"skuAssets":{"productTitle":"FITPASS","productDescription":"FITPASS membership","productIcon":"https://static-assets.onsurity.com/off
+---
+2026-09-07T08:25:30.966Z backend-oms-aggregator PLAIN | Response completed   for URI : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T08:25:30.967Z backend-oms-aggregator PLAIN | 2026-09-07 08:25:30 [http-nio-8080-exec-3] INFO  [E72BC613A134485ABB362A5175A9F134] [D80AFD5DD71945A9B6B318B12F45C382] - downstreamServiceResponseMap -{offer=[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTiny.png, stepsToR
+---
+2026-09-07T08:25:30.967Z backend-oms-aggregator PLAIN | 2026-09-07 08:25:30 [http-nio-8080-exec-3] INFO  [E72BC613A134485ABB362A5175A9F134] [D80AFD5DD71945A9B6B318B12F45C382] - groupedDownstreamServiceResponseMap - {offer=[[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTiny.png,
+---
+2026-09-07T08:25:30.967Z backend-oms-aggregator PLAIN | 2026-09-07 08:25:30 [http-nio-8080-exec-3] INFO  [E72BC613A134485ABB362A5175A9F134] [D80AFD5DD71945A9B6B318B12F45C382] - objectEntry -offer=[[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTiny.png, stepsToRedeem=null, produ
+---
+2026-09-07T08:25:30.967Z backend-oms-aggregator PLAIN | 2026-09-07 08:25:30 [http-nio-8080-exec-3] INFO  [E72BC613A134485ABB362A5175A9F134] [D80AFD5DD71945A9B6B318B12F45C382] - reducedResponse - {"offer":[{"skuId":"47","orderStatus":"SUCCESS","clientId":"OFFER_PROD","paymentMode":"UPI","transactionTimeStamp":"2026-09-05T17:24:27Z","invoice":{"url":null,"title":"FITPASS","titleDescription":"3 MONTHS"},"skuAssets":{"productTitle":"FITPASS","productDescription":"FITPASS membership","productIcon":"https://static-assets.onsurity.com/offer-service/fitpass/
+---
+2026-09-07T08:25:30.968Z backend-oms-aggregator PLAIN | 2026-09-07 08:25:30 [http-nio-8080-exec-3] INFO  [E72BC613A134485ABB362A5175A9F134] [D80AFD5DD71945A9B6B318B12F45C382] - data ---- OrderResponseDetailsV2(orderDetails=[offer=[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTi
+---
+2026-09-07T10:11:22.990Z backend-oms-aggregator PLAIN | Response body     : {"meta":{"isSuccess":true,"statusCode":"OMS_2000","responseMessage":"success","displayMessage":null,"errors":null},"data":{"totalPages":1,"size":1,"totalElementCount":1,"orders":[{"orderId":"COSHOW-2022450","clientId":"OFFER_PROD","status":null}]}}
+---
+2026-09-07T10:11:22.997Z backend-wellness-offers INFO | HTTP Request - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:22.997Z backend-wellness-offers INFO | Exclude Auth this request - /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:23.013Z backend-wellness-offers INFO | Fetch voucher by order id started for order id -COSHOW-2022450
+---
+2026-09-07T10:11:23.019Z backend-wellness-offers INFO | Fetch voucher by order id completed for order id -COSHOW-2022450
+---
+2026-09-07T10:11:23.060Z backend-wellness-offers INFO | HTTP Response - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450 200 - 62ms
+---
+2026-09-07T10:11:23.061Z backend-oms-aggregator PLAIN | Request URL   : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:23.061Z backend-oms-aggregator PLAIN | Request done  : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:23.061Z backend-oms-aggregator PLAIN | Response for URI  : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:23.061Z backend-oms-aggregator PLAIN | Response body     : {"success":0,"meta":{"isSuccess":true,"statusCode":"OSPR_2000","responseMessage":"SUCCESS","displayMessage":"success","success":1},"data":{"offer":[{"skuId":"47","orderStatus":"SUCCESS","clientId":"OFFER_PROD","paymentMode":"UPI","transactionTimeStamp":"2026-09-05T17:24:27Z","invoice":{"url":null,"title":"FITPASS","titleDescription":"3 MONTHS"},"skuAssets":{"productTitle":"FITPASS","productDescription":"FITPASS membership","productIcon":"https://static-assets.onsurity.com/off
+---
+2026-09-07T10:11:23.061Z backend-oms-aggregator PLAIN | Response completed   for URI : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:23.062Z backend-oms-aggregator PLAIN | 2026-09-07 10:11:23 [http-nio-8080-exec-10] INFO  [E4974C5FC7124C54911D38D569BC48FA] [64147CEDEA48477FA2F3946EEDCDC537] - downstreamServiceResponseMap -{offer=[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTiny.png, stepsTo
+---
+2026-09-07T10:11:23.062Z backend-oms-aggregator PLAIN | 2026-09-07 10:11:23 [http-nio-8080-exec-10] INFO  [E4974C5FC7124C54911D38D569BC48FA] [64147CEDEA48477FA2F3946EEDCDC537] - groupedDownstreamServiceResponseMap - {offer=[[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTiny.png
+---
+2026-09-07T10:11:23.062Z backend-oms-aggregator PLAIN | 2026-09-07 10:11:23 [http-nio-8080-exec-10] INFO  [E4974C5FC7124C54911D38D569BC48FA] [64147CEDEA48477FA2F3946EEDCDC537] - objectEntry -offer=[[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTiny.png, stepsToRedeem=null, prod
+---
+2026-09-07T10:11:23.062Z backend-oms-aggregator PLAIN | 2026-09-07 10:11:23 [http-nio-8080-exec-10] INFO  [E4974C5FC7124C54911D38D569BC48FA] [64147CEDEA48477FA2F3946EEDCDC537] - reducedResponse - {"offer":[{"skuId":"47","orderStatus":"SUCCESS","clientId":"OFFER_PROD","paymentMode":"UPI","transactionTimeStamp":"2026-09-05T17:24:27Z","invoice":{"url":null,"title":"FITPASS","titleDescription":"3 MONTHS"},"skuAssets":{"productTitle":"FITPASS","productDescription":"FITPASS membership","productIcon":"https://static-assets.onsurity.com/offer-service/fitpass
+---
+2026-09-07T10:11:23.062Z backend-oms-aggregator PLAIN | 2026-09-07 10:11:23 [http-nio-8080-exec-10] INFO  [E4974C5FC7124C54911D38D569BC48FA] [64147CEDEA48477FA2F3946EEDCDC537] - data ---- OrderResponseDetailsV2(orderDetails=[offer=[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassT
+---
+2026-09-07T10:11:53.217Z backend-oms-aggregator PLAIN | Response body     : {"meta":{"isSuccess":true,"statusCode":"OMS_2000","responseMessage":"success","displayMessage":null,"errors":null},"data":{"totalPages":1,"size":1,"totalElementCount":1,"orders":[{"orderId":"COSHOW-2022450","clientId":"OFFER_PROD","status":null}]}}
+---
+2026-09-07T10:11:53.234Z backend-wellness-offers INFO | HTTP Request - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:53.235Z backend-wellness-offers INFO | Exclude Auth this request - /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:53.249Z backend-wellness-offers INFO | Fetch voucher by order id started for order id -COSHOW-2022450
+---
+2026-09-07T10:11:53.254Z backend-wellness-offers INFO | Fetch voucher by order id completed for order id -COSHOW-2022450
+---
+2026-09-07T10:11:53.294Z backend-wellness-offers INFO | HTTP Response - GET /api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450 200 - 58ms
+---
+2026-09-07T10:11:53.297Z backend-oms-aggregator PLAIN | Request URL   : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:53.297Z backend-oms-aggregator PLAIN | Request done  : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:53.298Z backend-oms-aggregator PLAIN | Response for URI  : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:53.298Z backend-oms-aggregator PLAIN | Response body     : {"success":0,"meta":{"isSuccess":true,"statusCode":"OSPR_2000","responseMessage":"SUCCESS","displayMessage":"success","success":1},"data":{"offer":[{"skuId":"47","orderStatus":"SUCCESS","clientId":"OFFER_PROD","paymentMode":"UPI","transactionTimeStamp":"2026-09-05T17:24:27Z","invoice":{"url":null,"title":"FITPASS","titleDescription":"3 MONTHS"},"skuAssets":{"productTitle":"FITPASS","productDescription":"FITPASS membership","productIcon":"https://static-assets.onsurity.com/off
+---
+2026-09-07T10:11:53.298Z backend-oms-aggregator PLAIN | Response completed   for URI : http://offers.onsurity.internal/api/offers/v2/user/685937193b04e613bd8a3e63/orders/COSHOW-2022450
+---
+2026-09-07T10:11:53.310Z backend-oms-aggregator PLAIN | 2026-09-07 10:11:53 [http-nio-8080-exec-6] INFO  [E8D0EFB9151E43FCB43F766C9CA2428B] [1D765176809B4D7F883702D216B8BEE4] - downstreamServiceResponseMap -{offer=[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTiny.png, stepsToR
+---
+2026-09-07T10:11:53.311Z backend-oms-aggregator PLAIN | 2026-09-07 10:11:53 [http-nio-8080-exec-6] INFO  [E8D0EFB9151E43FCB43F766C9CA2428B] [1D765176809B4D7F883702D216B8BEE4] - groupedDownstreamServiceResponseMap - {offer=[[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTiny.png,
+---
+2026-09-07T10:11:53.311Z backend-oms-aggregator PLAIN | 2026-09-07 10:11:53 [http-nio-8080-exec-6] INFO  [E8D0EFB9151E43FCB43F766C9CA2428B] [1D765176809B4D7F883702D216B8BEE4] - objectEntry -offer=[[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTiny.png, stepsToRedeem=null, produ
+---
+2026-09-07T10:11:53.313Z backend-oms-aggregator PLAIN | 2026-09-07 10:11:53 [http-nio-8080-exec-6] INFO  [E8D0EFB9151E43FCB43F766C9CA2428B] [1D765176809B4D7F883702D216B8BEE4] - reducedResponse - {"offer":[{"skuId":"47","orderStatus":"SUCCESS","clientId":"OFFER_PROD","paymentMode":"UPI","transactionTimeStamp":"2026-09-05T17:24:27Z","invoice":{"url":null,"title":"FITPASS","titleDescription":"3 MONTHS"},"skuAssets":{"productTitle":"FITPASS","productDescription":"FITPASS membership","productIcon":"https://static-assets.onsurity.com/offer-service/fitpass/
+---
+2026-09-07T10:11:53.321Z backend-oms-aggregator PLAIN | 2026-09-07 10:11:53 [http-nio-8080-exec-6] INFO  [E8D0EFB9151E43FCB43F766C9CA2428B] [1D765176809B4D7F883702D216B8BEE4] - data ---- OrderResponseDetailsV2(orderDetails=[offer=[{skuId=47, orderStatus=SUCCESS, clientId=OFFER_PROD, paymentMode=UPI, transactionTimeStamp=2026-09-05T17:24:27Z, invoice={url=null, title=FITPASS, titleDescription=3 MONTHS}, skuAssets={productTitle=FITPASS, productDescription=FITPASS membership, productIcon=https://static-assets.onsurity.com/offer-service/fitpass/FitpassTi
+---

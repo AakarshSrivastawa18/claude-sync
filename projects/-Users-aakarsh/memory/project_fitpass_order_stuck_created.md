@@ -1,0 +1,32 @@
+---
+name: fitpass-order-stuck-created
+description: Fitpass paid order stuck CREATED in OMS — FitpassService.sendMail crashes (member has no email → List.of(null) NPE) before the OMS SUCCESS update; membership + invoice already done
+metadata: 
+  node_type: memory
+  type: project
+  originSessionId: 42c9268b-f618-422f-8203-10ddbba51103
+  modified: 2026-09-09T19:09:42.036Z
+---
+
+Verified Sep 3 2026 (prod-EKS logs + backend-wellness-offers repo), case: Vikas Dagur, COSHOW-2014290.
+**Recurrence #2 verified Sep 8 2026**: Shaveta Yadav (user 685937193b04e613bd8a3e63, KAR PARIVARTAN LLP), order COSHOW-2022450 / master MOSHOW-2022449, paid ₹5145 UPI Sep 5 17:24 UTC (OS-PAY-050926ItdnWZSYxrLjhO). Membership activated + employeesure invoice WEL1790009481 created, then NPE in sendMail → OMS stuck CREATED, offers invoice.url=null. Complaint surfaced as "invoice not generated / not in Admin Panel V2".
+**Recurrence #3 verified Sep 9 2026**: pramod pareta (user 6961417eae0337f2383eeff3, ph 9479810758, employer plan pagarbook_igi_pearl_1a_v1), paid order MOSHOW-2028681 / COSHOW-2028682, ₹10290 UPI (base 9800 + GST 490) at 09:46:10 UTC, txn OS-PAY-090926Mnn20DFpShSp96, OMS row id 435514, billingAddressId 90b722a1-a613-410e-8528-5ba9abf4d867. Membership activated for dependent Anugya Pareta (12M, ONS03FPR12M) + invoice WEL1790336346, then same NPE. Paid invoice id generated for remediation: WEL202609106856.
+
+**Frequency (verified Sep 9 2026, prod-EKS 30d)**: the SQS-consumer catch fired 92 times but only **4 are this sendMail NPE** — Sep 1 08:44 (COSHOW-2012228, inv WEL1789619573), Sep 2 07:22 (COSHOW-2014290, ph 7302940884, inv WEL1789709426), Sep 5 17:24 (COSHOW-2022450), Sep 9 09:46 (COSHOW-2028682). The other 88 are OfferApiException/generic. To count them: match_phrase `"Error while fetching the Updating the SQS Cart Payment Status"` then filter for `FitpassService.sendMail` in the doc — a query_string on the stack text returns 0 hits (nested-escaping artifact, NOT absence).
+
+**Duplicate-order symptom (new in #3)**: when the member doesn't see the paid order they often retry checkout, creating a second unpaid order (here MOSHOW-2028709 / COSHOW-2028710 at 10:06:45, never paid, paymentMode=NA). The oms-aggregator's grouped/reduced per-SKU response then returns EITHER order non-deterministically — verified same day: 11:43 and 11:52 returned the paid SUCCESS one, 11:54:53 returned the unpaid CREATED one. That flip-flop is what CS reports as "member can't view membership details in Orders section". Always check for a duplicate unpaid COSHOW before concluding the paid order vanished.
+
+**Correction to earlier claim "no stack trace shipped"**: the ERROR doc at PaymentQueryService.java:524 DOES carry the full stack in the nested `context.error.stack` / top-level `error.stack` fields — recurrence #2's log showed `java.util.List.of → FitpassService.sendMail(FitpassService.java:306) → PaymentQueryService.updateCartOrderPaymentStatus(PaymentQueryService.java:421)` verbatim. Always pull the full ERROR doc.
+Manual-fix endpoint (prod): POST `http://api-order.onsurity.com/order/api/v1/user/{userId}/order/{orderId}` (order-management-update-path, internal headers via HeaderHttpUtils) with OrderManagementUpdateRequest{orderStatus=SUCCESS, paymentStatus=SUCCESS, paymentMode, paymentDate, invoiceUrl/paidInvoiceId, productType:"OFFERS"}.
+**Full manual remediation recipe (executed Sep 8 2026 for COSHOW-2022450, all from laptop — api-employeesure.onsurity.com is public):**
+1. Paid invoice ID: `GET https://api-employeesure.onsurity.com/api/v1/services/wellness-paid-invoice-id/campaign` (HeaderHttpUtils headers: access_key `token dpHau891H5uKt5ACrGKHENIuQLGL2JkD`, app_version 3.0, platform backend, Authorization "Bearer null") → returned `WEL202609106847`.
+2. Invoice PDF: `POST /api/v1/dashboard/billing/generate-wellness-invoice` with GenerateInvoiceRequest JSON (invoice_date is dd/MM/yyyy; invoice_created is epoch ms; `name` stays null in real flow; fitpass item text = "Coupon code for fitpass membership sent to your email id"; gst 5%) → returns `data.download_link`. Links land on `healthsure-uploads-preprod` S3 bucket `invoices-manual/` — VERIFIED normal: organic prod generations use the same bucket.
+3. Address/state come from offers logs (identity `fetch-single/{addressId}` responses are fully logged) — no identity DB access needed.
+4. Then: offers DB `payment` row UPDATE (paid_invoice_id, invoice_url), employeesure `POST /api/v1/checkout/order/wellness/update` (InvoiceUpdateRequest: invoice_id/payment_id/gateway/mode/wellnessOrder/paid_invoice_id), and the OMS update above.
+Also useful: real GenerateInvoiceRequest examples are grep-able in offers logs (`"dashboard\/billing\/generate-wellness-invoice" AND "GenerateInvoiceRequest"`); beware stale `context.error` in those log docs — it's leftover ThreadContext from earlier failures on the same consumer thread, not an error of that call.
+
+In `PaymentQueryService` SQS success flow the order is: fitpass activate-membership → employeesure invoice → voucher block → `fitness.sendMail(...)` → `orderUtils.updateOrderManagementOrders(...)` (the OMS SUCCESS update). Everything sits in one try; the catch at PaymentQueryService.java:524 only logs ("Error while fetching the Updating the SQS Cart Payment Status and dispatching the voucher to user" — no stack trace shipped).
+
+`FitpassService.sendMail` (line ~306) does `communicationService.sendEmail(..., List.of(user.getEmailId()), ...)`. For a member with no email (`emailId=null` in globalbackend user lookup), `List.of(null)` throws NPE → OMS update never runs → OMS order stays **CREATED** while membership is active and invoice exists. Offers' own DB still records SUCCESS (JPA dirty-flush commits since the exception is swallowed). The orders screen then either hides the CREATED order or the oms-aggregator's grouped/reduced per-SKU response surfaces an older FAILED attempt — user reports "paid but shows failed".
+
+**How to apply:** symptom "fitpass paid + activated but order failed/missing" → check offers logs for "sending mail for fitpass" without matching "sent mail for fitpass", and whether the member's profile lacks email. Data fix = manually POST the OMS order update to SUCCESS with the WEL invoice id. Code fix = null-guard email / own try-catch around sendMail / move OMS update before the mail. Rate: 2 of 33 fitpass mails failed in the 30d before Sep 3 2026.

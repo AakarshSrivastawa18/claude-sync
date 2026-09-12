@@ -1,0 +1,383 @@
+2026-09-07T10:44:20.225Z | validateCart - cart-level skuId: 6a57694d762a3bf2a77cd04a providerId: 6a9028dbc5c2b0da770364f6 slotDetails: null
+2026-09-07T10:44:20.225Z | validateCart - No slotDetails or startTime, skipping slot validation
+2026-09-07T10:44:20.225Z | validateCart - Completed userId: 662764a3317f5bba50938a57 valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:44:20.225Z | addToCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:44:20.621Z | Incoming Request | method=POST | uri=/api/v1/slots
+2026-09-07T10:44:20.622Z | getSlots - skuId: 6a57694d762a3bf2a77cd04a, providerId: 6a9028dbc5c2b0da770364f6, serviceMode: ONLINE, date: 2026-09-07
+2026-09-07T10:44:20.623Z | getSlots - skuId: 6a57694d762a3bf2a77cd04a, providerId: 6a9028dbc5c2b0da770364f6, serviceMode: ONLINE, date: 2026-09-07
+2026-09-07T10:44:20.649Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a57694d762a3bf2a77cd04a
+2026-09-07T10:44:43.164Z | Incoming Request | method=POST | uri=/api/v1/cart/update
+2026-09-07T10:44:43.166Z | updateCart - Received request for userId: 662764a3317f5bba50938a57
+2026-09-07T10:44:43.172Z | updateCart - Start processing update-cart userId: 662764a3317f5bba50938a57 items: 1
+2026-09-07T10:44:43.174Z | validateCart - cart-level skuId: 6a57694d762a3bf2a77cd04a providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T17:15:00.000Z, startTime=2026-09-07T17:15:00.000Z, endTime=202
+2026-09-07T10:44:43.174Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T17:15:00.000Z
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T14:30:00.000Z slotStartTime=2026-09-07T14:30:00.000Z slotEndTime=2026-09-07T14:45:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T14:45:00.000Z slotStartTime=2026-09-07T14:45:00.000Z slotEndTime=2026-09-07T15:00:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T15:00:00.000Z slotStartTime=2026-09-07T15:00:00.000Z slotEndTime=2026-09-07T15:15:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T15:15:00.000Z slotStartTime=2026-09-07T15:15:00.000Z slotEndTime=2026-09-07T15:30:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T15:30:00.000Z slotStartTime=2026-09-07T15:30:00.000Z slotEndTime=2026-09-07T15:45:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T15:45:00.000Z slotStartTime=2026-09-07T15:45:00.000Z slotEndTime=2026-09-07T16:00:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T16:00:00.000Z slotStartTime=2026-09-07T16:00:00.000Z slotEndTime=2026-09-07T16:15:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T16:15:00.000Z slotStartTime=2026-09-07T16:15:00.000Z slotEndTime=2026-09-07T16:30:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T16:30:00.000Z slotStartTime=2026-09-07T16:30:00.000Z slotEndTime=2026-09-07T16:45:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T16:45:00.000Z slotStartTime=2026-09-07T16:45:00.000Z slotEndTime=2026-09-07T17:00:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T17:00:00.000Z slotStartTime=2026-09-07T17:00:00.000Z slotEndTime=2026-09-07T17:15:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Available slot: slotId=2026-09-07T17:15:00.000Z slotStartTime=2026-09-07T17:15:00.000Z slotEndTime=2026-09-07T17:30:00.000Z available=true
+2026-09-07T10:44:43.201Z | validateCart - Slot VALID for skuId: 6a57694d762a3bf2a77cd04a startTime: 2026-09-07T17:15:00.000Z resolvedSlotId: 2026-09-07T17:15:00.000Z
+2026-09-07T10:44:43.201Z | validateCart - Completed userId: 662764a3317f5bba50938a57 valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:44:43.201Z | updateCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:44:43.209Z | updateCart - Updating existing item: key=2c94270c-6113-49e6-8537-141cb8200f77|6a57694d762a3bf2a77cd04a cartItemId=3012
+2026-09-07T10:44:43.223Z | updateCart - Success Updated 1 items in cartId: 2357
+2026-09-07T10:44:43.729Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a57694d762a3bf2a77cd04a
+2026-09-07T10:44:44.467Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a57694d762a3bf2a77cd04a
+2026-09-07T10:46:00.077Z | Incoming Request | method=POST | uri=/api/v1/cart/update
+2026-09-07T10:46:00.079Z | updateCart - Received request for userId: 662764a3317f5bba50938a57
+2026-09-07T10:46:00.107Z | updateCart - Start processing update-cart userId: 662764a3317f5bba50938a57 items: 1
+2026-09-07T10:46:00.108Z | validateCart - cart-level skuId: 6a57694d762a3bf2a77cd04a providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T17:15:00.000Z, startTime=2026-09-07T17:15:00.000Z, endTime=202
+2026-09-07T10:46:00.108Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T17:15:00.000Z
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T14:30:00.000Z slotStartTime=2026-09-07T14:30:00.000Z slotEndTime=2026-09-07T14:45:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T14:45:00.000Z slotStartTime=2026-09-07T14:45:00.000Z slotEndTime=2026-09-07T15:00:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T15:00:00.000Z slotStartTime=2026-09-07T15:00:00.000Z slotEndTime=2026-09-07T15:15:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T15:15:00.000Z slotStartTime=2026-09-07T15:15:00.000Z slotEndTime=2026-09-07T15:30:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T15:30:00.000Z slotStartTime=2026-09-07T15:30:00.000Z slotEndTime=2026-09-07T15:45:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T15:45:00.000Z slotStartTime=2026-09-07T15:45:00.000Z slotEndTime=2026-09-07T16:00:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T16:00:00.000Z slotStartTime=2026-09-07T16:00:00.000Z slotEndTime=2026-09-07T16:15:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T16:15:00.000Z slotStartTime=2026-09-07T16:15:00.000Z slotEndTime=2026-09-07T16:30:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T16:30:00.000Z slotStartTime=2026-09-07T16:30:00.000Z slotEndTime=2026-09-07T16:45:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T16:45:00.000Z slotStartTime=2026-09-07T16:45:00.000Z slotEndTime=2026-09-07T17:00:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T17:00:00.000Z slotStartTime=2026-09-07T17:00:00.000Z slotEndTime=2026-09-07T17:15:00.000Z available=true
+2026-09-07T10:46:00.152Z | validateCart - Available slot: slotId=2026-09-07T17:15:00.000Z slotStartTime=2026-09-07T17:15:00.000Z slotEndTime=2026-09-07T17:30:00.000Z available=true
+2026-09-07T10:46:00.153Z | validateCart - Slot VALID for skuId: 6a57694d762a3bf2a77cd04a startTime: 2026-09-07T17:15:00.000Z resolvedSlotId: 2026-09-07T17:15:00.000Z
+2026-09-07T10:46:00.153Z | validateCart - Completed userId: 662764a3317f5bba50938a57 valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:46:00.153Z | updateCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:46:00.160Z | updateCart - Updating existing item: key=2c94270c-6113-49e6-8537-141cb8200f77|6a57694d762a3bf2a77cd04a cartItemId=3012
+2026-09-07T10:46:00.173Z | updateCart - Success Updated 1 items in cartId: 2357
+2026-09-07T10:47:38.037Z | Incoming Request | method=POST | uri=/api/v1/cart/update
+2026-09-07T10:47:38.039Z | updateCart - Received request for userId: 662764a3317f5bba50938a57
+2026-09-07T10:47:38.045Z | updateCart - Start processing update-cart userId: 662764a3317f5bba50938a57 items: 1
+2026-09-07T10:47:38.046Z | validateCart - cart-level skuId: 6a57694d762a3bf2a77cd04a providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T17:15:00.000Z, startTime=2026-09-07T17:15:00.000Z, endTime=202
+2026-09-07T10:47:38.046Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T17:15:00.000Z
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T14:30:00.000Z slotStartTime=2026-09-07T14:30:00.000Z slotEndTime=2026-09-07T14:45:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T14:45:00.000Z slotStartTime=2026-09-07T14:45:00.000Z slotEndTime=2026-09-07T15:00:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T15:00:00.000Z slotStartTime=2026-09-07T15:00:00.000Z slotEndTime=2026-09-07T15:15:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T15:15:00.000Z slotStartTime=2026-09-07T15:15:00.000Z slotEndTime=2026-09-07T15:30:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T15:30:00.000Z slotStartTime=2026-09-07T15:30:00.000Z slotEndTime=2026-09-07T15:45:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T15:45:00.000Z slotStartTime=2026-09-07T15:45:00.000Z slotEndTime=2026-09-07T16:00:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T16:00:00.000Z slotStartTime=2026-09-07T16:00:00.000Z slotEndTime=2026-09-07T16:15:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T16:15:00.000Z slotStartTime=2026-09-07T16:15:00.000Z slotEndTime=2026-09-07T16:30:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T16:30:00.000Z slotStartTime=2026-09-07T16:30:00.000Z slotEndTime=2026-09-07T16:45:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T16:45:00.000Z slotStartTime=2026-09-07T16:45:00.000Z slotEndTime=2026-09-07T17:00:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T17:00:00.000Z slotStartTime=2026-09-07T17:00:00.000Z slotEndTime=2026-09-07T17:15:00.000Z available=true
+2026-09-07T10:47:38.096Z | validateCart - Available slot: slotId=2026-09-07T17:15:00.000Z slotStartTime=2026-09-07T17:15:00.000Z slotEndTime=2026-09-07T17:30:00.000Z available=true
+2026-09-07T10:47:38.097Z | validateCart - Slot VALID for skuId: 6a57694d762a3bf2a77cd04a startTime: 2026-09-07T17:15:00.000Z resolvedSlotId: 2026-09-07T17:15:00.000Z
+2026-09-07T10:47:38.097Z | validateCart - Completed userId: 662764a3317f5bba50938a57 valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:47:38.097Z | updateCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:47:38.111Z | updateCart - Updating existing item: key=2c94270c-6113-49e6-8537-141cb8200f77|6a57694d762a3bf2a77cd04a cartItemId=3012
+2026-09-07T10:47:38.125Z | updateCart - Success Updated 1 items in cartId: 2357
+2026-09-07T10:47:38.516Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a57694d762a3bf2a77cd04a
+2026-09-07T10:47:38.520Z | Incoming Request | method=POST | uri=/api/v1/cart/update
+2026-09-07T10:47:38.522Z | updateCart - Received request for userId: 662764a3317f5bba50938a57
+2026-09-07T10:47:38.529Z | updateCart - Start processing update-cart userId: 662764a3317f5bba50938a57 items: 1
+2026-09-07T10:47:38.531Z | validateCart - cart-level skuId: 6a57694d762a3bf2a77cd04a providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T17:15:00.000Z, startTime=2026-09-07T17:15:00.000Z, endTime=202
+2026-09-07T10:47:38.531Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T17:15:00.000Z
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T14:30:00.000Z slotStartTime=2026-09-07T14:30:00.000Z slotEndTime=2026-09-07T14:45:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T14:45:00.000Z slotStartTime=2026-09-07T14:45:00.000Z slotEndTime=2026-09-07T15:00:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T15:00:00.000Z slotStartTime=2026-09-07T15:00:00.000Z slotEndTime=2026-09-07T15:15:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T15:15:00.000Z slotStartTime=2026-09-07T15:15:00.000Z slotEndTime=2026-09-07T15:30:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T15:30:00.000Z slotStartTime=2026-09-07T15:30:00.000Z slotEndTime=2026-09-07T15:45:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T15:45:00.000Z slotStartTime=2026-09-07T15:45:00.000Z slotEndTime=2026-09-07T16:00:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T16:00:00.000Z slotStartTime=2026-09-07T16:00:00.000Z slotEndTime=2026-09-07T16:15:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T16:15:00.000Z slotStartTime=2026-09-07T16:15:00.000Z slotEndTime=2026-09-07T16:30:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T16:30:00.000Z slotStartTime=2026-09-07T16:30:00.000Z slotEndTime=2026-09-07T16:45:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T16:45:00.000Z slotStartTime=2026-09-07T16:45:00.000Z slotEndTime=2026-09-07T17:00:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T17:00:00.000Z slotStartTime=2026-09-07T17:00:00.000Z slotEndTime=2026-09-07T17:15:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Available slot: slotId=2026-09-07T17:15:00.000Z slotStartTime=2026-09-07T17:15:00.000Z slotEndTime=2026-09-07T17:30:00.000Z available=true
+2026-09-07T10:47:38.563Z | validateCart - Slot VALID for skuId: 6a57694d762a3bf2a77cd04a startTime: 2026-09-07T17:15:00.000Z resolvedSlotId: 2026-09-07T17:15:00.000Z
+2026-09-07T10:47:38.563Z | validateCart - Completed userId: 662764a3317f5bba50938a57 valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:47:38.563Z | updateCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:47:38.572Z | updateCart - Updating existing item: key=2c94270c-6113-49e6-8537-141cb8200f77|6a57694d762a3bf2a77cd04a cartItemId=3012
+2026-09-07T10:47:38.586Z | updateCart - Success Updated 1 items in cartId: 2357
+2026-09-07T10:54:17.843Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a902a71c5c2b0da77036558
+2026-09-07T10:54:22.599Z | validateCart - cart-level skuId: 6a902a71c5c2b0da77036558 providerId: 6a9028dbc5c2b0da770364f6 slotDetails: null
+2026-09-07T10:54:22.599Z | validateCart - No slotDetails or startTime, skipping slot validation
+2026-09-07T10:54:22.599Z | validateCart - Completed userId: 606eac8f57a11e40512cf31c valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:54:22.599Z | addToCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:54:23.107Z | Incoming Request | method=POST | uri=/api/v1/slots
+2026-09-07T10:54:23.110Z | getSlots - skuId: 6a902a71c5c2b0da77036558, providerId: 6a9028dbc5c2b0da770364f6, serviceMode: ONLINE, date: 2026-09-07
+2026-09-07T10:54:23.110Z | getSlots - skuId: 6a902a71c5c2b0da77036558, providerId: 6a9028dbc5c2b0da770364f6, serviceMode: ONLINE, date: 2026-09-07
+2026-09-07T10:54:23.140Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a902a71c5c2b0da77036558
+2026-09-07T10:54:26.192Z | Incoming Request | method=POST | uri=/api/v1/cart/update
+2026-09-07T10:54:26.194Z | updateCart - Received request for userId: 606eac8f57a11e40512cf31c
+2026-09-07T10:54:26.201Z | updateCart - Start processing update-cart userId: 606eac8f57a11e40512cf31c items: 1
+2026-09-07T10:54:26.203Z | validateCart - cart-level skuId: 6a902a71c5c2b0da77036558 providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T11:45:00.000Z, startTime=2026-09-07T11:45:00.000Z, endTime=202
+2026-09-07T10:54:26.203Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T11:45:00.000Z
+2026-09-07T10:54:26.213Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:54:26.213Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:54:26.213Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:54:26.213Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:54:26.214Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:54:26.214Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:54:26.214Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:54:26.214Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:54:26.214Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:54:26.214Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:54:26.214Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:54:26.214Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:54:26.214Z | validateCart - Slot VALID for skuId: 6a902a71c5c2b0da77036558 startTime: 2026-09-07T11:45:00.000Z resolvedSlotId: 2026-09-07T11:45:00.000Z
+2026-09-07T10:54:26.214Z | validateCart - Completed userId: 606eac8f57a11e40512cf31c valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:54:26.214Z | updateCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:54:26.221Z | updateCart - Updating existing item: key=01668982-9595-4c3a-8f3e-58ffaae4de00|6a902a71c5c2b0da77036558 cartItemId=3023
+2026-09-07T10:54:26.234Z | updateCart - Success Updated 1 items in cartId: 2368
+2026-09-07T10:54:27.562Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a902a71c5c2b0da77036558
+2026-09-07T10:54:42.283Z | Incoming Request | method=POST | uri=/api/v1/cart/update
+2026-09-07T10:54:42.284Z | updateCart - Received request for userId: 606eac8f57a11e40512cf31c
+2026-09-07T10:54:42.303Z | updateCart - Start processing update-cart userId: 606eac8f57a11e40512cf31c items: 1
+2026-09-07T10:54:42.304Z | validateCart - cart-level skuId: 6a902a71c5c2b0da77036558 providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T11:45:00.000Z, startTime=2026-09-07T11:45:00.000Z, endTime=202
+2026-09-07T10:54:42.304Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T11:45:00.000Z
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:54:42.315Z | validateCart - Slot VALID for skuId: 6a902a71c5c2b0da77036558 startTime: 2026-09-07T11:45:00.000Z resolvedSlotId: 2026-09-07T11:45:00.000Z
+2026-09-07T10:54:42.315Z | validateCart - Completed userId: 606eac8f57a11e40512cf31c valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:54:42.315Z | updateCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:54:42.323Z | updateCart - Updating existing item: key=01668982-9595-4c3a-8f3e-58ffaae4de00|6a902a71c5c2b0da77036558 cartItemId=3023
+2026-09-07T10:54:42.338Z | updateCart - Success Updated 1 items in cartId: 2368
+2026-09-07T10:54:42.541Z | validateCart - cart-level skuId: 6a902a71c5c2b0da77036558 providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T11:45:00.000Z, startTime=2026-09-07T11:45:00.000Z, endTime=202
+2026-09-07T10:54:42.541Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T11:45:00.000Z
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:54:42.550Z | validateCart - Slot VALID for skuId: 6a902a71c5c2b0da77036558 startTime: 2026-09-07T11:45:00.000Z resolvedSlotId: 2026-09-07T11:45:00.000Z
+2026-09-07T10:54:42.550Z | validateCart - Completed userId: 606eac8f57a11e40512cf31c valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:54:42.550Z | createOrder - Validation result - valid: true slotExpired: false
+2026-09-07T10:56:20.361Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a902a71c5c2b0da770365a8
+2026-09-07T10:56:21.083Z | Incoming Request | method=POST | uri=/api/v1/cart/update
+2026-09-07T10:56:21.085Z | updateCart - Received request for userId: 662764a3317f5bba50938a57
+2026-09-07T10:56:21.090Z | updateCart - Start processing update-cart userId: 662764a3317f5bba50938a57 items: 1
+2026-09-07T10:56:21.091Z | validateCart - cart-level skuId: 6a57694d762a3bf2a77cd04a providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T17:15:00.000Z, startTime=2026-09-07T17:15:00.000Z, endTime=202
+2026-09-07T10:56:21.091Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T17:15:00.000Z
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T14:30:00.000Z slotStartTime=2026-09-07T14:30:00.000Z slotEndTime=2026-09-07T14:45:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T14:45:00.000Z slotStartTime=2026-09-07T14:45:00.000Z slotEndTime=2026-09-07T15:00:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T15:00:00.000Z slotStartTime=2026-09-07T15:00:00.000Z slotEndTime=2026-09-07T15:15:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T15:15:00.000Z slotStartTime=2026-09-07T15:15:00.000Z slotEndTime=2026-09-07T15:30:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T15:30:00.000Z slotStartTime=2026-09-07T15:30:00.000Z slotEndTime=2026-09-07T15:45:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T15:45:00.000Z slotStartTime=2026-09-07T15:45:00.000Z slotEndTime=2026-09-07T16:00:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T16:00:00.000Z slotStartTime=2026-09-07T16:00:00.000Z slotEndTime=2026-09-07T16:15:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T16:15:00.000Z slotStartTime=2026-09-07T16:15:00.000Z slotEndTime=2026-09-07T16:30:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T16:30:00.000Z slotStartTime=2026-09-07T16:30:00.000Z slotEndTime=2026-09-07T16:45:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T16:45:00.000Z slotStartTime=2026-09-07T16:45:00.000Z slotEndTime=2026-09-07T17:00:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T17:00:00.000Z slotStartTime=2026-09-07T17:00:00.000Z slotEndTime=2026-09-07T17:15:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Available slot: slotId=2026-09-07T17:15:00.000Z slotStartTime=2026-09-07T17:15:00.000Z slotEndTime=2026-09-07T17:30:00.000Z available=true
+2026-09-07T10:56:21.118Z | validateCart - Slot VALID for skuId: 6a57694d762a3bf2a77cd04a startTime: 2026-09-07T17:15:00.000Z resolvedSlotId: 2026-09-07T17:15:00.000Z
+2026-09-07T10:56:21.118Z | validateCart - Completed userId: 662764a3317f5bba50938a57 valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:56:21.118Z | updateCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:56:21.126Z | updateCart - Updating existing item: key=2c94270c-6113-49e6-8537-141cb8200f77|6a57694d762a3bf2a77cd04a cartItemId=3012
+2026-09-07T10:56:21.137Z | updateCart - Success Updated 1 items in cartId: 2357
+2026-09-07T10:56:21.572Z | Incoming Request | method=POST | uri=/api/v1/cart/update
+2026-09-07T10:56:21.573Z | updateCart - Received request for userId: 662764a3317f5bba50938a57
+2026-09-07T10:56:21.579Z | updateCart - Start processing update-cart userId: 662764a3317f5bba50938a57 items: 1
+2026-09-07T10:56:21.580Z | validateCart - cart-level skuId: 6a57694d762a3bf2a77cd04a providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T17:15:00.000Z, startTime=2026-09-07T17:15:00.000Z, endTime=202
+2026-09-07T10:56:21.580Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T17:15:00.000Z
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T14:30:00.000Z slotStartTime=2026-09-07T14:30:00.000Z slotEndTime=2026-09-07T14:45:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T14:45:00.000Z slotStartTime=2026-09-07T14:45:00.000Z slotEndTime=2026-09-07T15:00:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T15:00:00.000Z slotStartTime=2026-09-07T15:00:00.000Z slotEndTime=2026-09-07T15:15:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T15:15:00.000Z slotStartTime=2026-09-07T15:15:00.000Z slotEndTime=2026-09-07T15:30:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T15:30:00.000Z slotStartTime=2026-09-07T15:30:00.000Z slotEndTime=2026-09-07T15:45:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T15:45:00.000Z slotStartTime=2026-09-07T15:45:00.000Z slotEndTime=2026-09-07T16:00:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T16:00:00.000Z slotStartTime=2026-09-07T16:00:00.000Z slotEndTime=2026-09-07T16:15:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T16:15:00.000Z slotStartTime=2026-09-07T16:15:00.000Z slotEndTime=2026-09-07T16:30:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T16:30:00.000Z slotStartTime=2026-09-07T16:30:00.000Z slotEndTime=2026-09-07T16:45:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T16:45:00.000Z slotStartTime=2026-09-07T16:45:00.000Z slotEndTime=2026-09-07T17:00:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T17:00:00.000Z slotStartTime=2026-09-07T17:00:00.000Z slotEndTime=2026-09-07T17:15:00.000Z available=true
+2026-09-07T10:56:21.606Z | validateCart - Available slot: slotId=2026-09-07T17:15:00.000Z slotStartTime=2026-09-07T17:15:00.000Z slotEndTime=2026-09-07T17:30:00.000Z available=true
+2026-09-07T10:56:21.607Z | validateCart - Slot VALID for skuId: 6a57694d762a3bf2a77cd04a startTime: 2026-09-07T17:15:00.000Z resolvedSlotId: 2026-09-07T17:15:00.000Z
+2026-09-07T10:56:21.607Z | validateCart - Completed userId: 662764a3317f5bba50938a57 valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:56:21.607Z | updateCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:56:21.618Z | updateCart - Updating existing item: key=2c94270c-6113-49e6-8537-141cb8200f77|6a57694d762a3bf2a77cd04a cartItemId=3012
+2026-09-07T10:56:21.631Z | updateCart - Success Updated 1 items in cartId: 2357
+2026-09-07T10:56:21.633Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a57694d762a3bf2a77cd04a
+2026-09-07T10:56:38.890Z | validateCart - cart-level skuId: 6a902a71c5c2b0da770365a8 providerId: 6a9028dbc5c2b0da770364f6 slotDetails: null
+2026-09-07T10:56:38.890Z | validateCart - No slotDetails or startTime, skipping slot validation
+2026-09-07T10:56:38.890Z | validateCart - Completed userId: 606eac8f57a11e40512cf31c valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:56:38.890Z | addToCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:56:39.495Z | Incoming Request | method=POST | uri=/api/v1/slots
+2026-09-07T10:56:39.497Z | getSlots - skuId: 6a902a71c5c2b0da770365a8, providerId: 6a9028dbc5c2b0da770364f6, serviceMode: ONLINE, date: 2026-09-07
+2026-09-07T10:56:39.497Z | getSlots - skuId: 6a902a71c5c2b0da770365a8, providerId: 6a9028dbc5c2b0da770364f6, serviceMode: ONLINE, date: 2026-09-07
+2026-09-07T10:56:39.515Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a902a71c5c2b0da770365a8
+2026-09-07T10:56:42.823Z | Incoming Request | method=POST | uri=/api/v1/cart/update
+2026-09-07T10:56:42.825Z | updateCart - Received request for userId: 606eac8f57a11e40512cf31c
+2026-09-07T10:56:42.830Z | updateCart - Start processing update-cart userId: 606eac8f57a11e40512cf31c items: 1
+2026-09-07T10:56:42.831Z | validateCart - cart-level skuId: 6a902a71c5c2b0da770365a8 providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T11:45:00.000Z, startTime=2026-09-07T11:45:00.000Z, endTime=202
+2026-09-07T10:56:42.831Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T11:45:00.000Z
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T15:30:00.000Z slotStartTime=2026-09-07T15:30:00.000Z slotEndTime=2026-09-07T15:45:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T15:45:00.000Z slotStartTime=2026-09-07T15:45:00.000Z slotEndTime=2026-09-07T16:00:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T16:00:00.000Z slotStartTime=2026-09-07T16:00:00.000Z slotEndTime=2026-09-07T16:15:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T16:15:00.000Z slotStartTime=2026-09-07T16:15:00.000Z slotEndTime=2026-09-07T16:30:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T16:30:00.000Z slotStartTime=2026-09-07T16:30:00.000Z slotEndTime=2026-09-07T16:45:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T16:45:00.000Z slotStartTime=2026-09-07T16:45:00.000Z slotEndTime=2026-09-07T17:00:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T17:00:00.000Z slotStartTime=2026-09-07T17:00:00.000Z slotEndTime=2026-09-07T17:15:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Available slot: slotId=2026-09-07T17:15:00.000Z slotStartTime=2026-09-07T17:15:00.000Z slotEndTime=2026-09-07T17:30:00.000Z available=true
+2026-09-07T10:56:42.878Z | validateCart - Slot VALID for skuId: 6a902a71c5c2b0da770365a8 startTime: 2026-09-07T11:45:00.000Z resolvedSlotId: 2026-09-07T11:45:00.000Z
+2026-09-07T10:56:42.878Z | validateCart - Completed userId: 606eac8f57a11e40512cf31c valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:56:42.878Z | updateCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:56:42.886Z | updateCart - Updating existing item: key=0bd62d3e-a314-490d-9ab2-1876f09599d9|6a902a71c5c2b0da770365a8 cartItemId=3025
+2026-09-07T10:56:42.900Z | updateCart - Success Updated 1 items in cartId: 2370
+2026-09-07T10:56:44.496Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a902a71c5c2b0da770365a8
+2026-09-07T10:56:48.566Z | Incoming Request | method=POST | uri=/api/v1/cart/update
+2026-09-07T10:56:48.567Z | updateCart - Received request for userId: 606eac8f57a11e40512cf31c
+2026-09-07T10:56:48.588Z | updateCart - Start processing update-cart userId: 606eac8f57a11e40512cf31c items: 1
+2026-09-07T10:56:48.589Z | validateCart - cart-level skuId: 6a902a71c5c2b0da770365a8 providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T11:45:00.000Z, startTime=2026-09-07T11:45:00.000Z, endTime=202
+2026-09-07T10:56:48.589Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T11:45:00.000Z
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T15:30:00.000Z slotStartTime=2026-09-07T15:30:00.000Z slotEndTime=2026-09-07T15:45:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T15:45:00.000Z slotStartTime=2026-09-07T15:45:00.000Z slotEndTime=2026-09-07T16:00:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T16:00:00.000Z slotStartTime=2026-09-07T16:00:00.000Z slotEndTime=2026-09-07T16:15:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T16:15:00.000Z slotStartTime=2026-09-07T16:15:00.000Z slotEndTime=2026-09-07T16:30:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T16:30:00.000Z slotStartTime=2026-09-07T16:30:00.000Z slotEndTime=2026-09-07T16:45:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T16:45:00.000Z slotStartTime=2026-09-07T16:45:00.000Z slotEndTime=2026-09-07T17:00:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T17:00:00.000Z slotStartTime=2026-09-07T17:00:00.000Z slotEndTime=2026-09-07T17:15:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Available slot: slotId=2026-09-07T17:15:00.000Z slotStartTime=2026-09-07T17:15:00.000Z slotEndTime=2026-09-07T17:30:00.000Z available=true
+2026-09-07T10:56:48.843Z | validateCart - Slot VALID for skuId: 6a902a71c5c2b0da770365a8 startTime: 2026-09-07T11:45:00.000Z resolvedSlotId: 2026-09-07T11:45:00.000Z
+2026-09-07T10:56:48.843Z | validateCart - Completed userId: 606eac8f57a11e40512cf31c valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:56:48.843Z | updateCart - Validation result: valid=true slotExpired=false
+2026-09-07T10:56:48.854Z | updateCart - Updating existing item: key=0bd62d3e-a314-490d-9ab2-1876f09599d9|6a902a71c5c2b0da770365a8 cartItemId=3025
+2026-09-07T10:56:48.868Z | updateCart - Success Updated 1 items in cartId: 2370
+2026-09-07T10:56:48.954Z | validateCart - cart-level skuId: 6a902a71c5c2b0da770365a8 providerId: 6a9028dbc5c2b0da770364f6 slotDetails: SlotDetails(slotId=2026-09-07T11:45:00.000Z, startTime=2026-09-07T11:45:00.000Z, endTime=202
+2026-09-07T10:56:48.954Z | validateCart - Checking slot - serviceMode: ONLINE slotDate: 2026-09-07 startTime: 2026-09-07T11:45:00.000Z
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T11:30:00.000Z slotStartTime=2026-09-07T11:30:00.000Z slotEndTime=2026-09-07T11:45:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T11:45:00.000Z slotStartTime=2026-09-07T11:45:00.000Z slotEndTime=2026-09-07T12:00:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T12:00:00.000Z slotStartTime=2026-09-07T12:00:00.000Z slotEndTime=2026-09-07T12:15:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T12:15:00.000Z slotStartTime=2026-09-07T12:15:00.000Z slotEndTime=2026-09-07T12:30:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T12:30:00.000Z slotStartTime=2026-09-07T12:30:00.000Z slotEndTime=2026-09-07T12:45:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T12:45:00.000Z slotStartTime=2026-09-07T12:45:00.000Z slotEndTime=2026-09-07T13:00:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T13:00:00.000Z slotStartTime=2026-09-07T13:00:00.000Z slotEndTime=2026-09-07T13:15:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T13:15:00.000Z slotStartTime=2026-09-07T13:15:00.000Z slotEndTime=2026-09-07T13:30:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T13:30:00.000Z slotStartTime=2026-09-07T13:30:00.000Z slotEndTime=2026-09-07T13:45:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T13:45:00.000Z slotStartTime=2026-09-07T13:45:00.000Z slotEndTime=2026-09-07T14:00:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T14:00:00.000Z slotStartTime=2026-09-07T14:00:00.000Z slotEndTime=2026-09-07T14:15:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T14:15:00.000Z slotStartTime=2026-09-07T14:15:00.000Z slotEndTime=2026-09-07T14:30:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T15:30:00.000Z slotStartTime=2026-09-07T15:30:00.000Z slotEndTime=2026-09-07T15:45:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T15:45:00.000Z slotStartTime=2026-09-07T15:45:00.000Z slotEndTime=2026-09-07T16:00:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T16:00:00.000Z slotStartTime=2026-09-07T16:00:00.000Z slotEndTime=2026-09-07T16:15:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T16:15:00.000Z slotStartTime=2026-09-07T16:15:00.000Z slotEndTime=2026-09-07T16:30:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T16:30:00.000Z slotStartTime=2026-09-07T16:30:00.000Z slotEndTime=2026-09-07T16:45:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T16:45:00.000Z slotStartTime=2026-09-07T16:45:00.000Z slotEndTime=2026-09-07T17:00:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T17:00:00.000Z slotStartTime=2026-09-07T17:00:00.000Z slotEndTime=2026-09-07T17:15:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Available slot: slotId=2026-09-07T17:15:00.000Z slotStartTime=2026-09-07T17:15:00.000Z slotEndTime=2026-09-07T17:30:00.000Z available=true
+2026-09-07T10:56:48.991Z | validateCart - Slot VALID for skuId: 6a902a71c5c2b0da770365a8 startTime: 2026-09-07T11:45:00.000Z resolvedSlotId: 2026-09-07T11:45:00.000Z
+2026-09-07T10:56:48.991Z | validateCart - Completed userId: 606eac8f57a11e40512cf31c valid: true slotExpired: false itemErrors: 0
+2026-09-07T10:56:48.991Z | createOrder - Validation result - valid: true slotExpired: false
+2026-09-07T10:58:18.004Z | getDoctorProfile - nextAvailableSlot: null - skuId: 6a57694d762a3bf2a77cd04a

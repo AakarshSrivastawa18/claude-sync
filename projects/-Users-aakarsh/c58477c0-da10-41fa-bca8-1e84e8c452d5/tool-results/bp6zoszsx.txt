@@ -1,0 +1,413 @@
+total: {'value': 107, 'relation': 'eq'} | returned: 100
+====================================================================================================
+2026-07-31T21:46:48.878Z oms-service
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request URL   : http://diagnostics.onsurity.internal/diagnostics/api/v1/order
+Method        : POST
+Headers       : [Accept:"text/plain, application/json, application/*+json, */*", access_key:"token dpHau891H5uKt5ACrGKHENIuQLGL2JkD", app_version:"3.0", platform:"backend", Authorization:"Bearer eyJhbGciOiJIUzI1
+====================================================================================================
+2026-07-31T21:46:48.962Z oms-service
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response for URI  : http://diagnostics.onsurity.internal/diagnostics/api/v1/order
+Method            : POST
+Status code       : 200 OK
+Status text       : OK
+Headers           : [connection:"keep-alive", content-length:"133", content-type:"application/json", date:"Fri, 31 Jul 2026 21:46:48 GMT", server:"nginx
+====================================================================================================
+2026-07-31T21:46:48.969Z oms-service
+Returning create order response from create order: PlaceOrderResponseDto(masterOrderId=MOSHOW-1976380, childOrdersListResponseDto=[ChildOrdersListResponseDto(childOrderId=COSHOW-1976381, itemId=305526, clientId=LABTEST_PROD, amount=817.0, subClientId=LABTEST_PROD)], userId=65e273cb386102ae83e14abb, totalAmount=817.0)
+====================================================================================================
+2026-07-31T21:46:48.969Z oms-service
+data --- PlaceOrderResponseDto(masterOrderId=MOSHOW-1976380, childOrdersListResponseDto=[ChildOrdersListResponseDto(childOrderId=COSHOW-1976381, itemId=305526, clientId=LABTEST_PROD, amount=817.0, subClientId=LABTEST_PROD)], userId=65e273cb386102ae83e14abb, totalAmount=817.0)
+====================================================================================================
+2026-07-31T21:46:48.970Z cart-service
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<HTTP RESPONSE LOGGER<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response for URI  : http://orders.onsurity.internal/order/api/v1/user/65e273cb386102ae83e14abb/order
+Method            : POST
+Status code       : 200 OK
+Status text       : 
+Response Headers           : [Date:"Fri, 31 Jul 2026 21:46:48 GMT", Content-Type:"application/json", Transfer-Encoding:"chunked", Connecti
+====================================================================================================
+2026-07-31T21:46:48.970Z cart-service
+Received response with responseHttpStatus: 200 OK, responseBodyAsString: {"meta":{"isSuccess":true,"statusCode":"OMS_2000","responseMessage":"success","displayMessage":null,"errors":null},"data":{"masterOrderId":"MOSHOW-1976380","userId":"65e273cb386102ae83e14abb","totalAmount":817.0,"childOrders":[{"childOrderId":"COSHOW-1976381","itemId":305526,"clientId":"LABTEST_PROD","amount":817.0,"subClient
+====================================================================================================
+2026-07-31T21:46:48.970Z cart-service
+Returning response: <200 OK OK,APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage=null, traceId=null, spanId=null, errors=null), data=CreateOrderResponse(masterOrderId=MOSHOW-1976380, totalAmount=817.0, userId=65e273cb386102ae83e14abb, childOrders=[CreateOrderResponse.ChildOrdersResponseDto(childOrderId=COSHOW-1976381, itemId=305526, clientId
+====================================================================================================
+2026-07-31T21:46:48.970Z cart-service
+Started creating initiate payment request :CreateOrderResponse(masterOrderId=MOSHOW-1976380, totalAmount=817.0, userId=65e273cb386102ae83e14abb, childOrders=[CreateOrderResponse.ChildOrdersResponseDto(childOrderId=COSHOW-1976381, itemId=305526, clientId=LABTEST_PROD, amount=817.0, subClientId=LABTEST_PROD)])CheckoutDetailsResponse(cartId=OC-7488520274632843264, userId=65e273cb386102ae83e14abb, tot
+====================================================================================================
+2026-07-31T21:46:48.970Z cart-service
+responseBody: APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage=null, traceId=null, spanId=null, errors=null), data=CreateOrderResponse(masterOrderId=MOSHOW-1976380, totalAmount=817.0, userId=65e273cb386102ae83e14abb, childOrders=[CreateOrderResponse.ChildOrdersResponseDto(childOrderId=COSHOW-1976381, itemId=305526, clientId=LABTEST_PROD, am
+====================================================================================================
+2026-07-31T21:46:48.970Z cart-service
+Response entity received for create order - <200 OK OK,APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage=null, traceId=null, spanId=null, errors=null), data=CreateOrderResponse(masterOrderId=MOSHOW-1976380, totalAmount=817.0, userId=65e273cb386102ae83e14abb, childOrders=[CreateOrderResponse.ChildOrdersResponseDto(childOrderId=COSHOW-1976381,
+====================================================================================================
+2026-07-31T21:46:48.971Z cart-service
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>HTTP REQUEST LOGGER>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request URL   : http://payments.onsurity.internal/payments/internal/api/v1/initiate-payment
+Method        : POST
+Request Headers       : [Accept:"text/plain, application/json, application/*+json, */*", clientId:"CHECKOUT_PROD", checksum:"7f4c5b5e503d8f4b2c9ed57fcb78d8103add763a2d91af262b524631a11c1d4e110584537306
+====================================================================================================
+2026-07-31T21:46:48.971Z cart-service
+created initiate payment request :InitiatePaymentRequest(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-1976380, transactionAmount=817.0, userId=65e273cb386102ae83e14abb, totalItems=1, cartId=OC-7488520274632843264, platform=android, midSelectionCode=null, childPaymentDetailDTOS=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-1976381, clientId=LABTEST_PROD, subClie
+====================================================================================================
+2026-07-31T21:46:48.971Z cart-service
+initiate payment started with :InitiatePaymentRequest(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-1976380, transactionAmount=817.0, userId=65e273cb386102ae83e14abb, totalItems=1, cartId=OC-7488520274632843264, platform=android, midSelectionCode=null, childPaymentDetailDTOS=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-1976381, clientId=LABTEST_PROD, subClientI
+====================================================================================================
+2026-07-31T21:46:48.971Z cart-service
+MidSelectionCode updated for : InitiatePaymentRequest(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-1976380, transactionAmount=817.0, userId=65e273cb386102ae83e14abb, totalItems=1, cartId=OC-7488520274632843264, platform=android, midSelectionCode=OTPL, childPaymentDetailDTOS=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-1976381, clientId=LABTEST_PROD, subClientI
+====================================================================================================
+2026-07-31T21:46:48.971Z cart-service
+Making http post call, url: http://payments.onsurity.internal/payments/internal/api/v1/initiate-payment, body: InitiatePaymentRequest(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-1976380, transactionAmount=817.0, userId=65e273cb386102ae83e14abb, totalItems=1, cartId=OC-7488520274632843264, platform=android, midSelectionCode=OTPL, childPaymentDetailDTOS=[ChildPaymen
+====================================================================================================
+2026-07-31T21:46:48.986080646Z payment-service
+checksum validation completed headerChecksum: 7f4c5b5e503d8f4b2c9ed57fcb78d8103add763a2d91af262b524631a11c1d4e110584537306731c4fbce25ce1d156a87a4352a52f7e00dce4211fe0212df395, checksum: 7f4c5b5e503d8f4b2c9ed57fcb78d8103add763a2d91af262b524631a11c1d4e110584537306731c4fbce25ce1d156a87a4352a52f7e00dce4211fe0212df395, requestBody: {"clientId":"CHECKOUT_PROD","subClientId":"CHECKOUT_PROD","clientTransa
+====================================================================================================
+2026-07-31T21:46:49.002504797Z payment-service
+initiate-payment started with request: InitiatePaymentRequestDTO(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-1976380, transactionAmount=817.0, userId=65e273cb386102ae83e14abb, totalItems=1, cartId=OC-7488520274632843264, midSelectionCode=OTPL, childPaymentDetailDTOs=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-1976381, clientId=LABTEST_PROD, subClientId=LABTE
+====================================================================================================
+2026-07-31T21:46:49.009914810Z payment-service
+Validation started for initiatePaymentRequestDTO: InitiatePaymentRequestDTO(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-1976380, transactionAmount=817.0, userId=65e273cb386102ae83e14abb, totalItems=1, cartId=OC-7488520274632843264, midSelectionCode=OTPL, childPaymentDetailDTOs=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-1976381, clientId=LABTEST_PROD, subCli
+====================================================================================================
+2026-07-31T21:46:49.011340773Z payment-service
+Validate child payment request started for initiatePaymentRequest: InitiatePaymentRequestDTO(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-1976380, transactionAmount=817.0, userId=65e273cb386102ae83e14abb, totalItems=1, cartId=OC-7488520274632843264, midSelectionCode=OTPL, childPaymentDetailDTOs=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-1976381, clientId=LAB
+====================================================================================================
+2026-07-31T21:46:49.018329486Z payment-service
+Validate child payment details completed for initiatePaymentRequest: InitiatePaymentRequestDTO(clientId=CHECKOUT_PROD, subClientId=CHECKOUT_PROD, clientTransactionId=MOSHOW-1976380, transactionAmount=817.0, userId=65e273cb386102ae83e14abb, totalItems=1, cartId=OC-7488520274632843264, midSelectionCode=OTPL, childPaymentDetailDTOs=[ChildPaymentDetailDTO(clientTransactionId=COSHOW-1976381, clientId=L
+====================================================================================================
+2026-07-31T21:46:49.019060783Z payment-service
+Creating child txns form : [ChildPaymentDetailDTO(clientTransactionId=COSHOW-1976381, clientId=LABTEST_PROD, subClientId=LABTEST_PROD, transactionAmount=817.0)]ParentTxnInfoEntity(paymentsTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=MOSHOW-1976380, clientInfoId=7, amount=817.0, userId=65e273cb386102ae83e14abb, paymentInstrumentId=null, paymentStatus=INITIATED, isPgStatusReceived=null, totalItems
+====================================================================================================
+2026-07-31T21:46:49.025302067Z payment-service
+populated child txns : [TxnInfoEntity(id=null, paymentsParentTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=COSHOW-1976381, clientInfoId=11, amount=817.0, paymentStatus=INITIATED, responseSource=null, utrNumber=null, utrDate=null, u2cFileStatus=null, userId=65e273cb386102ae83e14abb, transactionTimeStamp=null, paymentMode=null, paymentGateway=null, paymentGatewayRefNo=null)]
+====================================================================================================
+2026-07-31T21:46:49.026007377Z payment-service
+started saving parent and child txn info ParentTxnInfoEntity(paymentsTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=MOSHOW-1976380, clientInfoId=7, amount=817.0, userId=65e273cb386102ae83e14abb, paymentInstrumentId=null, paymentStatus=INITIATED, isPgStatusReceived=null, totalItems=1, paymentMode=null, platform=ANDROID, paymentGateway=null, paymentGatewayRefNo=null, bankRefNo=null, cartId=OC-748852
+====================================================================================================
+2026-07-31T21:46:49.035189905Z payment-service
+Saved txnInfoEntities to DB: [TxnInfoEntity(id=245909, paymentsParentTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=COSHOW-1976381, clientInfoId=11, amount=817.0, paymentStatus=INITIATED, responseSource=null, utrNumber=null, utrDate=null, u2cFileStatus=null, userId=65e273cb386102ae83e14abb, transactionTimeStamp=null, paymentMode=null, paymentGateway=null, paymentGatewayRefNo=null)]
+====================================================================================================
+2026-07-31T21:46:49.035256988Z payment-service
+saved parent and child txn info ParentTxnInfoEntity(paymentsTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=MOSHOW-1976380, clientInfoId=7, amount=817.0, userId=65e273cb386102ae83e14abb, paymentInstrumentId=null, paymentStatus=INITIATED, isPgStatusReceived=null, totalItems=1, paymentMode=null, platform=ANDROID, paymentGateway=null, paymentGatewayRefNo=null, bankRefNo=null, cartId=OC-748852027463284
+====================================================================================================
+2026-07-31T21:46:49.043Z cart-service
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<HTTP RESPONSE LOGGER<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response for URI  : http://payments.onsurity.internal/payments/internal/api/v1/initiate-payment
+Method            : POST
+Status code       : 200 OK
+Status text       : 
+Response Headers           : [Date:"Fri, 31 Jul 2026 21:46:49 GMT", Content-Type:"application/json", Transfer-Encoding:"chunked", Connection:"k
+====================================================================================================
+2026-07-31T21:46:49.044Z cart-service
+Received response with responseHttpStatus: 200 OK, responseBodyAsString: {"meta":{"isSuccess":true,"statusCode":"OSPR_2000","responseMessage":"success","displayMessage":null,"traceId":"89a89c75db8107caef10c377648ac304","spanId":"342e0cad2ca80db2","errors":null},"data":{"paymentsTxnId":"OS-PAY-310726a8t2dDaR60O91d"}}, responseHttpHeaders: [Date:"Fri, 31 Jul 2026 21:46:49 GMT", Content-Type:"applica
+====================================================================================================
+2026-07-31T21:46:49.535Z oms-service
+hello inside fn[CreateOrderDownStreamRequest(orderId=COSHOW-1976381, amount=817.0, skuId=BAB9F88E-ONS-LBT, billingAddressId=15edf8ba-a897-4e0d-b377-dd0a941d267c, quantity=1, transactionId=4f1789c3-e5b2-4499-a515-a3c6bf959716-LBT, clientId=LABTEST_PROD, discount=0)]
+====================================================================================================
+2026-07-31T21:46:49.935313795Z payment-service
+returning txnInfoEntity from getByParentTxnId: [TxnInfoEntity(id=245909, paymentsParentTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=COSHOW-1976381, clientInfoId=11, amount=817.00, paymentStatus=INITIATED, responseSource=null, utrNumber=null, utrDate=null, u2cFileStatus=null, userId=65e273cb386102ae83e14abb, transactionTimeStamp=null, paymentMode=null, paymentGateway=null, paymentGatewayRefNo=nul
+====================================================================================================
+2026-07-31T21:46:49.935830555Z payment-service
+Saved txnInfoEntities to DB: [TxnInfoEntity(id=245909, paymentsParentTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=COSHOW-1976381, clientInfoId=11, amount=817.00, paymentStatus=CONFIRMATION_AWAITED, responseSource=null, utrNumber=null, utrDate=null, u2cFileStatus=null, userId=65e273cb386102ae83e14abb, transactionTimeStamp=null, paymentMode=null, paymentGateway=null, paymentGatewayRefNo=null)]
+====================================================================================================
+2026-07-31T21:46:49.935890335Z payment-service
+Successfully updated txn infos :ParentTxnInfoEntity(paymentsTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=MOSHOW-1976380, clientInfoId=7, amount=817.00, userId=65e273cb386102ae83e14abb, paymentInstrumentId=null, paymentStatus=CONFIRMATION_AWAITED, isPgStatusReceived=null, totalItems=1, paymentMode=null, platform=ANDROID, paymentGateway=JUSPAY, paymentGatewayRefNo=null, bankRefNo=null, cartId=OC-7
+====================================================================================================
+2026-07-31T21:46:53.873Z diagnostics-service
+HTTP Request - POST /diagnostics/api/v1/order
+====================================================================================================
+2026-07-31T21:48:47.215830908Z payment-service
+returning txnInfoEntity from getByParentTxnId: [TxnInfoEntity(id=245909, paymentsParentTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=COSHOW-1976381, clientInfoId=11, amount=817.00, paymentStatus=CONFIRMATION_AWAITED, responseSource=null, utrNumber=null, utrDate=null, u2cFileStatus=null, userId=65e273cb386102ae83e14abb, transactionTimeStamp=null, paymentMode=null, paymentGateway=null, paymentGatew
+====================================================================================================
+2026-07-31T21:48:47.216025159Z payment-service
+Saved txnInfoEntities to DB: [TxnInfoEntity(id=245909, paymentsParentTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=COSHOW-1976381, clientInfoId=11, amount=817.00, paymentStatus=SUCCESS, responseSource=S2S, utrNumber=null, utrDate=null, u2cFileStatus=null, userId=65e273cb386102ae83e14abb, transactionTimeStamp=2026-07-31T21:48:46, paymentMode=UPI, paymentGateway=null, paymentGatewayRefNo=null)]
+====================================================================================================
+2026-07-31T21:48:47.221471079Z payment-service
+intimating the client about the payment status :[TxnInfoEntity(id=245909, paymentsParentTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=COSHOW-1976381, clientInfoId=11, amount=817.00, paymentStatus=SUCCESS, responseSource=S2S, utrNumber=null, utrDate=null, u2cFileStatus=null, userId=65e273cb386102ae83e14abb, transactionTimeStamp=2026-07-31T21:48:46, paymentMode=UPI, paymentGateway=null, paymentGate
+====================================================================================================
+2026-07-31T21:48:47.223689344Z payment-service
+Started notification process of payment status for :[TxnInfoEntity(id=245909, paymentsParentTxnId=OS-PAY-310726a8t2dDaR60O91d, clientTxnId=COSHOW-1976381, clientInfoId=11, amount=817.00, paymentStatus=SUCCESS, responseSource=S2S, utrNumber=null, utrDate=null, u2cFileStatus=null, userId=65e273cb386102ae83e14abb, transactionTimeStamp=2026-07-31T21:48:46, paymentMode=UPI, paymentGateway=null, payment
+====================================================================================================
+2026-07-31T21:48:47.226301868Z payment-service
+notify client of payment status in queue :PaymentStatusResponseDTO(paymentStatusResponseList=[PaymentStatusResponseDTO.PaymentStatusResponse(clientTransactionId=COSHOW-1976381, clientId=LABTEST_PROD, subClientId=null, paymentsTxnId=OS-PAY-310726a8t2dDaR60O91d, transactionAmount=817.00, transactionDate=null, paymentStatus=SUCCESS, statusDescription=, userId=65e273cb386102ae83e14abb, utrNo=null, utr
+====================================================================================================
+2026-07-31T21:48:47.226090191Z payment-service
+Built PaymentStatusResponseDTO :PaymentStatusResponseDTO(paymentStatusResponseList=[PaymentStatusResponseDTO.PaymentStatusResponse(clientTransactionId=COSHOW-1976381, clientId=LABTEST_PROD, subClientId=null, paymentsTxnId=OS-PAY-310726a8t2dDaR60O91d, transactionAmount=817.00, transactionDate=null, paymentStatus=SUCCESS, statusDescription=, userId=65e273cb386102ae83e14abb, utrNo=null, utrDate=null,
+====================================================================================================
+2026-07-31T21:48:47.226506993Z payment-service
+Sending to diagnostics_production message --> {"paymentStatusResponseList":[{"clientTransactionId":"COSHOW-1976381","clientId":"LABTEST_PROD","paymentsTxnId":"OS-PAY-310726a8t2dDaR60O91d","transactionAmount":817.00,"paymentStatus":"SUCCESS","statusDescription":"","userId":"65e273cb386102ae83e14abb","transactionTimeStamp":"2026-07-31T21:48:46Z","paymentMode":"UPI","providerTxnId":"29859692014","pay
+====================================================================================================
+2026-07-31T21:48:47.264276447Z payment-service
+Async sending to topic payments.payment-status.v1 key LABTEST_PROD body {"paymentStatusResponseList":[{"clientTransactionId":"COSHOW-1976381","clientId":"LABTEST_PROD","paymentsTxnId":"OS-PAY-310726a8t2dDaR60O91d","transactionAmount":817.00,"paymentStatus":"SUCCESS","statusDescription":"","userId":"65e273cb386102ae83e14abb","transactionTimeStamp":"2026-07-31T21:48:46Z","paymentMode":"UPI","provide
+====================================================================================================
+2026-07-31T21:48:49.887Z oms-service
+HTTP Request - POST /order/api/v1/user/65e273cb386102ae83e14abb/order/COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:49.887Z oms-service
+Authenticate this request - /order/api/v1/user/65e273cb386102ae83e14abb/order/COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:49.896Z oms-service
+Returning UpdateOrder response from UpdateOrder Controller: UpdateOrderResponseDto(status=SUCCESS, orderId=COSHOW-1976381)
+====================================================================================================
+2026-07-31T21:48:49.896Z oms-service
+data --- UpdateOrderResponseDto(status=SUCCESS, orderId=COSHOW-1976381)
+====================================================================================================
+2026-07-31T21:48:50.526Z oms-service
+HTTP Request - GET /order/api/v1/order/COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:50.526Z oms-service
+Authenticate this request - /order/api/v1/order/COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:50.588Z oms-service
+HTTP Request - GET /order/api/v1/order/COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:50.588Z oms-service
+Authenticate this request - /order/api/v1/order/COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+Message Received from Cart SQS - PaymentStatusResponseList(paymentStatusResponseList=[PaymentStatusResponse(orderId=COSHOW-1976381, clientId=LABTEST_PROD, paymentsTxnId=OS-PAY-310726a8t2dDaR60O91d, transactionAmount=817.00, transactionDate=null, paymentStatus=SUCCESS, userId=65e273cb386102ae83e14abb, transactionTimeStamp=Fri Jul 31 21:48:46 UTC 2026, paymentMode=UPI)])
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+SQS ---------PaymentStatusResponse(orderId=COSHOW-1976381, clientId=LABTEST_PROD, paymentsTxnId=OS-PAY-310726a8t2dDaR60O91d, transactionAmount=817.00, transactionDate=null, paymentStatus=SUCCESS, userId=65e273cb386102ae83e14abb, transactionTimeStamp=Fri Jul 31 21:48:46 UTC 2026, paymentMode=UPI)
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+[INVOICE] Enter getGenerateInvoice: userId=65e273cb386102ae83e14abb, orderId=COSHOW-1976381, orders=COSHOW-1976381, txnId=OS-PAY-310726a8t2dDaR60O91d, desc= ,CD4 Counts, payDate=Fri Jul 31 21:48:46 UTC 2026
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+[INVOICE] About to call generateInvoiceId in getGenerateInvoice: userId=65e273cb386102ae83e14abb, orderId=COSHOW-1976381, amount=817.00, ordersMaster=COSHOW-1976381, txnId=OS-PAY-310726a8t2dDaR60O91d
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+[INVOICE] Enter generateInvoiceId: orderId=COSHOW-1976381, product=LABTEST, amount=817.00, userEmail=unknown, ordersMaster=COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+[INVOICE] Enter initiateInvoice: orderId=COSHOW-1976381, userEmail=unknown, amount=817.00, renderType=native, product=LABTEST, ordersMaster=COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+[INVOICE] About to POST invoice: generateInvoiceURL=https://api-employeesure.onsurity.com/api/v1/billing/generate-wellness-invoice, request=InitiateInvoiceRequest(sessionId=, product=LABTEST, phoneNumber=8310408522, name=Syed Zubair null, emailId=, amount=817.00, transactionType=ot_order, orderId=COSHOW-1976381, successUrl=http://localhost:8080/api/offers/v1/callback/payment?status=success&order_i
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-31T21:48:47.786406684Z
+Request URL   : https://api-employeesure.onsurity.com/api/v1/billing/generate-wellness-invoice
+Method        : POST
+Headers       : []
+Request body  : {"product":"LABTEST","name":"Syed Zubair null","amount":817.00,"session_id":"","phone_number":"8310408522","emai
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-31T21:48:47.786849989Z
+Response for URI  : https://api-employeesure.onsurity.com/api/v1/billing/generate-wellness-invoice
+Method            : POST
+Status code       : 200 OK
+Headers           : [Date:"Fri, 31 Jul 2026 21:48:47 GMT", Content-Type:"application/json; charset=utf-8", Con
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+Diagnostic InvoiceID    UserId----65e273cb386102ae83e14abb and OrderId---COSHOW-1976381 and InvoiceId----LBT1786877604
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+Paid Invoice Id -  UserId----65e273cb386102ae83e14abb and OrderId---COSHOW-1976381 and InvoiceId----LBT988036
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-31T21:48:49.875428172Z
+Request URL   : https://api-employeesure.onsurity.com/api/v1/checkout/order/wellness/update
+Method        : POST
+Headers       : []
+Request body  : {"gateway":"UPI","mode":"UPI","invoice_id":"LBT1786877604","payment_id":"OS-PAY-310726a8t2dDaR60O91d","wellnessOrde
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-31T21:48:49.876009936Z
+Response for URI  : https://api-employeesure.onsurity.com/api/v1/checkout/order/wellness/update
+Method            : POST
+Status code       : 200 OK
+Headers           : [Date:"Fri, 31 Jul 2026 21:48:49 GMT", Content-Type:"application/json; charset=utf-8", Conten
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-31T21:48:49.897391187Z
+Request URL   : http://orders.onsurity.internal/order/api/v1/user/65e273cb386102ae83e14abb/order/COSHOW-1976381
+Method        : POST
+Headers       : [Content-Type:"application/json"]
+Request body  : {"paymentStatus":"SUCCESS","paymentMode":"UPI","paymentDate":"20
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-31T21:48:49.897927802Z
+Response for URI  : http://orders.onsurity.internal/order/api/v1/user/65e273cb386102ae83e14abb/order/COSHOW-1976381
+Method            : POST
+Status code       : 200 OK
+Headers           : [Date:"Fri, 31 Jul 2026 21:48:49 GMT", Content-Type:"application/json", C
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+OMS updated successfully for order - COSHOW-1976381 with status - SUCCESS
+====================================================================================================
+2026-07-31T21:48:52.596Z diagnostics-service
+Place Partner API Called with --- Orders(masterOrderId=COSHOW-1976381, userId=65e273cb386102ae83e14abb, amount=817.00, paymentStatus=SUCCESS, billingAddress=15edf8ba-a897-4e0d-b377-dd0a941d267c, orderData=[{"skuId": "BAB9F88E-ONS-LBT", "isFree": false, "userId": "65e273cb386102ae83e14abb", "address": {"id": "15edf8ba-a897-4e0d-b377-dd0a941d267c", "city": "Bengaluru", "type": "HOME", "label": "", "
+====================================================================================================
+2026-07-31T21:48:52.597Z diagnostics-service
+Overriding onsuritySlots id with frozenSlotId=45941309 for orderId=COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:52.597Z diagnostics-service
+Vendor API response received - provider: Healthian, responses: 1, orderId: COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:52.597Z diagnostics-service
+Sending WhatApps communication on place order Failed OrderId---COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+Sending the communication on place order Failed OrderId---COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-31T21:48:50.516880375Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : 
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-31T21:48:50.517833368Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+Sending the teams communication on place order Failed OrderId---COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+Sending notifications for order booking failure for OrderId---COSHOW-1976381
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+Sending notifications for status: ORDER_PLACE_FAILED for orderId: COSHOW-1976381 (1 child orders)
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-31T21:48:50.517965684Z
+Request URL   : http://cakrin.onsurity.internal/api/v1/email
+Method        : POST
+Headers       : []
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"member_id":"65e273cb386102ae83e14abb
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-31T21:48:50.519861838Z
+Response for URI  : http://cakrin.onsurity.internal/api/v1/email
+Method            : POST
+Status code       : 200 OK
+Headers           : [Date:"Fri, 31 Jul 2026 21:48:50 GMT", Content-Type:"application/json; charset=utf-8", Content-Length:"107", Connection:"kee
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-31T21:48:50.532727814Z
+Request URL   : http://orders.onsurity.internal/order/api/v1/order/COSHOW-1976381
+Method        : GET
+Headers       : [Content-Type:"application/json"]
+Request body  : 
+Request done  : http://orders.onsurity.internal/order/api/v1/order/COSHOW-1976381
+>>>>>>>>>>>>
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-31T21:48:50.533385427Z
+Response for URI  : http://orders.onsurity.internal/order/api/v1/order/COSHOW-1976381
+Method            : GET
+Status code       : 200 OK
+Headers           : [Date:"Fri, 31 Jul 2026 21:48:50 GMT", Content-Type:"application/json", Content-Length:"157", Connection
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+Sending Alert for Order Booked for orderId---COSHOW-1976381 and userId ---65e273cb386102ae83e14abb
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-31T21:48:50.593438472Z
+Request URL   : http://orders.onsurity.internal/order/api/v1/order/COSHOW-1976381
+Method        : GET
+Headers       : [Content-Type:"application/json"]
+Request body  : 
+Request done  : http://orders.onsurity.internal/order/api/v1/order/COSHOW-1976381
+>>>>>>>>>>>>
+====================================================================================================
+2026-07-31T21:48:52.598Z diagnostics-service
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-31T21:48:50.593968955Z
+Response for URI  : http://orders.onsurity.internal/order/api/v1/order/COSHOW-1976381
+Method            : GET
+Status code       : 200 OK
+Headers           : [Date:"Fri, 31 Jul 2026 21:48:50 GMT", Content-Type:"application/json", Content-Length:"157", Connection
+====================================================================================================
+2026-07-31T21:48:52.599Z diagnostics-service
+Sending Important Notification for Order Booked for orderId---COSHOW-1976381 and userId ---65e273cb386102ae83e14abb
+====================================================================================================
+2026-07-31T21:48:52.599Z diagnostics-service
+Successfully sent notifications for status: ORDER_PLACE_FAILED for orderId: COSHOW-1976381
+====================================================================================================
+2026-07-31T21:49:00.226Z oms-service
+data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-1976381, clientId=LABTEST_PROD, status=SUCCESS)], userId=65e273cb386102ae83e14abb, orderAmount=817.00, gstAmount=0.00, cartId=OC-7488520274632843264, discountAmount=0.00, baseAmount=817.00, paymentMode=UPI, paymentStatus=Success, paymentDate=2026-07-31 21:48:46.0, cntAmount=0.00)
+====================================================================================================
+2026-07-31T21:49:00.390Z oms-aggregator-service
+downstreamServiceResponseList - [{labTest={bookingSummary={slotDetails={icon=Slot-Icon, slotStartDateTime=2026-08-01T04:00:00Z, slotEndDateTime=2026-08-01T05:00:00Z}, contactDetails={userName=Syed Zubair, icon=Contact-Icon, phoneNumber=8310408522, subTitle=The registered mobile number provided to the lab partner for contact.}, addressDetails={address={flatNo=586 2nd cross uqba masjid road saraipal
+====================================================================================================
+2026-07-31T21:49:00.390Z oms-aggregator-service
+data ---- OrderHistoryDetailsResponseDto(orderDetails=[{labTest={bookingSummary={slotDetails={icon=Slot-Icon, slotStartDateTime=2026-08-01T04:00:00Z, slotEndDateTime=2026-08-01T05:00:00Z}, contactDetails={userName=Syed Zubair, icon=Contact-Icon, phoneNumber=8310408522, subTitle=The registered mobile number provided to the lab partner for contact.}, addressDetails={address={flatNo=586 2nd cross uqb
+====================================================================================================
+2026-07-31T21:49:00.601Z diagnostics-service
+HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1976381/user/65e273cb386102ae83e14abb
+====================================================================================================
+2026-07-31T21:49:00.601Z diagnostics-service
+Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1976381/user/65e273cb386102ae83e14abb with Headers -{x-real-ip=10.1.1.231, elastic-apm-traceparent=00-842cc8cd450aad641e633d8a7faf833b-022236b4d0ed6180-01, x-amzn-trace-id=Root=1-6a6d184c-58dda3cf3839363b4b915211, tracestate=es=s:1, x-forwarded-proto=http, traceparent=00-842cc8cd450aad641e633d8a7faf833b-022236b4d0e
+====================================================================================================
+2026-07-31T21:49:00.601Z diagnostics-service
+Order details v2 api call by userId -65e273cb386102ae83e14abb and orderId---COSHOW-1976381
+====================================================================================================
+2026-07-31T21:49:07.902Z diagnostics-service
+HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1976381/get-provider
+====================================================================================================
+2026-07-31T21:49:07.902Z diagnostics-service
+Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1976381/get-provider with Headers -{x-real-ip=10.1.1.231, elastic-apm-traceparent=00-842cc8cd450aad641e633d8a7faf833b-4b32724697746137-01, x-amzn-trace-id=Root=1-6a6d184c-013d15f158d896b46f875b6a, tracestate=es=s:1, x-forwarded-proto=http, traceparent=00-842cc8cd450aad641e633d8a7faf833b-4b32724697746137-01
+====================================================================================================
+2026-07-31T21:49:47.265739803Z payment-service
+Exception thrown when sending a message with key='LABTEST_PROD' and payload='{"paymentStatusResponseList":[{"clientTransactionId":"COSHOW-1976381","clientId":"LABTEST_PROD","pay...' to topic payments.payment-status.v1:
+====================================================================================================
+2026-08-01T11:04:52.791Z oms-aggregator-service
+downstreamServiceResponseMap -{labTest=[{testName=CD4 Counts, paidAmount=817.0, userName=Syed Zubair, slotDate=2026-08-01T04:00:00Z, start=2026-08-01T04:00:00Z, end=2026-08-01T05:00:00Z, address={flatNo=586 2nd cross uqba masjid road saraipalya , line1=MM Mansion, Saraipalya, city=Bengaluru, state=Karnataka, country=null, pinCode=560077, type=null, latitude=null, longitude=null, addressId=null}, s
+====================================================================================================
+2026-08-01T11:04:52.792Z oms-aggregator-service
+groupedDownstreamServiceResponseMap - {labTest=[[{testName=CD4 Counts, paidAmount=817.0, userName=Syed Zubair, slotDate=2026-08-01T04:00:00Z, start=2026-08-01T04:00:00Z, end=2026-08-01T05:00:00Z, address={flatNo=586 2nd cross uqba masjid road saraipalya , line1=MM Mansion, Saraipalya, city=Bengaluru, state=Karnataka, country=null, pinCode=560077, type=null, latitude=null, longitude=null, addressId
+====================================================================================================
+2026-08-01T11:04:52.792Z oms-aggregator-service
+objectEntry -labTest=[[{testName=CD4 Counts, paidAmount=817.0, userName=Syed Zubair, slotDate=2026-08-01T04:00:00Z, start=2026-08-01T04:00:00Z, end=2026-08-01T05:00:00Z, address={flatNo=586 2nd cross uqba masjid road saraipalya , line1=MM Mansion, Saraipalya, city=Bengaluru, state=Karnataka, country=null, pinCode=560077, type=null, latitude=null, longitude=null, addressId=null}, status=Failed, rep
+====================================================================================================
+2026-08-01T11:04:52.792Z oms-aggregator-service
+reducedResponse - {"labTest":[{"testName":"CD4 Counts","paidAmount":817.0,"userName":"Syed Zubair","slotDate":"2026-08-01T04:00:00Z","start":"2026-08-01T04:00:00Z","end":"2026-08-01T05:00:00Z","address":{"flatNo":"586 2nd cross uqba masjid road saraipalya ","line1":"MM Mansion, Saraipalya","city":"Bengaluru","state":"Karnataka","country":null,"pinCode":"560077","type":null,"latitude":null,"longitu
+====================================================================================================
+2026-08-01T11:04:52.792Z oms-aggregator-service
+data ---- OrderResponseDetailsV2(orderDetails=[labTest=[{testName=CD4 Counts, paidAmount=817.0, userName=Syed Zubair, slotDate=2026-08-01T04:00:00Z, start=2026-08-01T04:00:00Z, end=2026-08-01T05:00:00Z, address={flatNo=586 2nd cross uqba masjid road saraipalya , line1=MM Mansion, Saraipalya, city=Bengaluru, state=Karnataka, country=null, pinCode=560077, type=null, latitude=null, longitude=null, ad
+====================================================================================================
+2026-08-01T11:04:54.084Z diagnostics-service
+Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/order/COSHOW-1976381 with Headers -{x-real-ip=10.1.3.17, elastic-apm-traceparent=00-8d36cb2a3fc92baed7e8dc3a3a60df30-a6a34464ff5c738f-01, x-amzn-trace-id=Root=1-6a6dd2d4-132626516c8e32a52ec5c92d, tracestate=es=s:1, x-forwarded-proto=http, traceparent=00-8d36cb2a3fc92baed7e8dc3a3a60df30-a6a34464ff5c738f-01, host=diagnostics.onsu
+====================================================================================================
+2026-08-01T11:04:54.084Z diagnostics-service
+HTTP Request - GET /diagnostics/api/v1/order/COSHOW-1976381
+====================================================================================================
+2026-08-03T11:00:48.778Z oms-service
+data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-1976381, clientId=LABTEST_PROD, status=SUCCESS)], userId=65e273cb386102ae83e14abb, orderAmount=817.00, gstAmount=0.00, cartId=OC-7488520274632843264, discountAmount=0.00, baseAmount=817.00, paymentMode=UPI, paymentStatus=Success, paymentDate=2026-07-31 21:48:46.0, cntAmount=0.00)

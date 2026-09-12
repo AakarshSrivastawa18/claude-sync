@@ -1,0 +1,198 @@
+########## PROD-EKS — COSHOW-2000755 full timeline ##########
+total 255
+03:59:14.627 backend-wellness-oms | hello inside fn[CreateOrderDownStreamRequest(orderId=COSHOW-2000755, amount=2, skuId=CBS-6015, billingAddressId=2ee066d8-ffa8-4def-bd42-4261ccd7b7dc, 
+03:59:14.638 backend-wellness-consultatio | HTTP Request - POST /api/v1/orders/user/64e0d7796c32f596367792f1/cart
+03:59:14.639 backend-wellness-consultatio | Creating order here from paid flow userid---64e0d7796c32f596367792f1 and orderID---COSHOW-2000755
+03:59:14.661 backend-wellness-consultatio | Order Saved successfully  UserId---64e0d7796c32f596367792f1 and OrderId---COSHOW-2000755
+03:59:14.673 oms-service | Returning create order response from create order: PlaceOrderResponseDto(masterOrderId=MOSHOW-2000754, childOrdersListResponseDto=[ChildOrdersListResp
+03:59:14.673 oms-service | data --- PlaceOrderResponseDto(masterOrderId=MOSHOW-2000754, childOrdersListResponseDto=[ChildOrdersListResponseDto(childOrderId=COSHOW-2000755, itemI
+03:59:57.730 oms-service | Making http get call, url: http://consultation.onsurity.internal/api/v1/user/64e0d7796c32f596367792f1/order/COSHOW-2000755/url, headers: {} to get res
+03:59:57.740 backend-wellness-consultatio | HTTP Request - GET /api/v1/user/64e0d7796c32f596367792f1/order/COSHOW-2000755/url
+03:59:57.740 backend-wellness-consultatio | Authenticate this request - /api/v1/user/64e0d7796c32f596367792f1/order/COSHOW-2000755/url
+03:59:57.742 backend-wellness-consultatio | Order Polling  UserId----64e0d7796c32f596367792f1  and  OrderId  --- COSHOW-2000755
+03:59:57.747 oms-service | http call time taken  : 17 for url : http://consultation.onsurity.internal/api/v1/user/64e0d7796c32f596367792f1/order/COSHOW-2000755/url
+03:59:57.747 oms-service | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {"success":0,"meta":{"statusCode":"OSPR_2000","responseMessage":"success","d
+03:59:57.748 oms-service | responseBody: APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OSPR_2000, responseMessage=success, displayMessage=null, errors=null), data={or
+03:59:57.748 oms-service | Returning response: <200 OK OK,APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OSPR_2000, responseMessage=success, displayMessage=null, error
+03:59:57.748 oms-service | get redirection url response: <200 OK OK,APIResponse(meta=ResponseMeta(isSuccess=true, statusCode=OSPR_2000, responseMessage=success, displayMessage=n
+04:00:07.718 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:07.720 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:07.720 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:07.721 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:07.721 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:07.721 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:07.721 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:07.723 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:00:12.881 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:12.883 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:12.883 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:12.884 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:12.884 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:12.884 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:12.884 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:12.886 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:00:18.011 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:18.013 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:18.013 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:18.013 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:18.013 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:18.013 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:18.013 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:18.016 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:00:23.175 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:23.177 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:23.178 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:23.178 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:23.178 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:23.178 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:23.178 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:23.181 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:00:28.337 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:28.339 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:28.340 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:28.340 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:28.340 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:28.340 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:28.340 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:28.343 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:00:33.552 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:33.554 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:33.555 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:33.556 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:33.556 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:33.556 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:33.556 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:33.558 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:00:38.697 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:38.699 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:38.699 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:38.699 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:38.700 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:38.700 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:38.700 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:38.703 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:00:43.831 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:43.833 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:43.833 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:43.834 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:43.834 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:43.834 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:43.834 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:43.837 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:00:48.990 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:48.992 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:48.993 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:48.993 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:48.993 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:48.993 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:48.993 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:48.997 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:00:54.131 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:54.133 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:54.133 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:54.133 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:54.134 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:54.134 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:54.134 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:54.137 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:00:59.295 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:00:59.296 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:00:59.296 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:00:59.297 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:00:59.297 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:00:59.297 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:00:59.297 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:00:59.299 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:01:04.438 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:01:04.442 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:01:04.442 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:01:04.443 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:01:04.443 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:01:04.443 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:01:04.443 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:01:04.445 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:01:09.571 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:01:09.573 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:01:09.573 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:01:09.574 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:01:09.574 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:01:09.574 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:01:09.574 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:01:09.576 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:01:14.690 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:01:14.693 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:01:14.693 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:01:14.693 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:01:14.693 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:01:14.693 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:01:14.693 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:01:14.696 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+04:01:19.838 oms-service | data --- ListSubOrderResponseDto(subOrderResponseDto=[SubOrderResponseDto(orderId=COSHOW-2000755, clientId=DC_PROD, status=CREATED)], userId=64e0d7796
+04:01:19.840 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : http://orders.onsurity.internal/order/a
+04:01:19.840 backend-wellness-consultatio | Received response with responseBodyAsString: 200 OK, responseHttpHeaders: {\"meta\":{\"isSuccess\":true,\"statusCode\":\"OMS_2000\",\"responseMessage\
+04:01:19.840 backend-wellness-consultatio | responseBody: ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=success, displayMessage
+04:01:19.840 backend-wellness-consultatio | Returning response: <200 OK OK,ExternalOrderApiResponse(meta=ExternalOrderApiResponse.Meta(isSuccess=true, statusCode=OMS_2000, responseMessage=succes
+04:01:19.841 backend-wellness-consultatio | Successfully extracted orderId: COSHOW-2000755 from external response for originalOrderId: MOSHOW-2000754
+04:01:19.841 backend-wellness-consultatio | Got actual order ID: COSHOW-2000755 from external API, now calling our DB
+04:01:19.844 backend-wellness-consultatio | Mapping order entity to response DTO for orderId: COSHOW-2000755
+15:14:33.550 backend-wellness-consultatio | Message Received from SQS - PaymentStatusResponseList(sqsCartPaymentConfirmationMessageList=[SQSPaymentConfirmationMessage(orderId=COSHOW-2000755, cli
+15:14:33.550 backend-wellness-consultatio | SQS ---------SQSPaymentConfirmationMessage(orderId=COSHOW-2000755, clientId=DC_PROD, paymentsTxnId=OS-PAY-200826wWnOUo1tTvReJk, transactionAmount=2.00
+15:14:33.555 backend-wellness-consultatio | Payment confirmation: Retrieved flow flag 'NEW_FLOW' for userId: 64e0d7796c32f596367792f1 orderId: COSHOW-2000755
+15:14:33.555 backend-wellness-consultatio | Using NEW_FLOW payment confirmation logic - orderId: COSHOW-2000755
+15:14:33.555 backend-wellness-consultatio | Payment is success and redirection url/transaction ID is generating---COSHOW-2000755
+15:14:33.555 backend-wellness-consultatio | Generating the redirection URL for userId---64e0d7796c32f596367792f1 and OrderID---COSHOW-2000755
+15:14:33.560 backend-wellness-consultatio | selectVideoPartner - Video mode detected for orderId: COSHOW-2000755 speciality: Pediatrics
+15:14:33.560 backend-wellness-consultatio | selectVideoPartner - Oncare supports General Physician only, falling back to video weightage selection for orderId: COSHOW-2000755 speciality: Pediatr
+15:14:33.574 backend-wellness-consultatio | selectVideoVendor - Vendor PD5 was selected by audio weightage, re-selecting by video weightage for orderId: COSHOW-2000755
+15:14:33.574 backend-wellness-consultatio | selectVideoVendor - Single available video-capable vendor PD5 for orderId: COSHOW-2000755
+15:14:33.591 backend-wellness-consultatio | selectPartnerOrder - specialityId 17 set in order COSHOW-2000755
+15:14:33.591 backend-wellness-consultatio | Placing Practo order for orderId: COSHOW-2000755
+15:14:33.591 backend-wellness-consultatio | Creating/retrieving Practo user for orderId: COSHOW-2000755
+15:14:33.596 backend-wellness-consultatio | Calling Practo User API for orderId: COSHOW-2000755 with phone: +919035008305 and name: Dhruti C N
+15:14:33.744 backend-wellness-consultatio | Stored Practo JWT in Redis for orderId: COSHOW-2000755 with TTL: 6 days
+15:14:33.744 backend-wellness-consultatio | Successfully created Practo user for orderId: COSHOW-2000755
+15:14:33.744 backend-wellness-consultatio | Successfully created/retrieved Practo user for orderId: COSHOW-2000755
+15:14:33.744 backend-wellness-consultatio | Creating Practo transaction for orderId: COSHOW-2000755
+15:14:33.745 backend-wellness-consultatio | Using provided partnerTransactionId: txn-COSHOW-2000755-1787238873744-d7c36421 for orderId: COSHOW-2000755
+15:14:33.751 backend-wellness-consultatio | Resolved consultation mode for orderId: COSHOW-2000755 skuId: CBS-6015 isVideo: true
+15:14:33.776 backend-wellness-consultatio | Calling Practo Transaction API for orderId: COSHOW-2000755
+15:14:33.776 backend-wellness-consultatio | Making http POST call, url: https://bridge.practo.com/api/v1/consult/transactions, body: PractoTransactionRequest(name=Channakeshava K, age=31, gender
+15:14:33.777 backend-wellness-consultatio |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : https://bridge.practo.com/api/v1/consult/tra
+15:14:33.945 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : https://bridge.practo.com/api/v1/consul
+15:14:33.946 backend-wellness-consultatio | Received response with responseHttpStatus: 500 INTERNAL_SERVER_ERROR, responseBodyAsString: {\"error\":\"internal_error\",\"message\":\"An internal se
+15:14:33.946 backend-wellness-consultatio | Practo Transaction API returned null/empty transaction ID for orderId: COSHOW-2000755
+15:14:33.946 backend-wellness-consultatio | HTTP error while calling Practo Transaction API for orderId : COSHOW-2000755 ,with error OS_OFF_ERC_4023:We are facing issue with practo partner API, 
+15:14:33.946 backend-wellness-consultatio | System error while creating Practo transaction for orderId: COSHOW-2000755 - OS_OFF_ERC_4023:We are facing issue with practo partner API, Please try a
+15:14:33.946 backend-wellness-consultatio | System error while placing Practo order for orderId: COSHOW-2000755 - OS_OFF_ERC_4023:We are facing issue with practo partner API, Please try again la
+15:14:34.947 backend-wellness-consultatio | Placing Practo order for orderId: COSHOW-2000755
+15:14:34.947 backend-wellness-consultatio | Creating/retrieving Practo user for orderId: COSHOW-2000755
+15:14:34.952 backend-wellness-consultatio | Practo JWT token found in Redis for orderId: COSHOW-2000755
+15:14:34.952 backend-wellness-consultatio | Successfully created/retrieved Practo user for orderId: COSHOW-2000755
+15:14:34.952 backend-wellness-consultatio | Creating Practo transaction for orderId: COSHOW-2000755
+15:14:34.953 backend-wellness-consultatio | Using provided partnerTransactionId: txn-COSHOW-2000755-1787238874952-29c161aa for orderId: COSHOW-2000755
+15:14:34.958 backend-wellness-consultatio | Resolved consultation mode for orderId: COSHOW-2000755 skuId: CBS-6015 isVideo: true
+15:14:34.985 backend-wellness-consultatio | Calling Practo Transaction API for orderId: COSHOW-2000755
+15:14:34.985 backend-wellness-consultatio | Making http POST call, url: https://bridge.practo.com/api/v1/consult/transactions, body: PractoTransactionRequest(name=Channakeshava K, age=31, gender
+15:14:34.986 backend-wellness-consultatio |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : https://bridge.practo.com/api/v1/consult/tra
+15:14:35.100 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : https://bridge.practo.com/api/v1/consul
+15:14:35.100 backend-wellness-consultatio | Received response with responseHttpStatus: 500 INTERNAL_SERVER_ERROR, responseBodyAsString: {\"error\":\"internal_error\",\"message\":\"An internal se
+15:14:35.100 backend-wellness-consultatio | Practo Transaction API returned null/empty transaction ID for orderId: COSHOW-2000755
+15:14:35.101 backend-wellness-consultatio | HTTP error while calling Practo Transaction API for orderId : COSHOW-2000755 ,with error OS_OFF_ERC_4023:We are facing issue with practo partner API, 
+15:14:35.101 backend-wellness-consultatio | System error while creating Practo transaction for orderId: COSHOW-2000755 - OS_OFF_ERC_4023:We are facing issue with practo partner API, Please try a
+15:14:35.101 backend-wellness-consultatio | System error while placing Practo order for orderId: COSHOW-2000755 - OS_OFF_ERC_4023:We are facing issue with practo partner API, Please try again la
+15:14:36.101 backend-wellness-consultatio | Placing Practo order for orderId: COSHOW-2000755
+15:14:36.101 backend-wellness-consultatio | Creating/retrieving Practo user for orderId: COSHOW-2000755
+15:14:36.107 backend-wellness-consultatio | Practo JWT token found in Redis for orderId: COSHOW-2000755
+15:14:36.107 backend-wellness-consultatio | Successfully created/retrieved Practo user for orderId: COSHOW-2000755
+15:14:36.108 backend-wellness-consultatio | Creating Practo transaction for orderId: COSHOW-2000755
+15:14:36.108 backend-wellness-consultatio | Using provided partnerTransactionId: txn-COSHOW-2000755-1787238876107-75d656d9 for orderId: COSHOW-2000755
+15:14:36.115 backend-wellness-consultatio | Resolved consultation mode for orderId: COSHOW-2000755 skuId: CBS-6015 isVideo: true
+15:14:36.139 backend-wellness-consultatio | Calling Practo Transaction API for orderId: COSHOW-2000755
+15:14:36.139 backend-wellness-consultatio | Making http POST call, url: https://bridge.practo.com/api/v1/consult/transactions, body: PractoTransactionRequest(name=Channakeshava K, age=31, gender
+15:14:36.140 backend-wellness-consultatio |  >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> Request URL   : https://bridge.practo.com/api/v1/consult/tra
+15:14:36.294 backend-wellness-consultatio |  <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< Response for URI  : https://bridge.practo.com/api/v1/consul
+15:14:36.294 backend-wellness-consultatio | Received response with responseHttpStatus: 500 INTERNAL_SERVER_ERROR, responseBodyAsString: {\"error\":\"internal_error\",\"message\":\"An internal se
+15:14:36.294 backend-wellness-consultatio | Practo Transaction API returned null/empty transaction ID for orderId: COSHOW-2000755
+15:14:36.294 backend-wellness-consultatio | HTTP error while calling Practo Transaction API for orderId : COSHOW-2000755 ,with error OS_OFF_ERC_4023:We are facing issue with practo partner API, 
+15:14:36.294 backend-wellness-consultatio | System error while creating Practo transaction for orderId: COSHOW-2000755 - OS_OFF_ERC_4023:We are facing issue with practo partner API, Please try a
+15:14:36.294 backend-wellness-consultatio | System error while placing Practo order for orderId: COSHOW-2000755 - OS_OFF_ERC_4023:We are facing issue with practo partner API, Please try again la

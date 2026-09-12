@@ -1,0 +1,30 @@
+# claude-sync: whitelist tracking — everything is ignored unless re-included below.
+/*
+
+# repo meta
+!/.gitignore
+!/README.md
+!/sync.sh
+!/global-CLAUDE.md
+
+# session data (transcripts + per-slug auto-memory) and prompt history
+!/projects/
+!/history.jsonl
+
+# tooling
+!/skills/
+!/commands/
+
+# mandatory logs
+!/decisions.md
+!/flow.md
+
+# junk anywhere
+.DS_Store
+
+# DELIBERATELY NOT TRACKED (contain credentials — copy manually once to the new machine):
+#   settings.json, settings.local.json, .mcp.json
+# Machine-local / rebuildable, do not track:
+#   mcp-servers/ (python venvs — recreate with pip), plugins/, file-history/,
+#   shell-snapshots/, session-env/, sessions/, cache/, paste-cache/, ide/, daemon/,
+#   tasks/, teams/, telemetry/, backups/, jobs/, ~/.claude.json (machine-specific)

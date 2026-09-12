@@ -1,0 +1,237 @@
+===  2026-09-10T12:33:22.706043805Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:22.705834603Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"1023", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:22 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"a0ac259c-501f-49c4-99cd-e29f56178bc4"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a3926a83e3af6089f79151343fb8","spanId":"6089f79151343fb8","errors":null},"data":[{"cartId":3066,"productType":"DOCTOR","status":"ACTIVE","mode":"ONLINE","itemCount":1,"cartItems":[{"cartItemId":3812,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","actualPrice":1000.00,"discountedPrice":900.00}],"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":"AUDIO","slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z","startTime":"2026-09-10T13:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}}}]}
+Request completed in time   : 8
+Response completed   for URI : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+===  2026-09-10T12:33:22.706705011Z
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-10T12:33:22.706585010Z
+Request URL   : https://cart.qa.onsurity.org/cart/api/v2/items
+Method        : PUT
+Headers       : [Content-Type:"application/json", Content-Length:"1011"]
+Request body  : {"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","cartItems":[{"actualPrice":1000.0,"cartItemId":3812,"discountedPrice":900.0,"memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","metaData":null,"relation":"Wife","skuId":"6a57694d762a3bf2a77cd04a"}],"mode":"ONLINE","consultMode":null,"address":null,"userBenefitIds":[464],"userInfo":{"userId":"662764a3317f5bba50938a57","name":null,"phoneNumber":null,"countryCode":null,"email":null},"metaData":{"consultMode":null,"doctorDetails":{"skuId":"6a57694d762a3bf2a77cd04a","doctorName":"Dr. Ananya Prabhu","image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","providerId":"6a9028dbc5c2b0da770364f6","experience":8,"language":["English","Hindi"],"location":"","rating":0.0,"specialities":["General Physician"]},"instant":false,"providerId":"6a9028dbc5c2b0da770364f6","slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","startTime":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","symptomId":null}}
+Request done  : https://cart.qa.onsurity.org/cart/api/v2/items
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+===  2026-09-10T12:33:22.721108442Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:22.720957441Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/items
+Method            : PUT
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"424", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:22 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"a873bb49-b963-4ab3-b30e-2968e09b3a87"]
+Request body  : {"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","cartItems":[{"actualPrice":1000.0,"cartItemId":3812,"discountedPrice":900.0,"memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","metaData":null,"relation":"Wife","skuId":"6a57694d762a3bf2a77cd04a"}],"mode":"ONLINE","consultMode":null,"address":null,"userBenefitIds":[464],"userInfo":{"userId":"662764a3317f5bba50938a57","name":null,"phoneNumber":null,"countryCode":null,"email":null},"metaData":{"consultMode":null,"doctorDetails":{"skuId":"6a57694d762a3bf2a77cd04a","doctorName":"Dr. Ananya Prabhu","image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","providerId":"6a9028dbc5c2b0da770364f6","experience":8,"language":["English","Hindi"],"location":"","rating":0.0,"specialities":["General Physician"]},"instant":false,"providerId":"6a9028dbc5c2b0da770364f6","slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","startTime":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","symptomId":null}}
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a392ef3e3bc625a7ca344afac45f","spanId":"25a7ca344afac45f","errors":null},"data":{"cartId":3066,"cartItems":[{"cartItemId":3812,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","quantity":1,"relation":"Wife","actualPrice":1000.0,"discountedPrice":900.0,"metaData":null}]}}
+Request completed in time   : 14
+Response completed   for URI : https://cart.qa.onsurity.org/cart/api/v2/items
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+===  2026-09-10T12:33:22.961495725Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:22.961321023Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"1020", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:22 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"4e30dfc8-3797-429b-bcdd-9668e0031f46"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a392c0cd1f338948a64db3c4c788","spanId":"8948a64db3c4c788","errors":null},"data":[{"cartId":3066,"productType":"DOCTOR","status":"ACTIVE","mode":"ONLINE","itemCount":1,"cartItems":[{"cartItemId":3812,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","actualPrice":1000.00,"discountedPrice":900.00}],"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":null,"slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z","startTime":"2026-09-10T13:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}}}]}
+Request completed in time   : 6
+Response completed   for URI : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+===  2026-09-10T12:33:23.215495030Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:23.215318929Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"1020", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:23 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"a53f1b56-fc33-4119-aef3-0bdaa2ae8daf"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a393292e04421d604cbd46cf12fa","spanId":"1d604cbd46cf12fa","errors":null},"data":[{"cartId":3066,"productType":"DOCTOR","status":"ACTIVE","mode":"ONLINE","itemCount":1,"cartItems":[{"cartItemId":3812,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","actualPrice":1000.00,"discountedPrice":900.00}],"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":null,"slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z","startTime":"2026-09-10T13:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}}}]}
+Request completed in time   : 9
+Response completed   for URI : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+===  2026-09-10T12:33:23.216075336Z
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-10T12:33:23.215972335Z
+Request URL   : https://cart.qa.onsurity.org/cart/api/v2/items
+Method        : PUT
+Headers       : [Content-Type:"application/json", Content-Length:"1025"]
+Request body  : {"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","cartItems":[{"actualPrice":1000.0,"cartItemId":3812,"discountedPrice":900.0,"memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","metaData":null,"relation":"Wife","skuId":"6a57694d762a3bf2a77cd04a"}],"mode":"ONLINE","consultMode":"AUDIO","address":null,"userBenefitIds":[464],"userInfo":{"userId":"662764a3317f5bba50938a57","name":null,"phoneNumber":"8899883330","countryCode":null,"email":null},"metaData":{"consultMode":"AUDIO","doctorDetails":{"skuId":"6a57694d762a3bf2a77cd04a","doctorName":"Dr. Ananya Prabhu","image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","providerId":"6a9028dbc5c2b0da770364f6","experience":8,"language":["English","Hindi"],"location":"","rating":0.0,"specialities":["General Physician"]},"instant":false,"providerId":"6a9028dbc5c2b0da770364f6","slotDetails":{"slotId":"2026-09-10T14:15:00.000Z","startTime":"2026-09-10T14:15:00.000Z","endTime":"2026-09-10T14:30:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","symptomId":null}}
+Request done  : https://cart.qa.onsurity.org/cart/api/v2/items
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+===  2026-09-10T12:33:23.230992671Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:23.230850970Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/items
+Method            : PUT
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"424", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:23 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"2dbba954-f3b6-405c-8302-0df09c5dadeb"]
+Request body  : {"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","cartItems":[{"actualPrice":1000.0,"cartItemId":3812,"discountedPrice":900.0,"memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","metaData":null,"relation":"Wife","skuId":"6a57694d762a3bf2a77cd04a"}],"mode":"ONLINE","consultMode":"AUDIO","address":null,"userBenefitIds":[464],"userInfo":{"userId":"662764a3317f5bba50938a57","name":null,"phoneNumber":"8899883330","countryCode":null,"email":null},"metaData":{"consultMode":"AUDIO","doctorDetails":{"skuId":"6a57694d762a3bf2a77cd04a","doctorName":"Dr. Ananya Prabhu","image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","providerId":"6a9028dbc5c2b0da770364f6","experience":8,"language":["English","Hindi"],"location":"","rating":0.0,"specialities":["General Physician"]},"instant":false,"providerId":"6a9028dbc5c2b0da770364f6","slotDetails":{"slotId":"2026-09-10T14:15:00.000Z","startTime":"2026-09-10T14:15:00.000Z","endTime":"2026-09-10T14:30:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","symptomId":null}}
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a393d9e3220f5375c1f7f1f715d1","spanId":"5375c1f7f1f715d1","errors":null},"data":{"cartId":3066,"cartItems":[{"cartItemId":3812,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","quantity":1,"relation":"Wife","actualPrice":1000.0,"discountedPrice":900.0,"metaData":null}]}}
+Request completed in time   : 14
+Response completed   for URI : https://cart.qa.onsurity.org/cart/api/v2/items
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+===  2026-09-10T12:33:23.262606558Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:23.262329955Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/user/662764a3317f5bba50938a57/product/DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"3505", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:23 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"4c2e16d3-c325-437c-8903-3eee785f4458"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a39303e6956888367c9d35724404","spanId":"88367c9d35724404","errors":null},"data":{"cartId":3066,"userId":"662764a3317f5bba50938a57","status":"ACTIVE","phoneNumber":null,"countryCode":null,"email":null,"address":"{\"id\": \"ee3fc6c4-5087-45fd-b4d9-5cb1a5129dbd\", \"city\": \"Bengaluru\", \"type\": \"WORK\", \"line1\": \"Premia, Kadubeesanahalli\", \"state\": \"Karnataka\", \"flatNo\": \"Complete Address\", \"country\": \"India\", \"pinCode\": \"560103\", \"landmark\": \"Landmark\", \"latitude\": 12.937814142934844, \"longitude\": 77.69214380532503}","appliedPromo":null,"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":null,"slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z","startTime":"2026-09-10T13:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}},"productType":"DOCTOR","remark":null,"items":[{"id":3812,"cartId":3066,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","quantity":1,"relation":"Wife","actualPrice":1000.00,"discountedPrice":900.00,"metaData":null,"isActive":true,"isSkuAvailable":true,"isPriceChanged":false,"totalPrice":1000.00,"totalDiscount":100.00,"gst":null,"sacCode":null,"gstAmount":0}],"totalItems":1,"billSummary":{"totalAmount":1000.00,"totalDiscount":100.00,"handlingCharges":0,"totalTax":0.00,"totalWalletDeduction":500.00,"totalSubWalletDeduction":500.00,"finalPayableAmount":400.00},"eligibleWallets":{"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","totalS
+
+===  2026-09-10T12:33:23.288364592Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:23.288194290Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"1020", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:23 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"c28aea53-b1b9-40b6-8162-fd08b02167f2"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a39381b16f70d358ef3067c92e2b","spanId":"d358ef3067c92e2b","errors":null},"data":[{"cartId":3066,"productType":"DOCTOR","status":"ACTIVE","mode":"ONLINE","itemCount":1,"cartItems":[{"cartItemId":3812,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","actualPrice":1000.00,"discountedPrice":900.00}],"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":null,"slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z","startTime":"2026-09-10T13:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}}}]}
+Request completed in time   : 6
+Response completed   for URI : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+===  2026-09-10T12:33:23.558453543Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:23.558136140Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/user/662764a3317f5bba50938a57/product/DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"3505", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:23 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"8aaaa178-e3c6-4877-99d4-abf4c43e922d"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a393a10cbb26eac8b00c07b3b096","spanId":"eac8b00c07b3b096","errors":null},"data":{"cartId":3066,"userId":"662764a3317f5bba50938a57","status":"ACTIVE","phoneNumber":null,"countryCode":null,"email":null,"address":"{\"id\": \"ee3fc6c4-5087-45fd-b4d9-5cb1a5129dbd\", \"city\": \"Bengaluru\", \"type\": \"WORK\", \"line1\": \"Premia, Kadubeesanahalli\", \"state\": \"Karnataka\", \"flatNo\": \"Complete Address\", \"country\": \"India\", \"pinCode\": \"560103\", \"landmark\": \"Landmark\", \"latitude\": 12.937814142934844, \"longitude\": 77.69214380532503}","appliedPromo":null,"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":null,"slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z","startTime":"2026-09-10T13:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}},"productType":"DOCTOR","remark":null,"items":[{"id":3812,"cartId":3066,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","quantity":1,"relation":"Wife","actualPrice":1000.00,"discountedPrice":900.00,"metaData":null,"isActive":true,"isSkuAvailable":true,"isPriceChanged":false,"totalPrice":1000.00,"totalDiscount":100.00,"gst":null,"sacCode":null,"gstAmount":0}],"totalItems":1,"billSummary":{"totalAmount":1000.00,"totalDiscount":100.00,"handlingCharges":0,"totalTax":0.00,"totalWalletDeduction":500.00,"totalSubWalletDeduction":500.00,"finalPayableAmount":400.00},"eligibleWallets":{"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","totalS
+
+===  2026-09-10T12:33:23.874821714Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:23.874485111Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/user/662764a3317f5bba50938a57/product/DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"3505", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:23 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"54600ee6-ecb5-49a9-bd79-0386e13a1dce"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a393c6e1230a5e533b442836ee43","spanId":"5e533b442836ee43","errors":null},"data":{"cartId":3066,"userId":"662764a3317f5bba50938a57","status":"ACTIVE","phoneNumber":null,"countryCode":null,"email":null,"address":"{\"id\": \"ee3fc6c4-5087-45fd-b4d9-5cb1a5129dbd\", \"city\": \"Bengaluru\", \"type\": \"WORK\", \"line1\": \"Premia, Kadubeesanahalli\", \"state\": \"Karnataka\", \"flatNo\": \"Complete Address\", \"country\": \"India\", \"pinCode\": \"560103\", \"landmark\": \"Landmark\", \"latitude\": 12.937814142934844, \"longitude\": 77.69214380532503}","appliedPromo":null,"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":null,"slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z","startTime":"2026-09-10T13:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}},"productType":"DOCTOR","remark":null,"items":[{"id":3812,"cartId":3066,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","quantity":1,"relation":"Wife","actualPrice":1000.00,"discountedPrice":900.00,"metaData":null,"isActive":true,"isSkuAvailable":true,"isPriceChanged":false,"totalPrice":1000.00,"totalDiscount":100.00,"gst":null,"sacCode":null,"gstAmount":0}],"totalItems":1,"billSummary":{"totalAmount":1000.00,"totalDiscount":100.00,"handlingCharges":0,"totalTax":0.00,"totalWalletDeduction":500.00,"totalSubWalletDeduction":500.00,"finalPayableAmount":400.00},"eligibleWallets":{"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","totalS
+
+===  2026-09-10T12:33:23.971346090Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:23.971081888Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/user/662764a3317f5bba50938a57/product/DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"3505", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:23 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"b7568d9b-591a-4623-8338-2537b35bf397"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a39312238dd5740c287911fa1101","spanId":"740c287911fa1101","errors":null},"data":{"cartId":3066,"userId":"662764a3317f5bba50938a57","status":"ACTIVE","phoneNumber":null,"countryCode":null,"email":null,"address":"{\"id\": \"ee3fc6c4-5087-45fd-b4d9-5cb1a5129dbd\", \"city\": \"Bengaluru\", \"type\": \"WORK\", \"line1\": \"Premia, Kadubeesanahalli\", \"state\": \"Karnataka\", \"flatNo\": \"Complete Address\", \"country\": \"India\", \"pinCode\": \"560103\", \"landmark\": \"Landmark\", \"latitude\": 12.937814142934844, \"longitude\": 77.69214380532503}","appliedPromo":null,"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":null,"slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z","startTime":"2026-09-10T13:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}},"productType":"DOCTOR","remark":null,"items":[{"id":3812,"cartId":3066,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","quantity":1,"relation":"Wife","actualPrice":1000.00,"discountedPrice":900.00,"metaData":null,"isActive":true,"isSkuAvailable":true,"isPriceChanged":false,"totalPrice":1000.00,"totalDiscount":100.00,"gst":null,"sacCode":null,"gstAmount":0}],"totalItems":1,"billSummary":{"totalAmount":1000.00,"totalDiscount":100.00,"handlingCharges":0,"totalTax":0.00,"totalWalletDeduction":500.00,"totalSubWalletDeduction":500.00,"finalPayableAmount":400.00},"eligibleWallets":{"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","totalS
+
+===  2026-09-10T12:33:27.756276982Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:27.756131381Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"1020", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:27 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"c7ab973b-c3c0-42af-9e20-ec480eb134cf"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a39794438de7b426ba8cc7394906","spanId":"b426ba8cc7394906","errors":null},"data":[{"cartId":3066,"productType":"DOCTOR","status":"ACTIVE","mode":"ONLINE","itemCount":1,"cartItems":[{"cartItemId":3812,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","actualPrice":1000.00,"discountedPrice":900.00}],"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":null,"slotDetails":{"slotId":"2026-09-10T13:15:00.000Z","endTime":"2026-09-10T13:30:00.000Z","startTime":"2026-09-10T13:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}}}]}
+Request completed in time   : 6
+Response completed   for URI : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+===  2026-09-10T12:33:27.756908888Z
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-10T12:33:27.756805487Z
+Request URL   : https://cart.qa.onsurity.org/cart/api/v2/items
+Method        : PUT
+Headers       : [Content-Type:"application/json", Content-Length:"1264"]
+Request body  : {"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","cartItems":[{"actualPrice":1000.0,"cartItemId":3812,"discountedPrice":900.0,"memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","metaData":null,"relation":"Wife","skuId":"6a57694d762a3bf2a77cd04a"}],"mode":"ONLINE","consultMode":"AUDIO","address":{"id":"cf8c9cd7-2c99-4cfc-842c-43ceaf8586a3","flatNo":"B-202","line1":"HAL Road","city":"Bangalore","state":"Karnataka","country":"India","pinCode":"560017","type":"HOME","latitude":12.958,"longitude":77.648,"landmark":"Near Manipal Hospital"},"userBenefitIds":[464],"userInfo":{"userId":"662764a3317f5bba50938a57","name":null,"phoneNumber":"8899883330","countryCode":null,"email":null},"metaData":{"consultMode":"AUDIO","doctorDetails":{"skuId":"6a57694d762a3bf2a77cd04a","doctorName":"Dr. Ananya Prabhu","image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","providerId":"6a9028dbc5c2b0da770364f6","experience":8,"language":["English","Hindi"],"location":"","rating":0.0,"specialities":["General Physician"]},"instant":false,"providerId":"6a9028dbc5c2b0da770364f6","slotDetails":{"slotId":"2026-09-10T14:15:00.000Z","startTime":"2026-09-10T14:15:00.000Z","endTime":"2026-09-10T14:30:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","symptomId":null}}
+Request done  : https://cart.qa.onsurity.org/cart/api/v2/items
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+
+===  2026-09-10T12:33:27.770344109Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:27.770190408Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/items
+Method            : PUT
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"424", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:27 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"914c978b-6dfa-45d8-b7fe-2382fcdc3116"]
+Request body  : {"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","cartItems":[{"actualPrice":1000.0,"cartItemId":3812,"discountedPrice":900.0,"memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","metaData":null,"relation":"Wife","skuId":"6a57694d762a3bf2a77cd04a"}],"mode":"ONLINE","consultMode":"AUDIO","address":{"id":"cf8c9cd7-2c99-4cfc-842c-43ceaf8586a3","flatNo":"B-202","line1":"HAL Road","city":"Bangalore","state":"Karnataka","country":"India","pinCode":"560017","type":"HOME","latitude":12.958,"longitude":77.648,"landmark":"Near Manipal Hospital"},"userBenefitIds":[464],"userInfo":{"userId":"662764a3317f5bba50938a57","name":null,"phoneNumber":"8899883330","countryCode":null,"email":null},"metaData":{"consultMode":"AUDIO","doctorDetails":{"skuId":"6a57694d762a3bf2a77cd04a","doctorName":"Dr. Ananya Prabhu","image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","providerId":"6a9028dbc5c2b0da770364f6","experience":8,"language":["English","Hindi"],"location":"","rating":0.0,"specialities":["General Physician"]},"instant":false,"providerId":"6a9028dbc5c2b0da770364f6","slotDetails":{"slotId":"2026-09-10T14:15:00.000Z","startTime":"2026-09-10T14:15:00.000Z","endTime":"2026-09-10T14:30:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","symptomId":null}}
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a39784d21bafb57880633c12e88a","spanId":"b57880633c12e88a","errors":null},"data":{"cartId":3066,"cartItems":[{"cartItemId":3812,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","quantity":1,"relation":"Wife","actualPrice":1000.0,"discountedPrice":900.0,"metaData":null}]}}
+Request completed in time   : 13
+Response completed   for URI : https://cart.qa.onsurity.org/cart/api/v2/items
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+===  2026-09-10T12:33:27.913389904Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:27.913241903Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"1023", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:27 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"a5f50f7f-7fbe-4f05-b441-1fc148ee1469"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a39735ed1c9a51a64ca4a21034ca","spanId":"51a64ca4a21034ca","errors":null},"data":[{"cartId":3066,"productType":"DOCTOR","status":"ACTIVE","mode":"ONLINE","itemCount":1,"cartItems":[{"cartItemId":3812,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","actualPrice":1000.00,"discountedPrice":900.00}],"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":"AUDIO","slotDetails":{"slotId":"2026-09-10T14:15:00.000Z","endTime":"2026-09-10T14:30:00.000Z","startTime":"2026-09-10T14:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}}}]}
+Request completed in time   : 7
+Response completed   for URI : https://cart.qa.onsurity.org/cart/api/v2/summary?userId=662764a3317f5bba50938a57&productType=DOCTOR
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
+
+===  2026-09-10T12:33:28.179330510Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:28.179004107Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/user/662764a3317f5bba50938a57/product/DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"3479", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:28 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"dc3b936f-0085-4d18-ad30-05d6684a7e6b"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a397d27f2482d429410f6f649ada","spanId":"d429410f6f649ada","errors":null},"data":{"cartId":3066,"userId":"662764a3317f5bba50938a57","status":"ACTIVE","phoneNumber":"8899883330","countryCode":null,"email":null,"address":"{\"id\": \"cf8c9cd7-2c99-4cfc-842c-43ceaf8586a3\", \"city\": \"Bangalore\", \"type\": \"HOME\", \"line1\": \"HAL Road\", \"state\": \"Karnataka\", \"flatNo\": \"B-202\", \"country\": \"India\", \"pinCode\": \"560017\", \"landmark\": \"Near Manipal Hospital\", \"latitude\": 12.958, \"longitude\": 77.648}","appliedPromo":null,"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":"AUDIO","slotDetails":{"slotId":"2026-09-10T14:15:00.000Z","endTime":"2026-09-10T14:30:00.000Z","startTime":"2026-09-10T14:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}},"productType":"DOCTOR","remark":null,"items":[{"id":3812,"cartId":3066,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","quantity":1,"relation":"Wife","actualPrice":1000.00,"discountedPrice":900.00,"metaData":null,"isActive":true,"isSkuAvailable":true,"isPriceChanged":false,"totalPrice":1000.00,"totalDiscount":100.00,"gst":null,"sacCode":null,"gstAmount":0}],"totalItems":1,"billSummary":{"totalAmount":1000.00,"totalDiscount":100.00,"handlingCharges":0,"totalTax":0.00,"totalWalletDeduction":500.00,"totalSubWalletDeduction":500.00,"finalPayableAmount":400.00},"eligibleWallets":{"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","totalSavings":900.0,"eligibleWal
+
+===  2026-09-10T12:33:28.266508298Z
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-10T12:33:28.266235495Z
+Response for URI  : https://cart.qa.onsurity.org/cart/api/v2/user/662764a3317f5bba50938a57/product/DOCTOR
+Method            : GET
+Status code       : 200 OK
+Headers           : [connection:"keep-alive", content-length:"3479", content-type:"application/json", date:"Thu, 10 Sep 2026 12:33:28 GMT", server:"nginx/1.18.0 (Ubuntu)", x-trace-id:"8139f0f3-2f37-4d8d-b5e0-98798be5ed4c"]
+Request body  : 
+Response body     : {"meta":{"isSuccess":true,"statusCode":"OSCRT_2000","responseMessage":"success","displayMessage":null,"traceId":"6aa2a397479a2f825949f8b976677ef0","spanId":"5949f8b976677ef0","errors":null},"data":{"cartId":3066,"userId":"662764a3317f5bba50938a57","status":"ACTIVE","phoneNumber":"8899883330","countryCode":null,"email":null,"address":"{\"id\": \"cf8c9cd7-2c99-4cfc-842c-43ceaf8586a3\", \"city\": \"Bangalore\", \"type\": \"HOME\", \"line1\": \"HAL Road\", \"state\": \"Karnataka\", \"flatNo\": \"B-202\", \"country\": \"India\", \"pinCode\": \"560017\", \"landmark\": \"Near Manipal Hospital\", \"latitude\": 12.958, \"longitude\": 77.648}","appliedPromo":null,"metaData":{"instant":false,"symptomId":null,"providerId":"6a9028dbc5c2b0da770364f6","consultMode":"AUDIO","slotDetails":{"slotId":"2026-09-10T14:15:00.000Z","endTime":"2026-09-10T14:30:00.000Z","startTime":"2026-09-10T14:15:00.000Z"},"specialityId":"69e22ce2f1c7e77d8b87d4a9","doctorDetails":{"image":"https://cdn.onsurity.com/doctors/shivanshu.jpg","skuId":"6a57694d762a3bf2a77cd04a","rating":0.0,"language":["English","Hindi"],"location":"","doctorName":"Dr. Ananya Prabhu","experience":8,"providerId":"6a9028dbc5c2b0da770364f6","specialities":["General Physician"]}},"productType":"DOCTOR","remark":null,"items":[{"id":3812,"cartId":3066,"skuId":"6a57694d762a3bf2a77cd04a","memberId":"e1bbac97-adab-4b77-b357-edfbb907ed64","quantity":1,"relation":"Wife","actualPrice":1000.00,"discountedPrice":900.00,"metaData":null,"isActive":true,"isSkuAvailable":true,"isPriceChanged":false,"totalPrice":1000.00,"totalDiscount":100.00,"gst":null,"sacCode":null,"gstAmount":0}],"totalItems":1,"billSummary":{"totalAmount":1000.00,"totalDiscount":100.00,"handlingCharges":0,"totalTax":0.00,"totalWalletDeduction":500.00,"totalSubWalletDeduction":500.00,"finalPayableAmount":400.00},"eligibleWallets":{"userId":"662764a3317f5bba50938a57","productType":"DOCTOR","totalSavings":900.0,"eligibleWal
+

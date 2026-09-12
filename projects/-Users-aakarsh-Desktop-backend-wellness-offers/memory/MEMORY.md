@@ -1,0 +1,1 @@
+- [Build toolchain mismatch](build-toolchain-mismatch.md) — local Gradle build is broken (wrapper 8.7 vs Java 25; system 9.4.1 vs build.gradle), rely on IDE diagnostics

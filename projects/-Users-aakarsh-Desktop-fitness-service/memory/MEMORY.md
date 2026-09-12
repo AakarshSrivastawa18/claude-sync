@@ -1,0 +1,3 @@
+- [Jackson 3 / Spring Boot 4](jackson3-spring-boot4.md) — custom deserializers must use tools.jackson.*, Jackson 2 databind annotations are silently ignored at runtime
+- [Fitness local Redis 500](fitness-local-redis-idempotency-500.md) — order/create & confirm throw instant generic 500 when Redis (otpl-db-redis.otpl.internal) is unreachable; run with SPRING_REDIS_HOST=localhost
+- [Fitness /membership/status bug](fitness-membership-status-checkstatus-bug.md) — Fitpass /checkstatus 500s: omits mandatory onsurity_order_number + status DTO message can't deserialize array-form error

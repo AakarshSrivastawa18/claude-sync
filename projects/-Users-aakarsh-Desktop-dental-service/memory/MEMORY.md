@@ -1,0 +1,2 @@
+- [No commits without permission](no-commits-without-permission.md) — never git commit unless explicitly allowed; leave changes for review
+- [Check existing before coding](check-existing-before-coding.md) — say when a requested field already exists (e.g. vendorProviderId IS the clinic id); code only after explicit yes

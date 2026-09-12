@@ -1,0 +1,407 @@
+diagnostics-service docs: 310
+2026-08-17T07:18:29 [http_request] HTTP Request - POST /diagnostics/api/v1/order
+        URL: /diagnostics/api/v1/order
+        BODY: {\"placeOrderRequests\":[{\"orderId\":\"COSHOW-1998255\",\"amount\":29.0,\"skuId\":\"81404918-ONS-LBT\",\"billingAddressId\":\"228e5895-41d2-4830-9a54-d7124d92fee1\",\"quantity\":1,\"transactionId\":\"27cdae25-ec67-408b-84f1-932d3836ce10-LBT\",\"clientId\":\"LABTEST_PROD\",\"discount\":0},{\"orderId\":\"COSHOW-1998256\",\"amount\":110.0,\"skuId\":\"8DB65874-ONS-LBT\",\"billingAddressId\":\"228e589
+2026-08-17T07:18:52 [application] SQS ---------PaymentStatusResponse(orderId=COSHOW-1998255, clientId=LABTEST_PROD, paymentsTxnId=OS-PAY-170826slyhpvieuV6aBd, transactionAmount=29.00, 
+2026-08-17T07:18:52 [application] [INVOICE] Enter initiateInvoice: orderId=COSHOW-1998255, userEmail=sudiptadas@neuvo.co, amount=396.00, renderType=native, product=LABTEST, ordersMaste
+2026-08-17T07:18:52 [application] Diagnostic InvoiceID    UserId----63e0c9b978ff0f0b4c3bf776 and OrderId---COSHOW-1998255 and InvoiceId----LBT1788315594
+2026-08-17T07:18:52 [application] Message Received from Cart SQS - PaymentStatusResponseList(paymentStatusResponseList=[PaymentStatusResponse(orderId=COSHOW-1998255, clientId=LABTEST_P
+2026-08-17T07:18:52 [application] [INVOICE] Enter getGenerateInvoice: userId=63e0c9b978ff0f0b4c3bf776, orderId=COSHOW-1998255, orders=COSHOW-1998255, txnId=OS-PAY-170826slyhpvieuV6aBd,
+2026-08-17T07:18:52 [application] [INVOICE] Enter generateInvoiceId: orderId=COSHOW-1998255, product=LABTEST, amount=396.00, userEmail=sudiptadas@neuvo.co, ordersMaster=COSHOW-1998255
+2026-08-17T07:18:52 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:52.278118212Z\nResponse
+2026-08-17T07:18:52 [application] [INVOICE] About to call generateInvoiceId in getGenerateInvoice: userId=63e0c9b978ff0f0b4c3bf776, orderId=COSHOW-1998255, amount=396.00, ordersMaster=
+2026-08-17T07:18:52 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:52.277548928Z\nRequest UR
+2026-08-17T07:18:52 [application] [INVOICE] About to POST invoice: generateInvoiceURL=https://api-employeesure.onsurity.com/api/v1/billing/generate-wellness-invoice, request=InitiateIn
+2026-08-17T07:18:52 [application] Paid Invoice Id -  UserId----63e0c9b978ff0f0b4c3bf776 and OrderId---COSHOW-1998255 and InvoiceId----LBT988653
+2026-08-17T07:18:53 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:52.839092950Z\nRequest UR
+2026-08-17T07:18:53 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:52.839693993Z\nResponse
+2026-08-17T07:18:53 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:52.868181128Z\nRequest UR
+2026-08-17T07:18:53 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:52.868694701Z\nResponse
+2026-08-17T07:18:53 [application] OMS updated successfully for order - COSHOW-1998255 with status - SUCCESS
+2026-08-17T07:18:53 [application] Place Partner API Called with --- Orders(masterOrderId=COSHOW-1998255, userId=63e0c9b978ff0f0b4c3bf776, amount=396.00, paymentStatus=SUCCESS, billingA
+2026-08-17T07:18:53 [application] Overriding onsuritySlots id with frozenSlotId=46479102 for orderId=COSHOW-1998255
+2026-08-17T07:18:56 [application] Vendor API response received - provider: Healthian, responses: 1, orderId: COSHOW-1998255
+2026-08-17T07:18:56 [application] Sending notifications for order success for OrderId---COSHOW-1998255
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:54.839422431Z\nResponse
+2026-08-17T07:18:56 [application] Sending notifications for status: ORDER_PLACE_SUCCESS for orderId: COSHOW-1998255 (5 child orders)
+2026-08-17T07:18:56 [application] Sending WhatApps communication on place order Success OrderId---COSHOW-1998255
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:54.838884918Z\nRequest UR
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:54.870148664Z\nResponse
+2026-08-17T07:18:56 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:54.896140946Z\nResponse
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.167505474Z\nResponse
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:54.869511200Z\nRequest UR
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:54.895626457Z\nRequest UR
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.117917405Z\nResponse
+2026-08-17T07:18:56 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.167053489Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.117486302Z\nRequest UR
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.359429160Z\nResponse
+2026-08-17T07:18:56 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.358918209Z\nRequest UR
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.547914431Z\nResponse
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.593150159Z\nResponse
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.415139914Z\nRequest UR
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.592195186Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending notifications for status: PICKUP_SCHEDULED for orderId: COSHOW-1998255 (5 child orders)
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.547366254Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.415881978Z\nResponse
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.622670053Z\nResponse
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.621972Z\nRequest URL  
+2026-08-17T07:18:56 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.668378637Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.669550665Z\nResponse
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.840627101Z\nRequest UR
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.799631011Z\nResponse
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.798977995Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.841215320Z\nResponse
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.869760046Z\nResponse
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.869394949Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:55.923494895Z\nResponse
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:56.032126020Z\nResponse
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:55.922884345Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:56.031638121Z\nRequest UR
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:56.073232169Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Successfully sent notifications for status: ORDER_PLACE_SUCCESS for orderId: COSHOW-1998255
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:56.073668682Z\nResponse
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:56.257103072Z\nResponse
+2026-08-17T07:18:56 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:56.302661122Z\nRequest UR
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:56.256566383Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:56.303220261Z\nResponse
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:56.531323253Z\nResponse
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:56.488926551Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:18:56.489581431Z\nResponse
+2026-08-17T07:18:56 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:18:56.530789893Z\nRequest UR
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Successfully sent notifications for status: PICKUP_SCHEDULED for orderId: COSHOW-1998255
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:18:56 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:04 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-17T07:19:04 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-17T07:19:04 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-17T07:19:04 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-17T07:19:04 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-17T07:19:19 [application] SQS ---------PaymentStatusResponse(orderId=COSHOW-1998255, clientId=LABTEST_PROD, paymentsTxnId=OS-PAY-170826slyhpvieuV6aBd, transactionAmount=29.00, 
+2026-08-17T07:19:19 [application] Message Received from Cart SQS - PaymentStatusResponseList(paymentStatusResponseList=[PaymentStatusResponse(orderId=COSHOW-1998255, clientId=LABTEST_P
+2026-08-17T07:19:19 [application] Place Partner API Called with --- Orders(masterOrderId=COSHOW-1998255, userId=63e0c9b978ff0f0b4c3bf776, amount=396.00, paymentStatus=SUCCESS, billingA
+2026-08-17T07:19:19 [application] Overriding onsuritySlots id with frozenSlotId=46479103 for orderId=COSHOW-1998255
+2026-08-17T07:19:19 [application] Sending the communication on place order Failed OrderId---COSHOW-1998255
+2026-08-17T07:19:19 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:18.983729255Z\nResponse
+2026-08-17T07:19:19 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:19.024841626Z\nRequest UR
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:19.288816417Z\nRequest UR
+2026-08-17T07:19:19 [application] Sending notifications for order booking failure for OrderId---COSHOW-1998255
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:19.333350966Z\nResponse
+2026-08-17T07:19:19 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:19.081150440Z\nRequest UR
+2026-08-17T07:19:19 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:19.289424303Z\nResponse
+2026-08-17T07:19:19 [application] Sending WhatApps communication on place order Failed OrderId---COSHOW-1998255
+2026-08-17T07:19:19 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:18.983021840Z\nRequest UR
+2026-08-17T07:19:19 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:19.005241403Z\nResponse
+2026-08-17T07:19:19 [application] Sending notifications for status: ORDER_PLACE_FAILED for orderId: COSHOW-1998255 (5 child orders)
+2026-08-17T07:19:19 [application] Vendor API response received - provider: Healthian, responses: 1, orderId: COSHOW-1998255
+2026-08-17T07:19:19 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:19.004393295Z\nRequest UR
+2026-08-17T07:19:19 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:19.081933883Z\nResponse
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] Sending the teams communication on place order Failed OrderId---COSHOW-1998255
+2026-08-17T07:19:19 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:19.025696585Z\nResponse
+2026-08-17T07:19:19 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:19.332784962Z\nRequest UR
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:19.580533754Z\nResponse
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:19.537355801Z\nResponse
+2026-08-17T07:19:19 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:19 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:19.579934576Z\nRequest UR
+2026-08-17T07:19:19 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:19.536631200Z\nRequest UR
+2026-08-17T07:19:20 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:19.821630813Z\nResponse
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:19.769255563Z\nRequest UR
+2026-08-17T07:19:20 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:19.769817671Z\nResponse
+2026-08-17T07:19:20 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:19.820798127Z\nRequest UR
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:20.006797015Z\nRequest UR
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:20.056049412Z\nResponse
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] \n<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<\nResponse Time  : 2026-08-17T07:19:20.008240367Z\nResponse
+2026-08-17T07:19:20 [application] Sending Alert for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] \n>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>\nRequest Time  : 2026-08-17T07:19:20.055173057Z\nRequest UR
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-17T07:19:20 [application] Successfully sent notifications for status: ORDER_PLACE_FAILED for orderId: COSHOW-1998255
+2026-08-17T07:19:20 [application] Sending Important Notification for Order Booked for orderId---COSHOW-1998255 and userId ---63e0c9b978ff0f0b4c3bf776
+2026-08-18T07:28:47 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T07:28:47 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T07:28:47 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T07:28:50 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T07:28:50 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-18T07:28:54 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T07:28:54 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T07:28:54 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T07:28:54 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-18T07:28:54 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T07:46:00 [http_request] HTTP Request - GET /diagnostics/api/v1/order/COSHOW-1998255
+        URL: /diagnostics/api/v1/order/COSHOW-1998255
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T07:46:00 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/order/COSHOW-1998255 with Headers -{x-real-ip=10.1.1.99, elastic-apm-traceparen
+2026-08-18T08:08:55 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T08:08:55 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T08:08:55 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T08:09:01 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T08:09:01 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-18T08:14:03 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T08:14:03 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T08:14:03 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T08:14:04 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-18T08:14:04 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T10:10:45 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-18T10:10:45 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T10:10:47 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T10:10:47 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T10:10:47 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T11:22:29 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T11:22:29 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T11:22:29 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T11:22:33 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T11:22:33 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-18T12:12:57 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T12:12:57 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T12:12:57 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T12:12:59 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-18T12:12:59 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:46:53 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:46:53 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-18T14:46:54 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:46:54 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T14:46:54 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T14:47:13 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:47:13 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T14:47:13 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T14:47:14 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:47:14 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-18T14:47:14 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:47:14 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-18T14:47:15 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T14:47:15 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T14:47:15 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:47:32 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T14:47:32 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T14:47:32 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:47:32 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:47:32 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-18T14:55:50 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:55:50 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-18T14:55:50 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T14:55:50 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T14:55:50 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T15:40:52 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-18T15:40:52 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T15:40:53 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T15:40:53 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T15:40:53 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T15:56:25 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T15:56:25 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-18T15:56:26 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T15:56:26 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-18T15:56:26 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T15:56:46 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T15:56:46 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-18T15:56:46 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-18T15:56:46 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-18T15:56:46 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-19T02:16:57 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T02:16:57 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-19T02:16:58 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T02:16:58 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-19T02:16:58 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-19T02:17:04 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-19T02:17:04 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T02:17:04 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-19T02:17:05 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-19T02:17:05 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T03:00:35 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-19T03:00:35 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T03:00:35 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-19T03:00:36 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T03:00:36 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-19T03:35:34 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T03:35:34 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-19T03:35:34 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T03:35:34 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-19T03:35:34 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-19T04:03:01 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-19T04:03:01 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T04:03:01 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-19T04:03:03 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-19T04:03:03 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T04:05:29 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-19T04:05:29 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-19T04:05:29 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T04:05:31 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.1.99, 
+2026-08-19T04:05:31 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T04:06:13 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider with Headers -{x-real-ip=10.1.3.66, 
+2026-08-19T04:06:13 [http_request] HTTP Request - GET /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        URL: /diagnostics/api/v1/provider/order/COSHOW-1998255/get-provider
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"
+2026-08-19T04:06:14 [application] Order details v2 api call by userId -63e0c9b978ff0f0b4c3bf776 and orderId---COSHOW-1998255
+2026-08-19T04:06:14 [application] Requested URL -http://diagnostics.onsurity.internal/diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776 with Headers -{x-real-ip=10.
+2026-08-19T04:06:14 [http_request] HTTP Request - GET /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        URL: /diagnostics/api/v3/order/COSHOW-1998255/user/63e0c9b978ff0f0b4c3bf776
+        BODY: ","user_agent":"ReactorNetty/1.1.18","referer":"","remote_ip":"13.235.0.214","user_id":"","content_length":"","trace_id":"

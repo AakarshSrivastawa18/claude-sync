@@ -1,0 +1,367 @@
+total: {'value': 433, 'relation': 'eq'} | returned: 40
+----------------------------------------------------------------------------------------------------
+2026-07-31T21:48:52.598Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-31T21:48:50.516880375Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1976381,Customer name : Syed Zubair, Customer phone n
+----------------------------------------------------------------------------------------------------
+2026-07-31T21:48:52.598Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-31T21:48:50.517833368Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 200 OK
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1", Request-Id:"b452d34a-fec4-b2f2-2a59-a6a86cede4ed", X-FEServer:"PNYP287CA0087", X-ProxyErrorFromNanoProxy:"0", X-ProxyErrorHResult:"0x80070036", X-ProxyErrorLabel:"Micro
+----------------------------------------------------------------------------------------------------
+2026-07-31T21:48:52.598Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-31T21:48:50.517965684Z
+Request URL   : http://cakrin.onsurity.internal/api/v1/email
+Method        : POST
+Headers       : []
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"member_id":"65e273cb386102ae83e14abb","type":"EMPLOYEE"},"email_id":["care@onsurity.com","customersuccess@onsurity.com"],"data":{"subject":"Lab Test Failed OrderId : COSHOW-1976381","email":{"date":"2026-07-31 21:46:49.0","reason":"You have missed some required parameters value","ph
+----------------------------------------------------------------------------------------------------
+2026-07-31T21:48:52.598Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-31T21:48:50.519861838Z
+Response for URI  : http://cakrin.onsurity.internal/api/v1/email
+Method            : POST
+Status code       : 200 OK
+Headers           : [Date:"Fri, 31 Jul 2026 21:48:50 GMT", Content-Type:"application/json; charset=utf-8", Content-Length:"107", Connection:"keep-alive", Server:"nginx/1.30.3", vary:"Origin", access-control-allow-credentials:"true", x-request-id:"req-1785534530484-0wyzfsour"]
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"m
+----------------------------------------------------------------------------------------------------
+2026-07-31T21:48:52.597Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-31T21:48:50.466262897Z
+Response for URI  : https://hbridge.healthians.com/api/onsurity/api/onsurity/createBooking_v3
+Method            : POST
+Status code       : 200 OK
+Headers           : [Content-Type:"application/json; charset=utf-8", Transfer-Encoding:"chunked", Connection:"keep-alive", Date:"Fri, 31 Jul 2026 21:48:50 GMT", Access-Control-Allow-Methods:"GET,POST,PUT,OPTIONS", X-Backend-Server:"b2bcrm005.echl.in", Vary:"Accept-Encoding", X-Powered-By:"Team Healthians", Server:"Operation Theatre v1.0", X-Factor:"hr@healthians.com", X-Requested-Via:"
+----------------------------------------------------------------------------------------------------
+2026-07-28T15:05:16.894Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-28T15:05:16.246759175Z
+Request URL   : http://cakrin.onsurity.internal/api/v1/email
+Method        : POST
+Headers       : []
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"member_id":"6916d958b54ff4a0d1498955","type":"EMPLOYEE"},"email_id":["care@onsurity.com","customersuccess@onsurity.com"],"data":{"subject":"Lab Test Failed OrderId : COSHOW-1974134","email":{"date":"2026-07-28 15:04:42.0","reason":"You have missed some required parameters value","ph
+----------------------------------------------------------------------------------------------------
+2026-07-28T15:05:16.894Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-28T15:05:16.278201227Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 200 OK
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1", Request-Id:"a39c50f6-d649-8456-2ebb-d725448acc77", X-FEServer:"PN4P287CA0091", X-ProxyErrorFromNanoProxy:"0", X-ProxyErrorHResult:"0x80070036", X-ProxyErrorLabel:"Micro
+----------------------------------------------------------------------------------------------------
+2026-07-28T15:05:16.894Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-28T15:05:16.079038137Z
+Response for URI  : https://hbridge.healthians.com/api/onsurity/api/onsurity/createBooking_v3
+Method            : POST
+Status code       : 200 OK
+Headers           : [Content-Type:"application/json; charset=utf-8", Transfer-Encoding:"chunked", Connection:"keep-alive", Date:"Tue, 28 Jul 2026 15:05:16 GMT", Access-Control-Allow-Methods:"GET,POST,PUT,OPTIONS", X-Backend-Server:"b2bcrm005.echl.in", Vary:"Accept-Encoding", X-Powered-By:"Team Healthians", Server:"Operation Theatre v1.0", X-Factor:"hr@healthians.com", X-Requested-Via:"
+----------------------------------------------------------------------------------------------------
+2026-07-28T15:05:16.894Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-28T15:05:16.277604003Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1974134,Customer name : Meghamala Godari, Customer ph
+----------------------------------------------------------------------------------------------------
+2026-07-28T15:05:16.894Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-28T15:05:16.247390928Z
+Response for URI  : http://cakrin.onsurity.internal/api/v1/email
+Method            : POST
+Status code       : 200 OK
+Headers           : [Date:"Tue, 28 Jul 2026 15:05:16 GMT", Content-Type:"application/json; charset=utf-8", Content-Length:"107", Connection:"keep-alive", Server:"nginx/1.30.3", vary:"Origin", access-control-allow-credentials:"true", x-request-id:"req-1785251116198-5ot1eymv7"]
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"m
+----------------------------------------------------------------------------------------------------
+2026-07-21T05:51:37.546Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-21T05:51:36.794742414Z
+Response for URI  : https://hbridge.healthians.com/api/onsurity/api/onsurity/createBooking_v3
+Method            : POST
+Status code       : 200 OK
+Headers           : [Content-Type:"application/json; charset=utf-8", Transfer-Encoding:"chunked", Connection:"keep-alive", Date:"Tue, 21 Jul 2026 05:51:36 GMT", Access-Control-Allow-Methods:"GET,POST,PUT,OPTIONS", X-Backend-Server:"b2bcrm005.echl.in", Vary:"Accept-Encoding", X-Powered-By:"Team Healthians", Server:"Operation Theatre v1.0", X-Factor:"hr@healthians.com", X-Requested-Via:"
+----------------------------------------------------------------------------------------------------
+2026-07-21T05:51:37.546Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-21T05:51:36.859878923Z
+Request URL   : http://cakrin.onsurity.internal/api/v1/email
+Method        : POST
+Headers       : []
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"member_id":"68f9ba8773494799aab1fffc","type":"EMPLOYEE"},"email_id":["care@onsurity.com","customersuccess@onsurity.com"],"data":{"subject":"Lab Test Failed OrderId : COSHOW-1969001","email":{"date":"2026-07-21 05:51:36.0","reason":"You have missed some required parameters value","ph
+----------------------------------------------------------------------------------------------------
+2026-07-21T05:51:37.546Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-21T05:51:36.846112133Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1969001,Customer name : Mohit Sharma, Customer phone 
+----------------------------------------------------------------------------------------------------
+2026-07-21T05:51:37.546Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-21T05:51:36.860758008Z
+Response for URI  : http://cakrin.onsurity.internal/api/v1/email
+Method            : POST
+Status code       : 200 OK
+Headers           : [Date:"Tue, 21 Jul 2026 05:51:36 GMT", Content-Type:"application/json; charset=utf-8", Content-Length:"107", Connection:"keep-alive", Server:"nginx/1.30.3", vary:"Origin", access-control-allow-credentials:"true", x-request-id:"req-1784613096811-307do0ta6"]
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"m
+----------------------------------------------------------------------------------------------------
+2026-07-21T05:51:37.546Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-21T05:51:36.847105550Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 403 FORBIDDEN
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1", Request-Id:"dd2be71f-0846-385e-8686-0556048ec43b", X-BEPartition:"CLINDPRD01PNQ06", X-CalculatedBETarget:"PNXPR01MB7140.INDPRD01.PROD.OUTLOOK.COM", X-BeSku:"Unknow
+----------------------------------------------------------------------------------------------------
+2026-07-21T05:51:37.546Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-21T05:51:36.895188220Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1969001,Customer name : Mohit Sharma, Customer phone 
+----------------------------------------------------------------------------------------------------
+2026-07-21T05:51:37.546Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-21T05:51:36.881251521Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 403 FORBIDDEN
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1", Request-Id:"1008f3b3-74a8-2fed-b038-e642b98657f8", X-BEPartition:"CLINDPRD01PNQ06", X-CalculatedBETarget:"PNXPR01MB7009.INDPRD01.PROD.OUTLOOK.COM", X-BeSku:"Unknow
+----------------------------------------------------------------------------------------------------
+2026-07-21T05:51:37.546Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-21T05:51:36.880026887Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1969001,Customer name : Mohit Sharma, Customer phone 
+----------------------------------------------------------------------------------------------------
+2026-07-21T05:51:37.546Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-21T05:51:36.896333689Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 403 FORBIDDEN
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1", Request-Id:"01fc6f1a-7c8a-2ee5-7db7-10fd5eaba197", X-BEPartition:"CLINDPRD01PNQ06", X-CalculatedBETarget:"PNZPR01MB10939.INDPRD01.PROD.OUTLOOK.COM", X-BeSku:"Unkno
+----------------------------------------------------------------------------------------------------
+2026-07-20T11:57:29.299Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-20T11:57:29.074432012Z
+Request URL   : http://cakrin.onsurity.internal/api/v1/email
+Method        : POST
+Headers       : []
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"member_id":"68f9ba8773494799aab1fffc","type":"EMPLOYEE"},"email_id":["care@onsurity.com","customersuccess@onsurity.com"],"data":{"subject":"Lab Test Failed OrderId : COSHOW-1968411","email":{"date":"2026-07-20 11:57:28.0","reason":"You have missed some required parameters value","ph
+----------------------------------------------------------------------------------------------------
+2026-07-20T11:57:29.299Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-20T11:57:29.094885505Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 403 FORBIDDEN
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1,1", Request-Id:"99c80609-c79d-0fe4-9abe-90eb6b8f83a0", X-CalculatedFETarget:"MA0PR01CU003.internal.outlook.com", MS-CV:"CQbImZ3H5A+avpDra4+DoA.1.1", X-BeSku:"Unknown
+----------------------------------------------------------------------------------------------------
+2026-07-20T11:57:29.299Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-20T11:57:29.091766316Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1968411,Customer name : Mohit Sharma, Customer phone 
+----------------------------------------------------------------------------------------------------
+2026-07-20T11:57:29.299Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-20T11:57:29.143739410Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 403 FORBIDDEN
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1,1", Request-Id:"11b1b163-6ec9-b091-fa8d-34f17a6c0380", X-CalculatedFETarget:"MA0PR01CU003.internal.outlook.com", MS-CV:"Y7GxEclukbD6jTTxemwDgA.1.1", X-BeSku:"Unknown
+----------------------------------------------------------------------------------------------------
+2026-07-20T11:57:29.299Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-20T11:57:29.010135817Z
+Response for URI  : https://hbridge.healthians.com/api/onsurity/api/onsurity/createBooking_v3
+Method            : POST
+Status code       : 200 OK
+Headers           : [Content-Type:"application/json; charset=utf-8", Transfer-Encoding:"chunked", Connection:"keep-alive", Date:"Mon, 20 Jul 2026 11:57:29 GMT", Access-Control-Allow-Methods:"GET,POST,PUT,OPTIONS", X-Backend-Server:"b2bcrm005.echl.in", Vary:"Accept-Encoding", X-Powered-By:"Team Healthians", Server:"Operation Theatre v1.0", X-Factor:"hr@healthians.com", X-Requested-Via:"
+----------------------------------------------------------------------------------------------------
+2026-07-20T11:57:29.299Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-20T11:57:29.074914547Z
+Response for URI  : http://cakrin.onsurity.internal/api/v1/email
+Method            : POST
+Status code       : 200 OK
+Headers           : [Date:"Mon, 20 Jul 2026 11:57:29 GMT", Content-Type:"application/json; charset=utf-8", Content-Length:"107", Connection:"keep-alive", Server:"nginx/1.30.3", vary:"Origin", access-control-allow-credentials:"true", x-request-id:"req-1784548649027-3dm1loz71"]
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"m
+----------------------------------------------------------------------------------------------------
+2026-07-20T11:57:29.299Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-20T11:57:29.175680007Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1968411,Customer name : Mohit Sharma, Customer phone 
+----------------------------------------------------------------------------------------------------
+2026-07-20T11:57:29.299Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-20T11:57:29.142894478Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1968411,Customer name : Mohit Sharma, Customer phone 
+----------------------------------------------------------------------------------------------------
+2026-07-20T11:57:29.299Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-20T11:57:29.176888719Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 403 FORBIDDEN
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1,1", Request-Id:"0e7a38cc-0a20-7c50-57c2-28e810a64f58", X-CalculatedFETarget:"MA5P287CU023.internal.outlook.com", MS-CV:"zDh6DiAKUHxXwijoEKZPWA.1.1", X-BeSku:"Unknown
+----------------------------------------------------------------------------------------------------
+2026-07-20T05:14:55.311Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-20T05:14:54.477467162Z
+Request URL   : http://cakrin.onsurity.internal/api/v1/email
+Method        : POST
+Headers       : []
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"member_id":"68f9ba8773494799aab1fffc","type":"EMPLOYEE"},"email_id":["care@onsurity.com","customersuccess@onsurity.com"],"data":{"subject":"Lab Test Failed OrderId : COSHOW-1968061","email":{"date":"2026-07-20 05:14:54.0","reason":"You have missed some required parameters value","ph
+----------------------------------------------------------------------------------------------------
+2026-07-20T05:14:55.311Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-20T05:14:54.480985962Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 403 FORBIDDEN
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1", Request-Id:"1a7124e8-4b80-3a5f-fb46-552c623dab61", X-BEPartition:"CLINDPRD01PNQ06", X-CalculatedBETarget:"PNZPR01MB12767.INDPRD01.PROD.OUTLOOK.COM", X-BeSku:"Unkno
+----------------------------------------------------------------------------------------------------
+2026-07-20T05:14:55.311Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-20T05:14:54.411018494Z
+Response for URI  : https://hbridge.healthians.com/api/onsurity/api/onsurity/createBooking_v3
+Method            : POST
+Status code       : 200 OK
+Headers           : [Content-Type:"application/json; charset=utf-8", Transfer-Encoding:"chunked", Connection:"keep-alive", Date:"Mon, 20 Jul 2026 05:14:54 GMT", Access-Control-Allow-Methods:"GET,POST,PUT,OPTIONS", X-Backend-Server:"b2bcrm006.echl.in", Vary:"Accept-Encoding", X-Powered-By:"Team Healthians", Server:"Operation Theatre v1.0", X-Factor:"hr@healthians.com", X-Requested-Via:"
+----------------------------------------------------------------------------------------------------
+2026-07-20T05:14:55.311Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-20T05:14:54.452750960Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1968061,Customer name : Mohit Sharma, Customer phone 
+----------------------------------------------------------------------------------------------------
+2026-07-20T05:14:55.311Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-20T05:14:54.493340983Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1968061,Customer name : Mohit Sharma, Customer phone 
+----------------------------------------------------------------------------------------------------
+2026-07-20T05:14:55.311Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-20T05:14:54.478019255Z
+Response for URI  : http://cakrin.onsurity.internal/api/v1/email
+Method            : POST
+Status code       : 200 OK
+Headers           : [Date:"Mon, 20 Jul 2026 05:14:54 GMT", Content-Type:"application/json; charset=utf-8", Content-Length:"107", Connection:"keep-alive", Server:"nginx/1.30.3", vary:"Origin", access-control-allow-credentials:"true", x-request-id:"req-1784524494424-2tennmb59"]
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"m
+----------------------------------------------------------------------------------------------------
+2026-07-20T05:14:55.311Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-20T05:14:54.453397451Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 403 FORBIDDEN
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1", Request-Id:"c3897c31-f293-b984-a2f4-739361b0e114", X-BEPartition:"CLINDPRD01PNQ06", X-CalculatedBETarget:"PNXPR01MB6834.INDPRD01.PROD.OUTLOOK.COM", X-BeSku:"Unknow
+----------------------------------------------------------------------------------------------------
+2026-07-20T05:14:55.311Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-20T05:14:54.480235956Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1968061,Customer name : Mohit Sharma, Customer phone 
+----------------------------------------------------------------------------------------------------
+2026-07-20T05:14:55.311Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-20T05:14:54.494007939Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 403 FORBIDDEN
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1", Request-Id:"64effa45-02c5-80f9-0205-9f0c3e3f8394", X-BEPartition:"CLINDPRD01PNQ06", X-CalculatedBETarget:"PNZPR01MB12765.INDPRD01.PROD.OUTLOOK.COM", X-BeSku:"Unkno
+----------------------------------------------------------------------------------------------------
+2026-07-02T05:50:46.463Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-02T05:50:45.819570392Z
+Response for URI  : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method            : POST
+Status code       : 403 FORBIDDEN
+Headers           : [Content-Length:"0", Server:"Microsoft-HTTPAPI/2.0", X-NanoProxy:"1,1", Request-Id:"956e1354-2443-af0f-e814-a7334097c651", X-CalculatedFETarget:"PN4PR01CU013.internal.outlook.com", MS-CV:"VBNulUMkD6/oFKczQJfGUQ.1.1", X-BeSku:"Unknown
+----------------------------------------------------------------------------------------------------
+2026-07-02T05:50:46.463Z | corr: 
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-07-02T05:50:45.832769748Z
+Request URL   : https://onsuritytech.webhook.office.com/webhookb2/6ec3a3fe-dd68-4414-b313-a030523c9343@8f23d59c-e3e0-4b6d-ba87-799ce7226b22/IncomingWebhook/49f623fd54b849ffaf79f6d78c397d81/c778dcc4-3044-410d-bc05-d5e177d0611f
+Method        : POST
+Headers       : []
+Request body  : {"type":"message","attachments":[{"contentType":"application/vnd.microsoft.card.adaptive","content":{"body":[{"type":"TextBlock","text":"The below customer's lab test booking failed, Order Id : COSHOW-1947602,Customer name : Mohit Sharma, Customer phone 
+----------------------------------------------------------------------------------------------------
+2026-07-02T05:50:46.463Z | corr: 
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-07-02T05:50:45.816400824Z
+Response for URI  : http://cakrin.onsurity.internal/api/v1/email
+Method            : POST
+Status code       : 200 OK
+Headers           : [Date:"Thu, 02 Jul 2026 05:50:45 GMT", Content-Type:"application/json; charset=utf-8", Content-Length:"107", Connection:"keep-alive", Server:"nginx/1.30.2", vary:"Origin", access-control-allow-credentials:"true", x-request-id:"req-1782971445762-kojpt7c81"]
+Request body  : {"event":"app_labquery","meta_data":{"source":"LABTEST","sub_source":"partnerCallback"},"member_identifier":{"m

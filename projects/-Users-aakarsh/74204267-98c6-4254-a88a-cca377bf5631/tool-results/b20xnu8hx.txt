@@ -1,0 +1,1127 @@
+2026-09-02T05:34:11.099Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"20d4505d-054a-4672-bf16-d7281099d3cb","traceId":"20d4505d-054a-4672-bf16-d7281099d3cb","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:11.130Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:11.130388815Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:11.159Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:11.159767273Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:14.352Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"afeb81cb-192c-436a-9cb3-9ec74251882f","traceId":"afeb81cb-192c-436a-9cb3-9ec74251882f","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:14.353Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:14.353036886Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:14.387Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:14.387850436Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:15.065Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"480c0754-b2c2-4b8b-881b-e7000b7799ae","traceId":"480c0754-b2c2-4b8b-881b-e7000b7799ae","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:15.065Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:15.065747377Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:15.065Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"4996fb8c-7cf8-4bf0-b571-7250352ecb00","traceId":"4996fb8c-7cf8-4bf0-b571-7250352ecb00","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:15.066Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:15.066092876Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:15.100Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:15.100287928Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:15.100Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:15.100769627Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:30.698Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"8c23b1cc-842b-47b3-b150-959725c6865c","traceId":"8c23b1cc-842b-47b3-b150-959725c6865c","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:30.699Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:30.699071481Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:30.735Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:30.735078536Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:31.880Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"42f471f7-10da-4f1b-8536-f5b77477ff7a","traceId":"42f471f7-10da-4f1b-8536-f5b77477ff7a","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:31.881Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:31.880989125Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:31.884Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"c0084d91-dcaa-4a94-a6fe-1b52933a0068","traceId":"c0084d91-dcaa-4a94-a6fe-1b52933a0068","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:31.885Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:31.885106120Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:31.908Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:31.908283091Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:31.908Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:31.908499491Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:32.604Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"4ac7eac8-0d58-4ff1-99fd-07ac7fb2f83b","traceId":"4ac7eac8-0d58-4ff1-99fd-07ac7fb2f83b","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:32.605Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:32.605006041Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:32.627Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:32.627467214Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:32.805Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"4c5883d4-5ccd-4344-a7cf-37c49a7595e0","traceId":"4c5883d4-5ccd-4344-a7cf-37c49a7595e0","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:32.805Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:32.805829997Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:32.812Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"02c27b6a-e4a4-4e9f-83e9-08cfae407f9a","traceId":"02c27b6a-e4a4-4e9f-83e9-08cfae407f9a","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:32.812Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:32.812633888Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:32.832Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:32.832280164Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:32.832Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:32.832889164Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:48.271Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"c48417ac-7ada-4f8a-944a-d7fe70d50b12","traceId":"c48417ac-7ada-4f8a-944a-d7fe70d50b12","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:48.272Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:48.271972888Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:48.310Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:48.310447347Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:50.523Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"c41f3ef9-4cb2-47f4-a104-974bbadb0b61","traceId":"c41f3ef9-4cb2-47f4-a104-974bbadb0b61","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:50.523Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:50.523509250Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:50.551Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:50.551318522Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:51.437Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"bd66e57a-edc9-456a-94ab-426be0e79f71","traceId":"bd66e57a-edc9-456a-94ab-426be0e79f71","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:51.437Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"9bfb6395-f6b2-48c7-94cb-63be4c0f08fd","traceId":"9bfb6395-f6b2-48c7-94cb-63be4c0f08fd","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:51.437Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:51.437572717Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:51.437Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:51.437608717Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:51.471Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:51.471502582Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:51.471Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:51.471604682Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:58.595Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"fdecc924-49aa-4756-af83-0dc387c71133","traceId":"fdecc924-49aa-4756-af83-0dc387c71133","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:58.595Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:58.595967004Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:58.622Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:58.622582379Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:58.902Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"5b745f7c-9bca-4a2e-948e-f68463a74793","traceId":"5b745f7c-9bca-4a2e-948e-f68463a74793","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:58.903Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:58.903181114Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:58.906Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"02b40d82-2039-468d-aeea-ed2019c8df89","traceId":"02b40d82-2039-468d-aeea-ed2019c8df89","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:34:58.906Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:34:58.906707511Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:34:58.928Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:58.927962791Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:34:58.928Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:34:58.927972891Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:22.152Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"a1d4e3c7-c31c-41a2-ad55-66445a4c3ff6","traceId":"a1d4e3c7-c31c-41a2-ad55-66445a4c3ff6","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:22.153Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:22.153001036Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:22.187Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:22.187372231Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:26.896Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"e449ed97-a135-4a32-be93-ada216e77677","traceId":"e449ed97-a135-4a32-be93-ada216e77677","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:26.896Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:26.896288931Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:26.908Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"b00977a6-5f3b-4dc1-b045-7635a406dc1e","traceId":"b00977a6-5f3b-4dc1-b045-7635a406dc1e","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:26.909Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:26.909057330Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:26.917Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:26.917410729Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:26.933Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:26.933850327Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:26.960Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"1f3f8f00-8a8b-48bd-aa29-49e6a50bf985","traceId":"1f3f8f00-8a8b-48bd-aa29-49e6a50bf985","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:26.960Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:26.960492524Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:26.986Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:26.986461121Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:28.305Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"d7d6d43c-4759-4327-bb7d-5bb4a8bd37c2","traceId":"d7d6d43c-4759-4327-bb7d-5bb4a8bd37c2","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:28.305Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:28.305601090Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:28.326Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:28.326756588Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:28.470Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"b7261e81-874b-45d8-819b-9b9ad5d1945b","traceId":"b7261e81-874b-45d8-819b-9b9ad5d1945b","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:28.470Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:28.470672074Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:28.502Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:28.502393271Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:28.527Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"ade0b8c9-9f6b-47c7-b6f2-7780266b5582","traceId":"ade0b8c9-9f6b-47c7-b6f2-7780266b5582","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:28.527Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:28.527340369Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:28.551Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:28.551162767Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:43.240Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"794e2f7d-b174-4c35-9919-c46190bb64e0","traceId":"794e2f7d-b174-4c35-9919-c46190bb64e0","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:43.240Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:43.240902530Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:43.266Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:43.266343731Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:43.291Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"d92a73cb-1b0e-4e0e-8839-c826e79a5669","traceId":"d92a73cb-1b0e-4e0e-8839-c826e79a5669","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:43.291Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:43.291914632Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:43.293Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"7c156daa-6d23-4690-bb32-f089ef1927fd","traceId":"7c156daa-6d23-4690-bb32-f089ef1927fd","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:43.293Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:43.293253432Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:43.318Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:43.318203533Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:43.318Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:43.318789033Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:44.873Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"0d97ea8a-acc8-4fd5-a980-d2f0d60250c4","traceId":"0d97ea8a-acc8-4fd5-a980-d2f0d60250c4","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:44.873Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:44.873218494Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:44.902Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:44.902835995Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:44.930Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"d7cc3526-c48b-48c4-89b8-a27cdd47a232","traceId":"d7cc3526-c48b-48c4-89b8-a27cdd47a232","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:44.930Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:44.930630196Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:44.962Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"9abbae39-c122-4d37-9a22-37078dcc3a62","traceId":"9abbae39-c122-4d37-9a22-37078dcc3a62","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:36:44.963Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:36:44.963120498Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:36:44.963Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:44.963435998Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/82580a71-87be-43f9-9cdb-4ab62e759fd4/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:36:44.986Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:36:44.986515799Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:39:09.322Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"957391f1-49b6-4627-931c-141fb14447f8","traceId":"957391f1-49b6-4627-931c-141fb14447f8","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:39:09.322Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:39:09.322490127Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:39:09.354Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:39:09.354430263Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T05:40:46.824Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"fa09b077-0663-4299-9abb-e1764f8e520c","traceId":"fa09b077-0663-4299-9abb-e1764f8e520c","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T05:40:46.824Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T05:40:46.824843621Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T05:40:46.861Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T05:40:46.861143381Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/023d15f4-755c-4839-9763-359b9a115770/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:07:16.994Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"e02362f8-8a34-4479-b4d6-5b8f2f08d276","traceId":"e02362f8-8a34-4479-b4d6-5b8f2f08d276","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:07:17.048Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:17.048082151Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdCIsInNjb3BlcyI6WyJ
+--------------------------------------------------------------------------------
+2026-09-02T06:07:17.055Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:17.055880928Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 500 INTERNAL_SERVER_ERROR
+Headers           : [:status:"500", access-control-allow-credentials:"true", content-length:"86", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inlin
+--------------------------------------------------------------------------------
+2026-09-02T06:07:17.056Z WARN | Downstream 5xx (attempt 1/2), retrying: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-zw"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_
+--------------------------------------------------------------------------------
+2026-09-02T06:07:17.106Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:17.106517730Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdCIsInNjb3BlcyI6WyJ
+--------------------------------------------------------------------------------
+2026-09-02T06:07:17.115Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:17.115192016Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 500 INTERNAL_SERVER_ERROR
+Headers           : [:status:"500", access-control-allow-credentials:"true", content-length:"86", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inlin
+--------------------------------------------------------------------------------
+2026-09-02T06:07:17.115Z ERROR | Downstream 5xx (attempt 2/2), giving up: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-zx"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation
+--------------------------------------------------------------------------------
+2026-09-02T06:07:17.115Z ERROR | GET call failed, returning null. cause: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-zx"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_
+--------------------------------------------------------------------------------
+2026-09-02T06:07:19.217Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z","correlationId":"abba796e-f5d0-4241-b2e6-86c241de3113","traceId":"abba796e-f5d0-4241-b2e6-86c241de3113","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:07:19.218Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:19.218043938Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdCIsInNjb3BlcyI6WyJ
+--------------------------------------------------------------------------------
+2026-09-02T06:07:19.230Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:19.230385460Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z
+Method            : GET
+Status code       : 500 INTERNAL_SERVER_ERROR
+Headers           : [:status:"500", access-control-allow-credentials:"true", content-length:"86", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inlin
+--------------------------------------------------------------------------------
+2026-09-02T06:07:19.230Z WARN | Downstream 5xx (attempt 1/2), retrying: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-zy"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_
+--------------------------------------------------------------------------------
+2026-09-02T06:07:19.281Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:19.281094661Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdCIsInNjb3BlcyI6WyJ
+--------------------------------------------------------------------------------
+2026-09-02T06:07:19.288Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:19.288219632Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z
+Method            : GET
+Status code       : 500 INTERNAL_SERVER_ERROR
+Headers           : [:status:"500", access-control-allow-credentials:"true", content-length:"86", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inlin
+--------------------------------------------------------------------------------
+2026-09-02T06:07:19.288Z ERROR | Downstream 5xx (attempt 2/2), giving up: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-zz"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation
+--------------------------------------------------------------------------------
+2026-09-02T06:07:19.288Z ERROR | GET call failed, returning null. cause: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-zz"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_
+--------------------------------------------------------------------------------
+2026-09-02T06:07:21.964Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z","correlationId":"e52ed48d-36e7-441a-8bd2-cd0c4987dcfa","traceId":"e52ed48d-36e7-441a-8bd2-cd0c4987dcfa","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:07:21.964Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:21.964915978Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdCIsInNjb3BlcyI6WyJ
+--------------------------------------------------------------------------------
+2026-09-02T06:07:21.974Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:21.973970468Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z
+Method            : GET
+Status code       : 500 INTERNAL_SERVER_ERROR
+Headers           : [:status:"500", access-control-allow-credentials:"true", content-length:"87", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inlin
+--------------------------------------------------------------------------------
+2026-09-02T06:07:21.974Z WARN | Downstream 5xx (attempt 1/2), retrying: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-100"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation
+--------------------------------------------------------------------------------
+2026-09-02T06:07:22.024Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:22.024791769Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdCIsInNjb3BlcyI6WyJ
+--------------------------------------------------------------------------------
+2026-09-02T06:07:22.033Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:22.033431954Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z
+Method            : GET
+Status code       : 500 INTERNAL_SERVER_ERROR
+Headers           : [:status:"500", access-control-allow-credentials:"true", content-length:"87", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inlin
+--------------------------------------------------------------------------------
+2026-09-02T06:07:22.033Z ERROR | Downstream 5xx (attempt 2/2), giving up: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-101"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlatio
+--------------------------------------------------------------------------------
+2026-09-02T06:07:22.034Z ERROR | GET call failed, returning null. cause: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-101"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation
+--------------------------------------------------------------------------------
+2026-09-02T06:07:24.060Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z","correlationId":"2f6754ad-7b59-4993-a3f1-c7850712c996","traceId":"2f6754ad-7b59-4993-a3f1-c7850712c996","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:07:24.061Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:24.060972942Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdCIsInNjb3BlcyI6WyJ
+--------------------------------------------------------------------------------
+2026-09-02T06:07:24.069Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:24.069815029Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z
+Method            : GET
+Status code       : 500 INTERNAL_SERVER_ERROR
+Headers           : [:status:"500", access-control-allow-credentials:"true", content-length:"87", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inlin
+--------------------------------------------------------------------------------
+2026-09-02T06:07:24.070Z WARN | Downstream 5xx (attempt 1/2), retrying: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-102"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation
+--------------------------------------------------------------------------------
+2026-09-02T06:07:24.120Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:24.120538129Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdCIsInNjb3BlcyI6WyJ
+--------------------------------------------------------------------------------
+2026-09-02T06:07:24.128Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:24.128736309Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z
+Method            : GET
+Status code       : 500 INTERNAL_SERVER_ERROR
+Headers           : [:status:"500", access-control-allow-credentials:"true", content-length:"87", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inlin
+--------------------------------------------------------------------------------
+2026-09-02T06:07:24.129Z ERROR | Downstream 5xx (attempt 2/2), giving up: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-103"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlatio
+--------------------------------------------------------------------------------
+2026-09-02T06:07:24.129Z ERROR | GET call failed, returning null. cause: 500: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation_id":"req-103"}; nested-error: Downstream 500 for GET https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-04T18:30:00.000Z&to=2026-09-05T18:30:00.000Z — body: {"error":"INTERNAL_ERROR","message":"Internal server error","correlation
+--------------------------------------------------------------------------------
+2026-09-02T06:07:35.261Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"7e75af78-458b-4e78-92ff-2cb184b2f7e5","traceId":"7e75af78-458b-4e78-92ff-2cb184b2f7e5","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:07:35.261Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:35.261330004Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:07:35.300Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:35.300764088Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:07:38.538Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"1d322be8-0059-4785-87e4-686260e0f012","traceId":"1d322be8-0059-4785-87e4-686260e0f012","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:07:38.538Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:38.538960317Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:07:38.564Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:38.564294963Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:07:39.957Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"acad1bf9-26cf-43a5-9f1f-465c5d429d39","traceId":"acad1bf9-26cf-43a5-9f1f-465c5d429d39","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:07:39.957Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:39.957185298Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:07:40.200Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:40.200501759Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:07:54.103Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"c79470e9-f282-46a5-b01c-018c1be74962","traceId":"c79470e9-f282-46a5-b01c-018c1be74962","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:07:54.103Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:54.103851711Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:07:54.344Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:54.344645919Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:07:55.732Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"8373f08c-e1e9-4797-826e-7afc4a60e513","traceId":"8373f08c-e1e9-4797-826e-7afc4a60e513","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:07:55.732Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:07:55.732484918Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:07:55.968Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:07:55.968295877Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:29.079Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"fb97b6df-aa03-460f-9105-f478c8557b52","traceId":"fb97b6df-aa03-460f-9105-f478c8557b52","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:29.080Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:29.080026026Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:29.341Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:29.341069854Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:30.688Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"a1298c3d-799e-49c2-9536-da8a024e70d1","traceId":"a1298c3d-799e-49c2-9536-da8a024e70d1","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:30.688Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:30.688276883Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:30.716Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:30.716200442Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:44.898Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"5259256a-21f0-494e-be9c-da9c0be8f382","traceId":"5259256a-21f0-494e-be9c-da9c0be8f382","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:44.898Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:44.898882781Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:44.928Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:44.928236550Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:45.358Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"dd3309ea-4c24-431a-aac0-61de36dbbe29","traceId":"dd3309ea-4c24-431a-aac0-61de36dbbe29","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:45.358Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:45.358796504Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:45.368Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"fdeafd48-a3c2-49f9-b520-ce25a90f5e71","traceId":"fdeafd48-a3c2-49f9-b520-ce25a90f5e71","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:45.368Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:45.368172490Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:45.384Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:45.384881443Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:45.385Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:45.385157446Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:48.582Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"a41455fd-c79d-4cde-8245-40472c778830","traceId":"a41455fd-c79d-4cde-8245-40472c778830","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:48.582Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:48.582845766Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:48.604Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:48.603956359Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:48.976Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"3a483e86-63da-4b68-bd48-e0364bae3eb7","traceId":"3a483e86-63da-4b68-bd48-e0364bae3eb7","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:48.976Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:48.976742473Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:48.982Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"956b18c0-0ef4-4691-bb8e-a6cd0d205ee9","traceId":"956b18c0-0ef4-4691-bb8e-a6cd0d205ee9","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:48.982Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:48.982760028Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:49.000Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:49.000493091Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:49.000Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:49.000884594Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:50.001Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"4fac7889-9e87-46bb-8900-117d093b4b0f","traceId":"4fac7889-9e87-46bb-8900-117d093b4b0f","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:50.001Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:50.001940254Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:50.020Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:50.020825827Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:50.366Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"d43f231c-80a1-4607-8e16-85a65bc20021","traceId":"d43f231c-80a1-4607-8e16-85a65bc20021","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:50.366Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:50.366425387Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:50.384Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:50.384594053Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:50.399Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"63655c97-79d9-4db4-a9a1-3e296a02ec5f","traceId":"63655c97-79d9-4db4-a9a1-3e296a02ec5f","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:50.399Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:50.399716991Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:50.416Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:50.416275042Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:53.889Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"ec52709e-3521-4810-affb-04b1236dade8","traceId":"ec52709e-3521-4810-affb-04b1236dade8","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:53.889Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:53.889400054Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:53.908Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:53.908334226Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:54.229Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"36601996-85e5-4c3e-a7b0-48a0538af1ca","traceId":"36601996-85e5-4c3e-a7b0-48a0538af1ca","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:54.229Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:54.229264452Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:54.229Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"da847560-6cd9-4a43-9777-51a7fe41a768","traceId":"da847560-6cd9-4a43-9777-51a7fe41a768","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:54.230Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:54.229996358Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:54.248Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:54.248736229Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:54.248Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:54.248885031Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:58.640Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"442868c6-cdf8-42b3-bc95-a2bf9d8c29a2","traceId":"442868c6-cdf8-42b3-bc95-a2bf9d8c29a2","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:58.640Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:58.640551388Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:58.668Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:58.668226239Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:59.020Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"d8dcb6e5-ea52-4f30-ad99-8e2b99eeb959","traceId":"d8dcb6e5-ea52-4f30-ad99-8e2b99eeb959","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:59.020Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:59.020557139Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:59.022Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"821bb969-6ddc-41db-90a9-b372f5d16e0e","traceId":"821bb969-6ddc-41db-90a9-b372f5d16e0e","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T06:08:59.022Z INFO | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-02T06:08:59.022713659Z
+Request URL   : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method        : GET
+Headers       : [Content-Type:"application/json", Authorization:"Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OGIzZTQxZS04MmQ5LTQ2ZWItYTlmNy0zYmNmMWQ2ZWFhNDkiLCJyb2xlIjoicGFydG5lciIsImNsaWVudF9pZCI6InBrX3Bvc3RtYW5fdGVzdC
+--------------------------------------------------------------------------------
+2026-09-02T06:08:59.044Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:59.044710358Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T06:08:59.045Z INFO | 
+<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+Response Time  : 2026-09-02T06:08:59.045025761Z
+Response for URI  : https://oncare.staging.onsurity.org/v1/partner/doctors/082f2706-65a5-42a1-a10e-e17a0ac317e2/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z
+Method            : GET
+Status code       : 200 OK
+Headers           : [:status:"200", access-control-allow-credentials:"true", content-security-policy:"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data
+--------------------------------------------------------------------------------
+2026-09-02T10:22:27.365Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"e468af79-8ce2-4fba-8765-f518a2607c37","traceId":"e468af79-8ce2-4fba-8765-f518a2607c37","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:29.386Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"e468af79-8ce2-4fba-8765-f518a2607c37","traceId":"e468af79-8ce2-4fba-8765-f518a2607c37","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:33.397Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"e468af79-8ce2-4fba-8765-f518a2607c37","traceId":"e468af79-8ce2-4fba-8765-f518a2607c37","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:33.408Z ERROR | Provider error: provider=ONCARE category=SERVER_ERROR message=slots call to https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z failed: I/O error on POST request for "https://oncare.staging.onsurity.org/v1/auth/token": (certificate_expired) PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed","correlationId":"e468af79-8ce2-4fba-8765-f518a2607c37","traceId":"e468af79-8ce2-4fba-8765-f518a2607c37","spanId":"",
+--------------------------------------------------------------------------------
+2026-09-02T10:22:34.618Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"1638d213-0b30-4eb0-b6f2-537e0b2f15d2","traceId":"1638d213-0b30-4eb0-b6f2-537e0b2f15d2","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:35.088Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z","correlationId":"e7f64e15-dd38-4a0c-bbd8-e945f8f0fdeb","traceId":"e7f64e15-dd38-4a0c-bbd8-e945f8f0fdeb","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:36.627Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"1638d213-0b30-4eb0-b6f2-537e0b2f15d2","traceId":"1638d213-0b30-4eb0-b6f2-537e0b2f15d2","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:37.098Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z","correlationId":"e7f64e15-dd38-4a0c-bbd8-e945f8f0fdeb","traceId":"e7f64e15-dd38-4a0c-bbd8-e945f8f0fdeb","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:40.637Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"1638d213-0b30-4eb0-b6f2-537e0b2f15d2","traceId":"1638d213-0b30-4eb0-b6f2-537e0b2f15d2","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:40.645Z ERROR | Provider error: provider=ONCARE category=SERVER_ERROR message=slots call to https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z failed: I/O error on POST request for "https://oncare.staging.onsurity.org/v1/auth/token": (certificate_expired) PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed","correlationId":"1638d213-0b30-4eb0-b6f2-537e0b2f15d2","traceId":"1638d213-0b30-4eb0-b6f2-537e0b2f15d2","spanId":"",
+--------------------------------------------------------------------------------
+2026-09-02T10:22:41.107Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z","correlationId":"e7f64e15-dd38-4a0c-bbd8-e945f8f0fdeb","traceId":"e7f64e15-dd38-4a0c-bbd8-e945f8f0fdeb","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:41.115Z ERROR | Provider error: provider=ONCARE category=SERVER_ERROR message=slots call to https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z failed: I/O error on POST request for "https://oncare.staging.onsurity.org/v1/auth/token": (certificate_expired) PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed","correlationId":"e7f64e15-dd38-4a0c-bbd8-e945f8f0fdeb","traceId":"e7f64e15-dd38-4a0c-bbd8-e945f8f0fdeb","spanId":"",
+--------------------------------------------------------------------------------
+2026-09-02T10:22:42.836Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z","correlationId":"5fb2605b-1a75-46aa-b623-949893e30aa4","traceId":"5fb2605b-1a75-46aa-b623-949893e30aa4","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:44.845Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z","correlationId":"5fb2605b-1a75-46aa-b623-949893e30aa4","traceId":"5fb2605b-1a75-46aa-b623-949893e30aa4","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:48.854Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z","correlationId":"5fb2605b-1a75-46aa-b623-949893e30aa4","traceId":"5fb2605b-1a75-46aa-b623-949893e30aa4","spanId":"","parentSpanId":"","userId":"662764a3317f5bba50938a57","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:22:48.862Z ERROR | Provider error: provider=ONCARE category=SERVER_ERROR message=slots call to https://oncare.staging.onsurity.org/v1/partner/doctors/d1beaf7b-a7c2-4405-ad7d-e207e2dd9c08/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z failed: I/O error on POST request for "https://oncare.staging.onsurity.org/v1/auth/token": (certificate_expired) PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed","correlationId":"5fb2605b-1a75-46aa-b623-949893e30aa4","traceId":"5fb2605b-1a75-46aa-b623-949893e30aa4","spanId":"",
+--------------------------------------------------------------------------------
+2026-09-02T10:44:44.459Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"d381b212-9c83-4d2e-8cd5-73ab75454260","traceId":"d381b212-9c83-4d2e-8cd5-73ab75454260","spanId":"","parentSpanId":"","userId":"671617ec7419dd001de985c1","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:44:45.569Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z","correlationId":"c5cd87bb-4a30-4db2-8c7a-e621df0e24de","traceId":"c5cd87bb-4a30-4db2-8c7a-e621df0e24de","spanId":"","parentSpanId":"","userId":"671617ec7419dd001de985c1","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:44:46.471Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"d381b212-9c83-4d2e-8cd5-73ab75454260","traceId":"d381b212-9c83-4d2e-8cd5-73ab75454260","spanId":"","parentSpanId":"","userId":"671617ec7419dd001de985c1","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:44:47.249Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z","correlationId":"6f74343d-2327-4bbe-b3ea-6f12abcfcef7","traceId":"6f74343d-2327-4bbe-b3ea-6f12abcfcef7","spanId":"","parentSpanId":"","userId":"671617ec7419dd001de985c1","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:44:47.576Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z","correlationId":"c5cd87bb-4a30-4db2-8c7a-e621df0e24de","traceId":"c5cd87bb-4a30-4db2-8c7a-e621df0e24de","spanId":"","parentSpanId":"","userId":"671617ec7419dd001de985c1","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:44:49.255Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z","correlationId":"6f74343d-2327-4bbe-b3ea-6f12abcfcef7","traceId":"6f74343d-2327-4bbe-b3ea-6f12abcfcef7","spanId":"","parentSpanId":"","userId":"671617ec7419dd001de985c1","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:44:50.479Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z","correlationId":"d381b212-9c83-4d2e-8cd5-73ab75454260","traceId":"d381b212-9c83-4d2e-8cd5-73ab75454260","spanId":"","parentSpanId":"","userId":"671617ec7419dd001de985c1","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:44:50.490Z ERROR | Provider error: provider=ONCARE category=SERVER_ERROR message=slots call to https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-01T18:30:00.000Z&to=2026-09-02T18:30:00.000Z failed: I/O error on POST request for "https://oncare.staging.onsurity.org/v1/auth/token": (certificate_expired) PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed","correlationId":"d381b212-9c83-4d2e-8cd5-73ab75454260","traceId":"d381b212-9c83-4d2e-8cd5-73ab75454260","spanId":"","parentSpanId":""
+--------------------------------------------------------------------------------
+2026-09-02T10:44:51.584Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z","correlationId":"c5cd87bb-4a30-4db2-8c7a-e621df0e24de","traceId":"c5cd87bb-4a30-4db2-8c7a-e621df0e24de","spanId":"","parentSpanId":"","userId":"671617ec7419dd001de985c1","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:44:51.592Z ERROR | Provider error: provider=ONCARE category=SERVER_ERROR message=slots call to https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-03T18:30:00.000Z&to=2026-09-04T18:30:00.000Z failed: I/O error on POST request for "https://oncare.staging.onsurity.org/v1/auth/token": (certificate_expired) PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed","correlationId":"c5cd87bb-4a30-4db2-8c7a-e621df0e24de","traceId":"c5cd87bb-4a30-4db2-8c7a-e621df0e24de","spanId":"","parentSpanId":""
+--------------------------------------------------------------------------------
+2026-09-02T10:44:53.264Z INFO | OncareGateway.getSlots - calling Oncare slots url=https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z","correlationId":"6f74343d-2327-4bbe-b3ea-6f12abcfcef7","traceId":"6f74343d-2327-4bbe-b3ea-6f12abcfcef7","spanId":"","parentSpanId":"","userId":"671617ec7419dd001de985c1","requestId":"","duration":"","http":null,"context":null,"pm":{"hostname":"0b9286f66072","pid":"1","platform":"android"},"lib_ver":"0.1.0"}
+--------------------------------------------------------------------------------
+2026-09-02T10:44:53.272Z ERROR | Provider error: provider=ONCARE category=SERVER_ERROR message=slots call to https://oncare.staging.onsurity.org/v1/partner/doctors/test-vendor-gp-0002/slots?from=2026-09-02T18:30:00.000Z&to=2026-09-03T18:30:00.000Z failed: I/O error on POST request for "https://oncare.staging.onsurity.org/v1/auth/token": (certificate_expired) PKIX path validation failed: java.security.cert.CertPathValidatorException: validity check failed","correlationId":"6f74343d-2327-4bbe-b3ea-6f12abcfcef7","traceId":"6f74343d-2327-4bbe-b3ea-6f12abcfcef7","spanId":"","parentSpanId":""
+--------------------------------------------------------------------------------
+first circuit-open log in window: 2026-09-02T10:44:51.319Z

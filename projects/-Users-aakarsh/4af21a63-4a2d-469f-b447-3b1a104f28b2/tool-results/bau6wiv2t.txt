@@ -1,0 +1,341 @@
+2026-09-07T10:43:44.172Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/symptoms
+2026-09-07T10:43:44.172Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/specialties
+2026-09-07T10:43:44.172Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/partners
+2026-09-07T10:43:44.183Z | 662764a3 | Outgoing Response | status=200 | duration=12ms
+2026-09-07T10:43:44.192Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/cart/booking-summary
+2026-09-07T10:43:44.194Z | 662764a3 | getBookingSummary - Received request for userId: 662764a3317f5bba50938a57, lite: true
+2026-09-07T10:43:44.194Z | 662764a3 | getLightBookingSummary - Fetching light cart summary for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:44.195Z | 662764a3 | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-07T10:43:44.195175297Z
+Request URL   : https://cart.qa.o
+2026-09-07T10:43:44.207Z | 662764a3 | Outgoing Response | status=200 | duration=36ms
+2026-09-07T10:43:44.207Z | 662764a3 | Outgoing Response | status=200 | duration=36ms
+2026-09-07T10:43:44.214Z | 662764a3 | getProfile - Fetching profile for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:44.216Z | 662764a3 | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-07T10:43:44.215985593Z
+Request URL   : https://identity.
+2026-09-07T10:43:44.235Z | 662764a3 | getProfile - Identity profile response received - userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:44.247Z | 662764a3 | Outgoing Response | status=200 | duration=55ms
+2026-09-07T10:43:47.456Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/filters/filter-page
+2026-09-07T10:43:47.456Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/doctors/filter
+2026-09-07T10:43:47.459Z | 662764a3 | parseUserLocation - X-User-Location header '12.965513346396552,77.66951953992248' - providerId: 662764a3317f5bba50938a57
+2026-09-07T10:43:47.459Z | 662764a3 | Request received to filter doctors with criteria: com.onsurity.consultation.dto.DoctorListingFilterRequest@1ed2fff9
+2026-09-07T10:43:47.471Z | 662764a3 | Doctors from ES - size: 2
+2026-09-07T10:43:47.473Z | 662764a3 | Outgoing Response | status=200 | duration=17ms
+2026-09-07T10:43:47.474Z | 662764a3 | getProfile - Fetching profile for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:47.476Z | 662764a3 | getProfile - Cache hit for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:47.476Z | 662764a3 | calculateAge - dob: 13/05/1993, age: 33
+2026-09-07T10:43:47.476Z | 662764a3 | Calling eligibility check API: url=https://wallet.qa.onsurity.org/api/v1/wallets/check-member-eligibility userId=662764a3317f5bba50938a57
+2026-09-07T10:43:47.541Z | 662764a3 | Eligibility check API returned null response for userId=662764a3317f5bba50938a57
+2026-09-07T10:43:47.542Z | 662764a3 | Outgoing Response | status=200 | duration=86ms
+2026-09-07T10:43:49.159Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/doctors/6a9010070f63ce44443b9b7a/provider/6a1d3bb4c5f18576b300b016
+2026-09-07T10:43:49.161Z | 662764a3 | Request received to fetch doctor profile - doctorId: 6a9010070f63ce44443b9b7a, providerId: 6a1d3bb4c5f18576b300b016, mode: ONLINE, userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:49.161Z | 662764a3 | getDoctorProfile - skuId: 6a9010070f63ce44443b9b7a, providerId: 6a1d3bb4c5f18576b300b016, mode: ONLINE, userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:49.161Z | 662764a3 | Fetching catalog doctor profile from Global SKU: https://catalog.qa.onsurity.org/api/v1/doctors/6a9010070f63ce44443b9b7a/profile
+2026-09-07T10:43:49.202Z | 662764a3 | getDoctorProfile - Catalog profile fetched successfully - skuId: 6a9010070f63ce44443b9b7a
+2026-09-07T10:43:49.202Z | 662764a3 | parseUserLocation - X-User-Location header '12.965513346396552,77.66951953992248' - providerId: 6a9010070f63ce44443b9b7a
+2026-09-07T10:43:49.202Z | 662764a3 | getDoctorProfile - mode: ONLINE, isOnline: true, providerId: 6a1d3bb4c5f18576b300b016 - skuId: 6a9010070f63ce44443b9b7a
+2026-09-07T10:43:49.207Z | 662764a3 | getDoctorProfile - nextAvailableSlot: null - skuId: 6a9010070f63ce44443b9b7a
+2026-09-07T10:43:49.207Z | 662764a3 | getProfile - Fetching profile for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:49.209Z | 662764a3 | getProfile - Cache hit for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:49.209Z | 662764a3 | calculateAge - dob: 13/05/1993, age: 33
+2026-09-07T10:43:49.209Z | 662764a3 | Calling eligibility check API: url=https://wallet.qa.onsurity.org/api/v1/wallets/check-member-eligibility userId=662764a3317f5bba50938a57
+2026-09-07T10:43:49.266Z | 662764a3 | Eligibility check API returned null response for userId=662764a3317f5bba50938a57
+2026-09-07T10:43:49.266Z | 662764a3 | resolveWalletApplicable - eligibility response missing data - doctorId: 6a9010070f63ce44443b9b77
+2026-09-07T10:43:49.266Z | 662764a3 | getDoctorProfile - walletApplicable: false - skuId: 6a9010070f63ce44443b9b7a
+2026-09-07T10:43:49.266Z | 662764a3 | mapToDoctorProfile - doctorId: 6a9010070f63ce44443b9b77, providerId: 6a1d3bb4c5f18576b300b016, isOnline: true
+2026-09-07T10:43:49.266Z | 662764a3 | mapToDoctorProfile - onlineAvailable: true - doctorId: 6a9010070f63ce44443b9b77
+2026-09-07T10:43:49.266Z | 662764a3 | mapToDoctorProfile - showOnlineConsultation: true, consultationFee: 400, mrp: 600 - doctorId: 6a9010070f63ce44443b9b77
+2026-09-07T10:43:49.266Z | 662764a3 | calculateDistance - User coords: [12.965513346396552, 77.66951953992248], Provider coords: [12.9116, 77.6474] - providerId: 6a1d3bb4c5f18576b300b016
+2026-09-07T10:43:49.266Z | 662764a3 | calculateDistance - Calculated distance: 6.456389292094443 km - providerId: 6a1d3bb4c5f18576b300b016
+2026-09-07T10:43:49.266Z | 662764a3 | mapToDoctorProfile - mapped 1 clinic providers, selected providerId: 6a1d3bb4c5f18576b300b016 first - doctorId: 6a9010070f63ce44443b9b77
+2026-09-07T10:43:49.266Z | 662764a3 | calculateDistance - User coords: [12.965513346396552, 77.66951953992248], Provider coords: [12.9116, 77.6474] - providerId: 6a1d3bb4c5f18576b300b016
+2026-09-07T10:43:49.266Z | 662764a3 | calculateDistance - Calculated distance: 6.456389292094443 km - providerId: 6a1d3bb4c5f18576b300b016
+2026-09-07T10:43:49.266Z | 662764a3 | mapToDoctorProfile - location resolved for requested providerId: 6a1d3bb4c5f18576b300b016 (matched: true, used providerId: 6a1d3bb4c5f18576b300b016), distance: 6.5 km - d
+2026-09-07T10:43:49.267Z | 662764a3 | Outgoing Response | status=200 | duration=108ms
+2026-09-07T10:43:49.547Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/members
+2026-09-07T10:43:49.548Z | 662764a3 | getEligibleMembers - Request received - userId: 662764a3317f5bba50938a57, specialityId: 69e22ce2f1c7e77d8b87d4ad
+2026-09-07T10:43:49.548Z | 662764a3 | getEligibleMembers - START - userId: 662764a3317f5bba50938a57, specialityId: 69e22ce2f1c7e77d8b87d4ad
+2026-09-07T10:43:49.548Z | 662764a3 | getSpecialtyById - looking up skuId: 69e22ce2f1c7e77d8b87d4ad
+2026-09-07T10:43:49.550Z | 662764a3 | getSpecialtyById - searching in specialty list of size: 24
+2026-09-07T10:43:49.550Z | 662764a3 | getSpecialtyById - matched specialty: id=69e22ce2f1c7e77d8b87d4ad, name=Dermatologist, gender=ALL
+2026-09-07T10:43:49.550Z | 662764a3 | getEligibleMembers - allowedGender=ALL for specialityId=69e22ce2f1c7e77d8b87d4ad and userId=662764a3317f5bba50938a57
+2026-09-07T10:43:49.550Z | 662764a3 | getProfile - Fetching profile for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:49.551Z | 662764a3 | getProfile - Cache hit for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:49.551Z | 662764a3 | getEligibleMembers - profile fetched - id=2c94270c-6113-49e6-8537-141cb8200f77, name=Wellness member test, gender=Female, dependentsCount=31
+2026-09-07T10:43:49.551Z | 662764a3 | getMemberIdsInCartForSpeciality -  userId = 662764a3317f5bba50938a57, specialityId = 69e22ce2f1c7e77d8b87d4ad, productType = Doctor
+2026-09-07T10:43:49.552Z | 662764a3 | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-07T10:43:49.552297958Z
+Request URL   : https://cart.qa.o
+2026-09-07T10:43:49.560Z | 662764a3 | getEligibleMembers - blockedMemberIds (already in cart for specialityId=69e22ce2f1c7e77d8b87d4ad): []
+2026-09-07T10:43:49.560Z | 662764a3 | toMemberDTO - START - id=2c94270c-6113-49e6-8537-141cb8200f77, name=Wellness member test, dob=13/05/1993, gender=Female, relation=Self, active=true, allowedGender=ALL
+2026-09-07T10:43:49.560Z | 662764a3 | calculateAge - dob: 13/05/1993, age: 33
+2026-09-07T10:43:49.560Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.560Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.560Z | 662764a3 | toMemberDTO - id=2c94270c-6113-49e6-8537-141cb8200f77 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.560Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=2c94270c-6113-49e6-8537-141cb8200f77, name=Wellness member test, age=33, gender=Female, relation=Self, active=true
+2026-09-07T10:43:49.560Z | 662764a3 | getEligibleMembers - processing 31 dependents
+2026-09-07T10:43:49.560Z | 662764a3 | getEligibleMembers - dependent id=01300308-816a-4951-b86c-7c37a0427d29, name=test , status=null, derivedActive=false
+2026-09-07T10:43:49.560Z | 662764a3 | toMemberDTO - START - id=01300308-816a-4951-b86c-7c37a0427d29, name=test , dob=16/04/1991, gender=Female, relation=Mother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.560Z | 662764a3 | calculateAge - dob: 16/04/1991, age: 35
+2026-09-07T10:43:49.560Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.560Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.560Z | 662764a3 | toMemberDTO - id=01300308-816a-4951-b86c-7c37a0427d29 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.560Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=01300308-816a-4951-b86c-7c37a0427d29, name=test , age=35, gender=Female, relation=Mother, active=false, disabled=f
+2026-09-07T10:43:49.560Z | 662764a3 | getEligibleMembers - dependent id=085e4608-6b77-4b15-ba96-00177af6e959, name=gairav, status=null, derivedActive=false
+2026-09-07T10:43:49.560Z | 662764a3 | toMemberDTO - START - id=085e4608-6b77-4b15-ba96-00177af6e959, name=gairav, dob=13/05/1999, gender=Male, relation=Father, active=false, allowedGender=ALL
+2026-09-07T10:43:49.560Z | 662764a3 | calculateAge - dob: 13/05/1999, age: 27
+2026-09-07T10:43:49.560Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.560Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.560Z | 662764a3 | toMemberDTO - id=085e4608-6b77-4b15-ba96-00177af6e959 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.560Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=085e4608-6b77-4b15-ba96-00177af6e959, name=gairav, age=27, gender=Male, relation=Father, active=false, disabled=fa
+2026-09-07T10:43:49.561Z | 662764a3 | getEligibleMembers - dependent id=0f176fa7-b3d5-4a9d-a49e-298e3559632d, name=alpha, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - START - id=0f176fa7-b3d5-4a9d-a49e-298e3559632d, name=alpha, dob=10/10/1993, gender=Male, relation=Other, active=false, allowedGender=ALL
+2026-09-07T10:43:49.561Z | 662764a3 | calculateAge - dob: 10/10/1993, age: 32
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - id=0f176fa7-b3d5-4a9d-a49e-298e3559632d genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=0f176fa7-b3d5-4a9d-a49e-298e3559632d, name=alpha, age=32, gender=Male, relation=Other, active=false, disabled=fals
+2026-09-07T10:43:49.561Z | 662764a3 | getEligibleMembers - dependent id=13d4635a-3708-4225-b583-89f5a476acc1, name=vishnu, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - START - id=13d4635a-3708-4225-b583-89f5a476acc1, name=vishnu, dob=16/09/1995, gender=Male, relation=Brother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.561Z | 662764a3 | calculateAge - dob: 16/09/1995, age: 30
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - id=13d4635a-3708-4225-b583-89f5a476acc1 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=13d4635a-3708-4225-b583-89f5a476acc1, name=vishnu, age=30, gender=Male, relation=Brother, active=false, disabled=f
+2026-09-07T10:43:49.561Z | 662764a3 | getEligibleMembers - dependent id=19805746-4ef1-405e-9dcc-3e794a0c1884, name=Vedant, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - START - id=19805746-4ef1-405e-9dcc-3e794a0c1884, name=Vedant, dob=09/10/1994, gender=Male, relation=Son, active=false, allowedGender=ALL
+2026-09-07T10:43:49.561Z | 662764a3 | calculateAge - dob: 09/10/1994, age: 31
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - id=19805746-4ef1-405e-9dcc-3e794a0c1884 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=19805746-4ef1-405e-9dcc-3e794a0c1884, name=Vedant, age=31, gender=Male, relation=Son, active=false, disabled=false
+2026-09-07T10:43:49.561Z | 662764a3 | getEligibleMembers - dependent id=23500a9a-87cc-4380-be34-e9f23240b059, name=cult external user, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - START - id=23500a9a-87cc-4380-be34-e9f23240b059, name=cult external user, dob=08/12/1992, gender=Female, relation=Other, active=false, allowedGender=ALL
+2026-09-07T10:43:49.561Z | 662764a3 | calculateAge - dob: 08/12/1992, age: 33
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - id=23500a9a-87cc-4380-be34-e9f23240b059 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=23500a9a-87cc-4380-be34-e9f23240b059, name=cult external user, age=33, gender=Female, relation=Other, active=false
+2026-09-07T10:43:49.561Z | 662764a3 | getEligibleMembers - dependent id=33a89a1a-9b1e-42c4-bbef-7842f4b5022c, name=geetanjali, status=null, derivedActive=false
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - START - id=33a89a1a-9b1e-42c4-bbef-7842f4b5022c, name=geetanjali, dob=08/04/1999, gender=Male, relation=Brother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.561Z | 662764a3 | calculateAge - dob: 08/04/1999, age: 27
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - id=33a89a1a-9b1e-42c4-bbef-7842f4b5022c genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=33a89a1a-9b1e-42c4-bbef-7842f4b5022c, name=geetanjali, age=27, gender=Male, relation=Brother, active=false, disabl
+2026-09-07T10:43:49.561Z | 662764a3 | getEligibleMembers - dependent id=39e7e329-bd01-4a90-9f2c-de39a7fb4b83, name=newMember, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - START - id=39e7e329-bd01-4a90-9f2c-de39a7fb4b83, name=newMember, dob=16/04/1994, gender=Female, relation=Wife, active=false, allowedGender=ALL
+2026-09-07T10:43:49.561Z | 662764a3 | calculateAge - dob: 16/04/1994, age: 32
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - id=39e7e329-bd01-4a90-9f2c-de39a7fb4b83 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=39e7e329-bd01-4a90-9f2c-de39a7fb4b83, name=newMember, age=32, gender=Female, relation=Wife, active=false, disabled
+2026-09-07T10:43:49.561Z | 662764a3 | getEligibleMembers - dependent id=4b7930ed-00f2-421a-9e90-7cbfc789752f, name=demo, status=null, derivedActive=false
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - START - id=4b7930ed-00f2-421a-9e90-7cbfc789752f, name=demo, dob=19/05/1995, gender=Female, relation=Mother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.561Z | 662764a3 | calculateAge - dob: 19/05/1995, age: 31
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - id=4b7930ed-00f2-421a-9e90-7cbfc789752f genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=4b7930ed-00f2-421a-9e90-7cbfc789752f, name=demo, age=31, gender=Female, relation=Mother, active=false, disabled=fa
+2026-09-07T10:43:49.561Z | 662764a3 | getEligibleMembers - dependent id=4ba31541-2fcc-4a62-86c5-e3178f12e306, name=        , status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - START - id=4ba31541-2fcc-4a62-86c5-e3178f12e306, name=        , dob=08/12/1994, gender=Female, relation=Mother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.561Z | 662764a3 | calculateAge - dob: 08/12/1994, age: 31
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - id=4ba31541-2fcc-4a62-86c5-e3178f12e306 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=4ba31541-2fcc-4a62-86c5-e3178f12e306, name=        , age=31, gender=Female, relation=Mother, active=false, disable
+2026-09-07T10:43:49.561Z | 662764a3 | getEligibleMembers - dependent id=58e10086-0fb2-44bf-b56e-48a059efbe57, name=Sam Winchester, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - START - id=58e10086-0fb2-44bf-b56e-48a059efbe57, name=Sam Winchester, dob=10/10/2020, gender=Male, relation=Wife, active=false, allowedGender=ALL
+2026-09-07T10:43:49.561Z | 662764a3 | calculateAge - dob: 10/10/2020, age: 5
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.561Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - id=58e10086-0fb2-44bf-b56e-48a059efbe57 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=58e10086-0fb2-44bf-b56e-48a059efbe57, name=Sam Winchester, age=5, gender=Male, relation=Wife, active=false, disabl
+2026-09-07T10:43:49.561Z | 662764a3 | getEligibleMembers - dependent id=58fc2e66-6cb7-4064-bfad-2622440d4f7c, name=shreyas, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.561Z | 662764a3 | toMemberDTO - START - id=58fc2e66-6cb7-4064-bfad-2622440d4f7c, name=shreyas, dob=2009-01-06, gender=Male, relation=Son, active=false, allowedGender=ALL
+2026-09-07T10:43:49.562Z | 662764a3 | calculateAge - dob: 2009-01-06, age: 17
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - id=58fc2e66-6cb7-4064-bfad-2622440d4f7c genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=58fc2e66-6cb7-4064-bfad-2622440d4f7c, name=shreyas, age=17, gender=Male, relation=Son, active=false, disabled=fals
+2026-09-07T10:43:49.562Z | 662764a3 | getEligibleMembers - dependent id=640175bf-e8b3-47a2-a4b5-71221880ca80, name=testtt, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - START - id=640175bf-e8b3-47a2-a4b5-71221880ca80, name=testtt, dob=08/12/1991, gender=Female, relation=Husband, active=false, allowedGender=ALL
+2026-09-07T10:43:49.562Z | 662764a3 | calculateAge - dob: 08/12/1991, age: 34
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - id=640175bf-e8b3-47a2-a4b5-71221880ca80 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=640175bf-e8b3-47a2-a4b5-71221880ca80, name=testtt, age=34, gender=Female, relation=Husband, active=false, disabled
+2026-09-07T10:43:49.562Z | 662764a3 | getEligibleMembers - dependent id=65a44c57-d191-4d7a-801e-d7c21ba9ad70, name=Altryx, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - START - id=65a44c57-d191-4d7a-801e-d7c21ba9ad70, name=Altryx, dob=2025-12-01, gender=Female, relation=Wife, active=false, allowedGender=ALL
+2026-09-07T10:43:49.562Z | 662764a3 | calculateAge - dob: 2025-12-01, age: 0
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - id=65a44c57-d191-4d7a-801e-d7c21ba9ad70 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=65a44c57-d191-4d7a-801e-d7c21ba9ad70, name=Altryx, age=0, gender=Female, relation=Wife, active=false, disabled=fal
+2026-09-07T10:43:49.562Z | 662764a3 | getEligibleMembers - dependent id=662c2fe2-6c05-41eb-8fb0-0d8568e1ef79, name=Mamatha, status=null, derivedActive=false
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - START - id=662c2fe2-6c05-41eb-8fb0-0d8568e1ef79, name=Mamatha, dob=16/07/1970, gender=Female, relation=Mother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.562Z | 662764a3 | calculateAge - dob: 16/07/1970, age: 56
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - id=662c2fe2-6c05-41eb-8fb0-0d8568e1ef79 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=662c2fe2-6c05-41eb-8fb0-0d8568e1ef79, name=Mamatha, age=56, gender=Female, relation=Mother, active=false, disabled
+2026-09-07T10:43:49.562Z | 662764a3 | getEligibleMembers - dependent id=67758d65-ed81-4c78-8ffe-463d65fe85b5, name=Anoop T Unnikrishnan, status=null, derivedActive=false
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - START - id=67758d65-ed81-4c78-8ffe-463d65fe85b5, name=Anoop T Unnikrishnan, dob=04/03/1988, gender=Male, relation=Brother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.562Z | 662764a3 | calculateAge - dob: 04/03/1988, age: 38
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - id=67758d65-ed81-4c78-8ffe-463d65fe85b5 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=67758d65-ed81-4c78-8ffe-463d65fe85b5, name=Anoop T Unnikrishnan, age=38, gender=Male, relation=Brother, active=fal
+2026-09-07T10:43:49.562Z | 662764a3 | getEligibleMembers - dependent id=67bf6507-f663-4c95-b3b3-ca88dd3a0d26, name=Anoop T Unnikrishnan , status=null, derivedActive=false
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - START - id=67bf6507-f663-4c95-b3b3-ca88dd3a0d26, name=Anoop T Unnikrishnan , dob=04/01/1988, gender=Male, relation=Brother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.562Z | 662764a3 | calculateAge - dob: 04/01/1988, age: 38
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - id=67bf6507-f663-4c95-b3b3-ca88dd3a0d26 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=67bf6507-f663-4c95-b3b3-ca88dd3a0d26, name=Anoop T Unnikrishnan , age=38, gender=Male, relation=Brother, active=fa
+2026-09-07T10:43:49.562Z | 662764a3 | getEligibleMembers - dependent id=74269ced-5c75-4d7c-ae3d-d27b9cae75d6, name=cult external member, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - START - id=74269ced-5c75-4d7c-ae3d-d27b9cae75d6, name=cult external member, dob=08/12/1992, gender=Male, relation=Brother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.562Z | 662764a3 | calculateAge - dob: 08/12/1992, age: 33
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - id=74269ced-5c75-4d7c-ae3d-d27b9cae75d6 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=74269ced-5c75-4d7c-ae3d-d27b9cae75d6, name=cult external member, age=33, gender=Male, relation=Brother, active=fal
+2026-09-07T10:43:49.562Z | 662764a3 | getEligibleMembers - dependent id=779820ad-a57d-4089-a782-885fb21c5650, name=bwrewr, status=null, derivedActive=false
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - START - id=779820ad-a57d-4089-a782-885fb21c5650, name=bwrewr, dob=06/05/1999, gender=Female, relation=Mother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.562Z | 662764a3 | calculateAge - dob: 06/05/1999, age: 27
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - id=779820ad-a57d-4089-a782-885fb21c5650 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=779820ad-a57d-4089-a782-885fb21c5650, name=bwrewr, age=27, gender=Female, relation=Mother, active=false, disabled=
+2026-09-07T10:43:49.562Z | 662764a3 | getEligibleMembers - dependent id=a113b44a-081c-499d-8f6d-46a916e96f5c, name=samved, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - START - id=a113b44a-081c-499d-8f6d-46a916e96f5c, name=samved, dob=12/12/2020, gender=Male, relation=Son, active=false, allowedGender=ALL
+2026-09-07T10:43:49.562Z | 662764a3 | calculateAge - dob: 12/12/2020, age: 5
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - id=a113b44a-081c-499d-8f6d-46a916e96f5c genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=a113b44a-081c-499d-8f6d-46a916e96f5c, name=samved, age=5, gender=Male, relation=Son, active=false, disabled=false,
+2026-09-07T10:43:49.562Z | 662764a3 | getEligibleMembers - dependent id=b2bb1292-f428-4378-a121-7e2054747ec7, name=Anoop T Unnikrishnan , status=null, derivedActive=false
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - START - id=b2bb1292-f428-4378-a121-7e2054747ec7, name=Anoop T Unnikrishnan , dob=04/03/1988, gender=Male, relation=Brother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.562Z | 662764a3 | calculateAge - dob: 04/03/1988, age: 38
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.562Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.562Z | 662764a3 | toMemberDTO - id=b2bb1292-f428-4378-a121-7e2054747ec7 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=b2bb1292-f428-4378-a121-7e2054747ec7, name=Anoop T Unnikrishnan , age=38, gender=Male, relation=Brother, active=fa
+2026-09-07T10:43:49.563Z | 662764a3 | getEligibleMembers - dependent id=bb260cc1-6638-4725-8b68-45c1813dff9c, name=Sammano, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - START - id=bb260cc1-6638-4725-8b68-45c1813dff9c, name=Sammano, dob=2015-02-13, gender=Male, relation=Son, active=false, allowedGender=ALL
+2026-09-07T10:43:49.563Z | 662764a3 | calculateAge - dob: 2015-02-13, age: 11
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - id=bb260cc1-6638-4725-8b68-45c1813dff9c genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=bb260cc1-6638-4725-8b68-45c1813dff9c, name=Sammano, age=11, gender=Male, relation=Son, active=false, disabled=fals
+2026-09-07T10:43:49.563Z | 662764a3 | getEligibleMembers - dependent id=c7616f9d-cd79-408a-8597-eb1b88b455d2, name=geetanjali, status=null, derivedActive=false
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - START - id=c7616f9d-cd79-408a-8597-eb1b88b455d2, name=geetanjali, dob=16/07/1992, gender=Female, relation=Daughter, active=false, allowedGender=ALL
+2026-09-07T10:43:49.563Z | 662764a3 | calculateAge - dob: 16/07/1992, age: 34
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - id=c7616f9d-cd79-408a-8597-eb1b88b455d2 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=c7616f9d-cd79-408a-8597-eb1b88b455d2, name=geetanjali, age=34, gender=Female, relation=Daughter, active=false, dis
+2026-09-07T10:43:49.563Z | 662764a3 | getEligibleMembers - dependent id=d69b56f2-a9ab-4b6b-800e-9bcf4a0f2eab, name=geetanjali, status=null, derivedActive=false
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - START - id=d69b56f2-a9ab-4b6b-800e-9bcf4a0f2eab, name=geetanjali, dob=05/06/1996, gender=Female, relation=Daughter, active=false, allowedGender=ALL
+2026-09-07T10:43:49.563Z | 662764a3 | calculateAge - dob: 05/06/1996, age: 30
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - id=d69b56f2-a9ab-4b6b-800e-9bcf4a0f2eab genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=d69b56f2-a9ab-4b6b-800e-9bcf4a0f2eab, name=geetanjali, age=30, gender=Female, relation=Daughter, active=false, dis
+2026-09-07T10:43:49.563Z | 662764a3 | getEligibleMembers - dependent id=e1b21202-d49e-48fb-a5ef-17caa3c64437, name=gopal , status=null, derivedActive=false
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - START - id=e1b21202-d49e-48fb-a5ef-17caa3c64437, name=gopal , dob=07/04/1995, gender=Male, relation=Brother, active=false, allowedGender=ALL
+2026-09-07T10:43:49.563Z | 662764a3 | calculateAge - dob: 07/04/1995, age: 31
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - id=e1b21202-d49e-48fb-a5ef-17caa3c64437 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=e1b21202-d49e-48fb-a5ef-17caa3c64437, name=gopal , age=31, gender=Male, relation=Brother, active=false, disabled=f
+2026-09-07T10:43:49.563Z | 662764a3 | getEligibleMembers - dependent id=e1bbac97-adab-4b77-b357-edfbb907ed64, name=Test Bro, status=ACTIVE, derivedActive=true
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - START - id=e1bbac97-adab-4b77-b357-edfbb907ed64, name=Test Bro, dob=1995-01-01, gender=Male, relation=Wife, active=true, allowedGender=ALL
+2026-09-07T10:43:49.563Z | 662764a3 | calculateAge - dob: 1995-01-01, age: 31
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - id=e1bbac97-adab-4b77-b357-edfbb907ed64 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=e1bbac97-adab-4b77-b357-edfbb907ed64, name=Test Bro, age=31, gender=Male, relation=Wife, active=true, disabled=fal
+2026-09-07T10:43:49.563Z | 662764a3 | getEligibleMembers - dependent id=e5ce66cb-6f47-4b96-b72f-215482ee3519, name=Puma, status=INACTIVE, derivedActive=false
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - START - id=e5ce66cb-6f47-4b96-b72f-215482ee3519, name=Puma, dob=08/10/1993, gender=Female, relation=Other, active=false, allowedGender=ALL
+2026-09-07T10:43:49.563Z | 662764a3 | calculateAge - dob: 08/10/1993, age: 32
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - id=e5ce66cb-6f47-4b96-b72f-215482ee3519 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=e5ce66cb-6f47-4b96-b72f-215482ee3519, name=Puma, age=32, gender=Female, relation=Other, active=false, disabled=fal
+2026-09-07T10:43:49.563Z | 662764a3 | getEligibleMembers - dependent id=ee9d1f55-01fd-43f5-85b9-d92c5b269eb3, name=Meha Salina, status=null, derivedActive=false
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - START - id=ee9d1f55-01fd-43f5-85b9-d92c5b269eb3, name=Meha Salina, dob=21/04/1994, gender=Female, relation=Sister, active=false, allowedGender=ALL
+2026-09-07T10:43:49.563Z | 662764a3 | calculateAge - dob: 21/04/1994, age: 32
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - memberGender: Female, allowedGender: ALL
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - id=ee9d1f55-01fd-43f5-85b9-d92c5b269eb3 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Female, allowedGende
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=ee9d1f55-01fd-43f5-85b9-d92c5b269eb3, name=Meha Salina, age=32, gender=Female, relation=Sister, active=false, disa
+2026-09-07T10:43:49.563Z | 662764a3 | getEligibleMembers - dependent id=f54959b5-6eab-4125-acc4-ffabd85e9a52, name=Mask, status=ACTIVE, derivedActive=true
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - START - id=f54959b5-6eab-4125-acc4-ffabd85e9a52, name=Mask, dob=2008-03-02, gender=Male, relation=Father_in_law, active=true, allowedGender=ALL
+2026-09-07T10:43:49.563Z | 662764a3 | calculateAge - dob: 2008-03-02, age: 18
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - id=f54959b5-6eab-4125-acc4-ffabd85e9a52 genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=f54959b5-6eab-4125-acc4-ffabd85e9a52, name=Mask, age=18, gender=Male, relation=Father_in_law, active=true, disable
+2026-09-07T10:43:49.563Z | 662764a3 | getEligibleMembers - dependent id=f8ee8fe3-f416-40d5-b7ed-d6e32a6ee86f, name=pushkaraj, status=ACTIVE, derivedActive=true
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - START - id=f8ee8fe3-f416-40d5-b7ed-d6e32a6ee86f, name=pushkaraj, dob=01/01/2000, gender=Male, relation=Other, active=true, allowedGender=ALL
+2026-09-07T10:43:49.563Z | 662764a3 | calculateAge - dob: 01/01/2000, age: 26
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - id=f8ee8fe3-f416-40d5-b7ed-d6e32a6ee86f genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=f8ee8fe3-f416-40d5-b7ed-d6e32a6ee86f, name=pushkaraj, age=26, gender=Male, relation=Other, active=true, disabled=f
+2026-09-07T10:43:49.563Z | 662764a3 | getEligibleMembers - dependent id=fd8e4b5f-5660-4735-bd41-385602a9de3b, name=Sagar, status=null, derivedActive=false
+2026-09-07T10:43:49.563Z | 662764a3 | toMemberDTO - START - id=fd8e4b5f-5660-4735-bd41-385602a9de3b, name=Sagar, dob=20/01/2001, gender=Male, relation=Father, active=false, allowedGender=ALL
+2026-09-07T10:43:49.563Z | 662764a3 | calculateAge - dob: 20/01/2001, age: 25
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - memberGender: Male, allowedGender: ALL
+2026-09-07T10:43:49.563Z | 662764a3 | isGenderEligible - allowedGender is ALL, member is eligible
+2026-09-07T10:43:49.564Z | 662764a3 | toMemberDTO - id=fd8e4b5f-5660-4735-bd41-385602a9de3b genderIneligible=false, alreadyInCart=false, disabled=false, disabledMessage=null (memberGender=Male, allowedGender=
+2026-09-07T10:43:49.564Z | 662764a3 | toMemberDTO - END - built MemberDTO: MemberDTO(memberId=fd8e4b5f-5660-4735-bd41-385602a9de3b, name=Sagar, age=25, gender=Male, relation=Father, active=false, disabled=fal
+2026-09-07T10:43:49.564Z | 662764a3 | getEligibleMembers - END - total members=32 for userId=662764a3317f5bba50938a57, specialityId=69e22ce2f1c7e77d8b87d4ad
+2026-09-07T10:43:49.564Z | 662764a3 | getEligibleMembers - Response prepared - userId: 662764a3317f5bba50938a57, specialityId: 69e22ce2f1c7e77d8b87d4ad, memberCount: 32
+2026-09-07T10:43:49.565Z | 662764a3 | Outgoing Response | status=200 | duration=18ms
+2026-09-07T10:43:53.171Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/doctors/6a902a71c5c2b0da770365a8/provider/6a9028dbc5c2b0da770364f6
+2026-09-07T10:43:53.172Z | 662764a3 | Request received to fetch doctor profile - doctorId: 6a902a71c5c2b0da770365a8, providerId: 6a9028dbc5c2b0da770364f6, mode: ONLINE, userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:53.172Z | 662764a3 | getDoctorProfile - skuId: 6a902a71c5c2b0da770365a8, providerId: 6a9028dbc5c2b0da770364f6, mode: ONLINE, userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:53.172Z | 662764a3 | Fetching catalog doctor profile from Global SKU: https://catalog.qa.onsurity.org/api/v1/doctors/6a902a71c5c2b0da770365a8/profile
+2026-09-07T10:43:53.189Z | 662764a3 | getDoctorProfile - Catalog profile fetched successfully - skuId: 6a902a71c5c2b0da770365a8
+2026-09-07T10:43:53.190Z | 662764a3 | parseUserLocation - X-User-Location header '12.965513346396552,77.66951953992248' - providerId: 6a902a71c5c2b0da770365a8
+2026-09-07T10:43:53.190Z | 662764a3 | getDoctorProfile - mode: ONLINE, isOnline: true, providerId: 6a9028dbc5c2b0da770364f6 - skuId: 6a902a71c5c2b0da770365a8
+2026-09-07T10:43:53.194Z | 662764a3 | getDoctorProfile - nextAvailableSlot: null - skuId: 6a902a71c5c2b0da770365a8
+2026-09-07T10:43:53.194Z | 662764a3 | getProfile - Fetching profile for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:53.195Z | 662764a3 | getProfile - Cache hit for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:53.196Z | 662764a3 | calculateAge - dob: 13/05/1993, age: 33
+2026-09-07T10:43:53.196Z | 662764a3 | Calling eligibility check API: url=https://wallet.qa.onsurity.org/api/v1/wallets/check-member-eligibility userId=662764a3317f5bba50938a57
+2026-09-07T10:43:53.252Z | 662764a3 | Eligibility check API returned null response for userId=662764a3317f5bba50938a57
+2026-09-07T10:43:53.252Z | 662764a3 | resolveWalletApplicable - eligibility response missing data - doctorId: 6a902a71c5c2b0da770365a2
+2026-09-07T10:43:53.252Z | 662764a3 | getDoctorProfile - walletApplicable: false - skuId: 6a902a71c5c2b0da770365a8
+2026-09-07T10:43:53.252Z | 662764a3 | mapToDoctorProfile - doctorId: 6a902a71c5c2b0da770365a2, providerId: 6a9028dbc5c2b0da770364f6, isOnline: true
+2026-09-07T10:43:53.252Z | 662764a3 | mapToDoctorProfile - onlineAvailable: true - doctorId: 6a902a71c5c2b0da770365a2
+2026-09-07T10:43:53.252Z | 662764a3 | mapToDoctorProfile - showOnlineConsultation: true, consultationFee: 700, mrp: 1000 - doctorId: 6a902a71c5c2b0da770365a2
+2026-09-07T10:43:53.252Z | 662764a3 | calculateDistance - User coords: [12.965513346396552, 77.66951953992248], Provider coords: [0.0, 0.0] - providerId: 6a9028dbc5c2b0da770364f6
+2026-09-07T10:43:53.252Z | 662764a3 | calculateDistance - Calculated distance: 8671.940410224739 km - providerId: 6a9028dbc5c2b0da770364f6
+2026-09-07T10:43:53.252Z | 662764a3 | mapToDoctorProfile - mapped 1 clinic providers, selected providerId: 6a9028dbc5c2b0da770364f6 first - doctorId: 6a902a71c5c2b0da770365a2
+2026-09-07T10:43:53.252Z | 662764a3 | calculateDistance - User coords: [12.965513346396552, 77.66951953992248], Provider coords: [0.0, 0.0] - providerId: 6a9028dbc5c2b0da770364f6
+2026-09-07T10:43:53.252Z | 662764a3 | calculateDistance - Calculated distance: 8671.940410224739 km - providerId: 6a9028dbc5c2b0da770364f6
+2026-09-07T10:43:53.252Z | 662764a3 | mapToDoctorProfile - location resolved for requested providerId: 6a9028dbc5c2b0da770364f6 (matched: true, used providerId: 6a9028dbc5c2b0da770364f6), distance: 8671.9 km 
+2026-09-07T10:43:53.253Z | 662764a3 | Outgoing Response | status=200 | duration=82ms
+2026-09-07T10:43:53.557Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/symptoms
+2026-09-07T10:43:53.557Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/partners
+2026-09-07T10:43:53.557Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/specialties
+2026-09-07T10:43:53.561Z | 662764a3 | Outgoing Response | status=200 | duration=4ms
+2026-09-07T10:43:53.562Z | 662764a3 | Outgoing Response | status=200 | duration=5ms
+2026-09-07T10:43:53.562Z | 662764a3 | Outgoing Response | status=200 | duration=5ms
+2026-09-07T10:43:53.617Z | 662764a3 | Incoming Request | method=GET | uri=/api/v1/cart/booking-summary
+2026-09-07T10:43:53.619Z | 662764a3 | getBookingSummary - Received request for userId: 662764a3317f5bba50938a57, lite: true
+2026-09-07T10:43:53.619Z | 662764a3 | getLightBookingSummary - Fetching light cart summary for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:53.620Z | 662764a3 | 
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+Request Time  : 2026-09-07T10:43:53.620059636Z
+Request URL   : https://cart.qa.o
+2026-09-07T10:43:53.627Z | 662764a3 | getProfile - Fetching profile for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:53.629Z | 662764a3 | getProfile - Cache hit for userId: 662764a3317f5bba50938a57
+2026-09-07T10:43:53.637Z | 662764a3 | Outgoing Response | status=200 | duration=20ms

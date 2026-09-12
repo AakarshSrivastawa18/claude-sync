@@ -1,0 +1,2 @@
+- [Video Mode Response](video_mode_response.md) — Video mode booking options V2 API response with 28 LetsDoc specialities (CBS-6001 to CBS-6028)
+- [Build requires JDK 17](build-requires-jdk17.md) — compile with JDK 17 not 25, else Lombok ExceptionInInitializerError in :common
