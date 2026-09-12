@@ -3,7 +3,9 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-git pull --rebase origin main
+# --autostash: the live session transcript keeps the tree dirty; a plain
+# pull --rebase would abort on "You have unstaged changes" every time
+git pull --rebase --autostash origin main
 
 # snapshot the global CLAUDE.md into the repo — only if the local copy is newer,
 # so a fresher global-CLAUDE.md just pulled from the other machine isn't clobbered
