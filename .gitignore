@@ -19,6 +19,11 @@
 !/decisions.md
 !/flow.md
 
+# MCP server source + pinned deps (creds come from untracked .mcp.json env — verified)
+!/mcp-servers/
+mcp-servers/*/venv/
+**/__pycache__/
+
 # junk anywhere
 .DS_Store
 

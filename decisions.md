@@ -23,6 +23,13 @@ Trivial mechanical edits (typo fixes, formatting, renames with no ambiguity) are
 
 <!-- Entries below this line, newest first -->
 
+## 2026-09-12 — claude-sync: track MCP server source + pinned deps; merge-step must be user-run
+- **Project/File(s):** `~/.claude/.gitignore` (+`!/mcp-servers/`, venv/__pycache__ ignored), `mcp-servers/*/requirements.txt` (new, from `pip freeze`), `README.md` (rebuild cmds + ⚠️ merge warning)
+- **Decision:** sync `mcp-servers/*/server.py` + `requirements.txt` (29 pins each) in the repo; venvs stay machine-local. VERIFIED first: both server.py files read creds via os.environ/getenv only (0 hardcoded cred assignments) — creds live in untracked `.mcp.json`.
+- **Trigger (field finding from machine-B onboarding):** new machine had nothing to rebuild MCP servers from; also Claude Code on machine B denied the README's rsync merge into `~/.claude` as "Instruction Poisoning" — the merge step must be run by the user (`!` prefix), now documented in README.
+- **Alternatives considered:** copying whole venvs cross-machine — rejected: not guaranteed portable, 117MB, pip rebuild is deterministic from pins.
+- **Revisit if:** a server ever gains hardcoded secrets (re-scan before whitelisting anything new under mcp-servers/).
+
 ## 2026-09-12 — /sync skill + sync.sh CLAUDE.md-clobber fix (claude-sync)
 - **Project/File(s):** `~/.claude/skills/sync/SKILL.md` (new), `sync.sh` (snapshot guard), `README.md` (+"For Claude Code sessions" section), memory `reference_claude_sync_repo.md`
 - **Decision:** `/sync` is a thin skill that delegates to `sync.sh` and adds the judgment layer: outcome reporting via `git log BEFORE..HEAD`, and a hard rule to never hand-merge conflicted `projects/*.jsonl` (abort rebase, ask user, offer `<uuid>.fork.jsonl`). Discoverability for future sessions via README section + auto-memory entry, since sessions don't read `~/.claude/README.md` automatically but do load memory.

@@ -17,6 +17,6 @@ git add -A
 if git diff --cached --quiet; then
   echo "nothing to sync"
 else
-  git commit -m "${1:-sync from $(hostname -s) $(date '+%Y-%m-%d %H:%M')}"
+  git commit -m "${1:-sync from $(hostname -s) $(date '+%Y-%m-%d %H:%M:%S')}"
 fi
 git push origin main

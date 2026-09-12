@@ -34,7 +34,12 @@ one entry point: it pulls changes from the other machine and pushes local ones v
    (ELK/Portainer passwords). Copy them manually, e.g.:
    `scp ~/.claude/settings.json ~/.claude/settings.local.json ~/.claude/.mcp.json other:.claude/`
 2. **Login** — run `claude` and sign in (credentials live in the macOS Keychain, never in files).
-3. **`mcp-servers/`** — python venvs; recreate with pip per each server's README.
+3. **`mcp-servers/` venvs** — the source (`server.py`) and pinned `requirements.txt`
+   ARE synced (creds come from `.mcp.json` env, verified not hardcoded); only the venvs
+   aren't. Rebuild each:
+   ```bash
+   cd ~/.claude/mcp-servers/<name> && python3 -m venv venv && ./venv/bin/pip install -r requirements.txt
+   ```
 4. **`~/.claude.json`** — machine-specific; regenerates itself. You'll re-accept the trust
    dialog once per project directory.
 
@@ -48,6 +53,11 @@ rm -rf ~/.claude-sync-tmp
 cp ~/.claude/global-CLAUDE.md ~/CLAUDE.md
 # then: copy the 3 settings files (step 1 above), log in, recreate mcp venvs
 ```
+
+> ⚠️ **The rsync merge must be run by YOU, not by a Claude session.** Claude Code
+> denies agents bulk-writing into `~/.claude` (its own config directory) as potential
+> instruction poisoning — field-verified. Inside a Claude session, prefix it with `!`:
+> `! rsync -a ~/.claude-sync-tmp/ ~/.claude/ && cp ~/.claude/global-CLAUDE.md ~/CLAUDE.md && rm -rf ~/.claude-sync-tmp`
 
 If `~/.claude` doesn't exist yet, just `git clone <repo> ~/.claude` directly.
 
