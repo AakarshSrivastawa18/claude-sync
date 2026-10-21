@@ -18,7 +18,12 @@ documents → cancel refused by Gate 3 → `patient_shown` FULFILLED → clinic 
 - **dental-service (local):** `http://localhost:8080` — branch `feat/treatment-plan-children` (off `qa`)
 - **OMS (local):** `http://localhost:8081` — branch `on-prem-qa`, **JDK 17**
 - **Cart (QA):** `https://cart.qa.onsurity.org` · **Payments (QA):** `https://payments.qa.onsurity.org`
-- **MDP UAT:** `https://mdp2dev.mydentalplan.in` (appointmentAPI/mdpapi) · `https://api-dev.mydentalpractice.in` (tpaapi)
+- **MDP UAT:** `https://mdp2dev.mydentalplan.in/my_pms2/mdpapi/{mdpapi|opsTimingAPI|appointmentAPI}` (API in `action`) ·
+  `https://api-dev.mydentalpractice.in/TPAApi/<api>` · `https://patron.mydentalplan.in/client/member/PatronApi/getclinicswithinradiusbypin`
+- **MDP API contract:** see `mdp-api-reference.md` in this folder — MDP's "TPA API Guide: Consultation
+  to Treatment" (Oct 21, 2026): every request/response, the 5-step flow, and all webhook types.
+  Rule from that guide: **on every webhook, re-read the truth** with `appointment_details`
+  (appointment events) or `gettreatmentfortpa` (treatment events).
 
 ## Test fixtures
 | Var | Value |
@@ -32,7 +37,7 @@ documents → cancel refused by Gate 3 → `patient_shown` FULFILLED → clinic 
 | `PROVIDER_ID` (ES doc — "MDP, Bengaluru") | `6a54e421762a3bf2a77ccb29` |
 | `VENDOR_PROVIDER_ID` (MDP clinicid) | `3514` · `VENDOR_DOCTOR_ID` (MDP providerid) `3355` |
 | MDP member (mobile `9988770147`) | memberid `58236`, patientid `78086`, membercode `TPATPA00058236` |
-| MDP API key | `X-Api-Key: TPA_DEMO~DEMO`, company `TPA_DEMO`, plan `TPA-Dental-Plan` |
+| MDP API key | `X-Api-Key: TPA_DEMO~DEMO` (manual curls). ⚠️ dental-service on QA sends `company_code: Onsurity`, `plan_code: Onsurity` (verified in dental QA logs, Oct 2026); MDP's guide examples use `TPA_DEMO` — the real codes come from the MDP IT team |
 | `ADDRESS_ID` (real, verified) | `0b034e8b-b65f-492a-ac79-44a01ecb1bbb` — 4B Emerald Heights, Near Tech Park MG Road, Thiruvananthapuram, Kerala 695544, HOME, lat 8.5241/lng 76.9366 |
 | QA MySQL | `read_write_only_user` / `lZdHyuNcb` @ `otpl-db-mysql.otpl.internal:3306`, db `qa_backend_wellness_orders_services` |
 | QA ES | `http://192.168.1.119:9200` (`elastic`/`changeme`) |
@@ -157,7 +162,18 @@ Idempotency: dental create key `dental-create-{userId}-{cartId}`; confirm key `o
 
 ## Step 4 — Full webhook catalogue (`POST /api/v1/callbacks/mdp`, public, no JWT)
 
-All bodies take `"appointmentid": <A1>`. Per MDP doc v1.2 Appendix C.
+All bodies take `"appointmentid": <A1>`. Event/type lists per MDP's TPA API Guide (Oct 21, 2026) —
+full payloads in `mdp-api-reference.md`. Appointment webhooks carry ONLY `event, type, appointmentid`;
+MDP expects us to call `appointment_details` for the rest (dental does this for the reschedule /
+clinic types since #63).
+
+⚠️ The "Effect" column below was verified on 2026-08-14. dental PRs #63–#66 changed these rules in
+code (deployment not re-verified in this skill): `patient_shown` → PARTIALLY_COMPLETED (not
+FULFILLED), `patient_noshow` → NO_SHOW, `new_procedure_added` → lines CREATED / NEW_PROCEDURE_ADDED,
+`sent_for_auth` → AWAITING_APPROVAL, `procedure_completed` → line SUCCESS / PROCEDURE_COMPLETED,
+`procedure_cancelled` → line CANCELLED / PROCEDURE_CANCELLED, treatment `completed` → master
+FULFILLED, prescription on a live order → PARTIALLY_COMPLETED. Check the dental QA logs for the
+current behaviour before asserting either version.
 
 ```bash
 CB=http://localhost:8080/api/v1/callbacks/mdp
@@ -174,7 +190,7 @@ fire() { curl -sS -X POST $CB -H 'Content-Type: application/json' -d "{\"event\"
 | `appointment/patient_noshow` | recognised, deliberate no-op (TODO) |
 | `treatment/sent_for_auth` | latch `metadata.treatmentPlanReceivedAt` (write-once) **+ plan→children sync** |
 | `treatment/new_procedure_added` | same latch + sync (incremental) |
-| other `treatment/*` (`authorized`, `procedure_completed`, `procedure_cancelled`, `procedure_pay_self`, `completed`, `cancelled`, `new`) | **not handled** — 200 and ignored (nothing stamps the downstream partner statuses) |
+| other `treatment/*` (`new`, `authorized`, `procedure_authorized`, `procedure_completed`, `procedure_cancelled`, `completed`, `cancelled`) | as of 2026-08-14 **not handled** — 200 and ignored. `procedure_completed` / `procedure_cancelled` / `completed` are handled since #66 (see note above). `procedure_pay_self` is no longer in MDP's type list |
 | `prescription/new_prescription_uploaded` | appends the document (see below) |
 | `invoice/new_invoice_uploaded` | **not handled** — unknown event, 200 and ignored |
 | unknown event/type | logged, **200** so MDP does not retry |
@@ -215,17 +231,29 @@ MDP sends **one webhook per file**, so each is appended:
 - unmatched appointment → order `metadata.unmatchedPrescriptions` (never dropped)
 - replay of a known url → **zero writes** (child `updated_at` unchanged)
 
-## Step 5 — Doctor's follow-up appointment (A2)
+## Step 5 — Treatment appointment (A2)
+
+Per MDP's guide (step 5), once procedures are approved the treatment visit is booked with the same
+`new_appointment`, plus **`appointment_type: 2`** and **`tpa_appt_id: <A1>`** (the consultation
+appointment id). Either we book it (5a: `clinic_open_slots` again for the SAME clinic, then
+`new_appointment`) or the MDP CS team books it (5b). Both produce `appointment/new` for A2; call
+`appointment_details(A2)` — its **`f_uniqueid`** links the visit to the consultation, and
+`gettreatmentfortpa` lists the treatment's appointments with `uniqueID`.
 
 ```bash
-A2=$(curl -sS -X POST 'https://mdp2dev.mydentalplan.in/mdpapi/appointmentAPI' -H 'X-Api-Key: TPA_DEMO~DEMO' \
-  -H 'Content-Type: application/json' -d '{"action":"new_appointment","providerid":3355,"clinicid":3514,
-  "memberid":"58236","patientid":"78086","cell":"9988770147","appointment_start":"<dd/MM/yyyy> 17:30",
-  "duration":30,"notes":"treatment visit","company_code":"TPA_DEMO","plan_code":"TPA-Dental-Plan"}' \
+A2=$(curl -sS -X POST 'https://mdp2dev.mydentalplan.in/my_pms2/mdpapi/appointmentAPI' -H 'X-Api-Key: TPA_DEMO~DEMO' \
+  -H 'Content-Type: application/json' -d "{\"action\":\"new_appointment\",\"providerid\":3355,\"clinicid\":3514,
+  \"memberid\":58236,\"patientid\":78086,\"cell\":\"9988770147\",\"appointment_start\":\"<dd/MM/yyyy> 17:30\",
+  \"duration\":30,\"notes\":\"treatment visit\",\"appointment_type\":2,\"tpa_appt_id\":$A1}" \
   --max-time 30 | python3 -c "import json,sys; print(json.load(sys.stdin)['appointmentid'])")
+
+curl -sS -X POST 'https://api-dev.mydentalpractice.in/TPAApi/appointment_details' -H 'X-Api-Key: TPA_DEMO~DEMO' \
+  -H 'Content-Type: application/json' -d "{\"appointmentid\":\"$A2\"}"     # read f_uniqueid
 ```
-🔴 **Known gap:** `appointment/new` for A2 returns **503** because the `child/add` row carries no
-`partner_booking_id` and nothing links it. Until the linking handler is built, stamp it manually
+Older runs of this skill booked A2 without `appointment_type` / `tpa_appt_id`.
+🔴 **Known gap:** `appointment/new` for A2 returns **503** (QA: 404 on treatment-appointment
+callbacks) because the `child/add` row carries no `partner_booking_id` and nothing links it. The
+guide's linking key is `f_uniqueid` from `appointment_details`. Until the linking handler is built, stamp it manually
 (this is exactly what that handler must do):
 ```bash
 curl -sS -X POST 'http://localhost:8081/order/api/v2/update/status' -H 'Content-Type: application/json' \
@@ -269,12 +297,79 @@ curl -sS "http://localhost:8081/order/api/v2/details/<MOSHOW_ID>?userId=$USER_ID
 curl -sS -X POST 'http://localhost:8081/order/api/v2/payment/initiate-child' -H 'Content-Type: application/json' \
   -d "{\"orderId\":\"<MOSHOW_ID>\",\"userId\":\"$USER_ID\",\"childOrderIds\":[\"<PROC_CHILD>\"]}"
 ```
+Per MDP's guide, the `treatmentprocedureid` that `update_authorised_procedure` and
+`canceltreatmentprocedure_tpa` take is `proclist[].treatment_procedure_id` from `gettreatmentfortpa`.
 With `payment.initiation.stub.enabled=true` the stub auto-confirms locally; on SUCCESS OMS resolves
 the paid children from `metadata.childPayments.{txnId}`, enriches treatmentId/treatmentProcedureId
 from child metadata, and dental calls MDP `update_authorised_procedure`.
 ⚠️ MDP rejects the shared test ids (`treatmentid 20053 / treatmentprocedureid 38191`) with
 *"Procedure is already authorized"* — the wire call is correct; it is a data-level limit of UAT, and a
 definitive rejection marks the child/master FAILED.
+
+## Step 7b — Treatment-plan approve / decline / pay  ✅ IMPLEMENTED (Approach A, OMS, branch `feat/dental-treatment-plan-approve-pay` / PR #486)
+
+> **Status:** implemented 2026-09-30 on `feat/dental-treatment-plan-approve-pay` (base `on-prem-qa`),
+> awaiting merge + QA deploy. Two new endpoints: read-only `POST /payment/preview-child` and money-moving
+> `POST /treatment-plan/submit`. Wallet **and coupon** are computed in OMS (Approach A) by mirroring the
+> cart's wallet-calc + coupon-`/validate` endpoints. Step 7 (`initiate-child`) remains the older manual
+> mechanism. Display side already shipped: OMS PR #474 — "Awaiting Approval" header + "New" badge.
+>
+> **Verification boundary (honest):** unit tests mock the wallet-service (calc/validate/hold), coupon-service
+> and payments. The synthetic-request shape against the REAL wallet + payments still needs a QA integration
+> pass. Coupon is validated (discounts the bill) but NOT redeemed via `/apply` — no redemption is confirmed/reversed yet.
+>
+> **Decisions locked:** wallet + coupon (coupon on subtotal AFTER wallet) · read-only preview + one submit
+> endpoint · wallet validate→hold→consume/release reusing the create-path helpers · decline with partial
+> selection · declined child → `CANCELLED`/`partner_status=PROCEDURE_CANCELLED` (master stays `CONFIRMED`,
+> no refund — ₹0 quote) · MDP `canceltreatmentprocedure_tpa` deferred (contract in `mdp-api-reference.md`, step 4).
+
+Preprequisite state: a treatment plan has arrived (Step 5), so the order has one or more procedure
+children at `AWAITING_APPROVAL` (member's own pick claimed in place; doctor-added ones inserted via
+`/child/add` with `remarks="new"`). The order-details header reads **"Awaiting Approval"**.
+
+**A. Preview the add-on bill (read-only, no money moves)**
+```bash
+curl -sS -X POST 'http://localhost:8081/order/api/v2/payment/preview-child' -H 'Content-Type: application/json' \
+  -d "{\"orderId\":\"<MOSHOW_ID>\",\"userId\":\"$USER_ID\",\"approvedChildOrderIds\":[\"<PROC_CHILD>\"],\"applyWallet\":true,\"couponCode\":\"<CODE?>\"}"
+# → { previouslyPaid, acceptedAddOns, walletDeduction, couponDiscount, toBePaid, eligibleWallets }
+#   previouslyPaid = order.amount_paid (consultation) · acceptedAddOns = Σ total_amount of approved children
+#   walletDeduction = wallet ELIGIBILITY via wallet-calc (read-only, no hold), capped at acceptedAddOns, only if applyWallet
+#   couponDiscount = coupon-service /validate calculatedDiscount, applied on the subtotal AFTER wallet, capped
+#   toBePaid = acceptedAddOns − walletDeduction − couponDiscount
+```
+
+**B. Submit the decision (declines + pay for approved)**
+```bash
+curl -sS -X POST 'http://localhost:8081/order/api/v2/treatment-plan/submit' -H 'Content-Type: application/json' \
+  -d "{\"orderId\":\"<MOSHOW_ID>\",\"userId\":\"$USER_ID\",
+       \"approvedChildOrderIds\":[\"<PROC_A>\"],\"declinedChildOrderIds\":[\"<PROC_B>\"],
+       \"applyWallet\":true,\"appliedWallets\":[ /* same AppliedWallet shape as order-create, carried from preview */ ],\"couponCode\":\"<CODE?>\"}"
+# → { approvedCount, declinedCount, acceptedAddOns, walletDeduction, couponDiscount, toBePaid, paymentsTxnId }
+```
+OMS submit does, in order:
+1. Validate: `approvedChildOrderIds ∪ declinedChildOrderIds` must cover **every** currently-`AWAITING_APPROVAL` procedure; no id in both lists; each id belongs to the order.
+2. `declinedChildOrderIds` → `CANCELLED` / `partner_status=PROCEDURE_CANCELLED` (idempotent; skip already-CANCELLED). Master stays `CONFIRMED`.
+3. **decline-all** (`approvedChildOrderIds` empty) → returns `{ toBePaid: 0, paymentsTxnId: null }`, no payment. All procedure children now CANCELLED ⇒ no `AWAITING_APPROVAL` left ⇒ header reverts to **"Booking Confirmed"** (consultation intact) — matches the "both declined" screen.
+4. approved non-empty → build a synthetic order-view scoped to the approved children, then reuse the create-path helpers: `validateAppliedWallets` → `saveOrderPaymentDetails` (WALLET/PROMO/PG rows) → `triggerWalletOnHold` (`WALLET_HOLD_FAILURE` aborts **before** PG, same as create) → `initiatePaymentForOrder` (proportional per-child split) → store `childPayments{txn:[approvedIds]}` → return `paymentsTxnId`. Coupon is re-validated server-side.
+
+**C. On PG confirm** — `POST /payment/confirm` for the child-payment txn is handled by a dedicated branch in
+`updateOrderPaymentStatus` (keyed on `metadata.childPayments.{txnId}`) that does NOT touch the consultation
+payment, the master status, or the sibling children:
+- **SUCCESS** → approved procedures `CONFIRMED` / `partner_status=PROCEDURE_PAYMENT`; their PG rows SUCCESS;
+  wallet **CONSUMED** (only the procedures' HOLD_SUCCESS legs). Downstream dental `update_authorised_procedure`
+  fires for the paid children (existing listener path).
+- **FAIL/timeout** → approved procedures revert to `AWAITING_APPROVAL` (retryable); their PG rows FAILED; wallet
+  **RELEASED**. Declined stay `CANCELLED`; consultation + master untouched.
+
+**Status transitions to verify (once built):**
+
+| Event | Child status | partner_status | Master / header |
+|---|---|---|---|
+| Plan arrives (live today) | `AWAITING_APPROVAL` | `TREATMENT_SENT_FOR_AUTH` | `CONFIRMED` → "Awaiting Approval" |
+| Procedure declined | `CANCELLED` | `PROCEDURE_CANCELLED` | `CONFIRMED` |
+| Procedure approved + paid | `CONFIRMED` | `PROCEDURE_PAYMENT` | `CONFIRMED` → "Booking Confirmed" |
+| Procedure approved, PG failed | `AWAITING_APPROVAL` (reverted, retryable) | unchanged | `CONFIRMED` (consultation intact) |
+| Decline-all | all procs `CANCELLED` | `PROCEDURE_CANCELLED` | `CONFIRMED` → header reverts to "Booking Confirmed" |
 
 ## Step 8 — Verify final state
 
@@ -347,6 +442,11 @@ dental's enrichment merges null-safely so the passed values survive.
     status scheme says should stay `CONSULTATION_BOOKED`. Known, unfixed — don't treat it as a new bug.
 16. **`stampMetadata` resets the master to CONFIRMED** — a treatment latch write on a RESCHEDULED
     order silently un-reschedules the headline. Known, unfixed.
+17. **`MDP authorise-procedure failed: treatmentprocedureid is wrong.`** — seen on QA for
+    MOSHOW-1072869 (Oct 10, children COSHOW-1072870/72/73, procedureIds 37301-37303), which turned the
+    order REJECTED. MDP's guide says this id must be `treatment_procedure_id` from `gettreatmentfortpa`.
+    Whether dental sends a different id is NOT verified — compare the logged id with a
+    `gettreatmentfortpa` response before calling it a bug.
 
 ## Default behavior when invoked
 
